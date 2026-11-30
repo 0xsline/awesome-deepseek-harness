@@ -526,6 +526,7 @@ Management panel: Settings → Plugins.
 - [AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) - Local-first desktop, CLI and Docker app that runs DeepSeek Harness as its agent runtime, with WeChat and Feishu channels, per-bot memory, file access and computer use.
 - [deepseek-harness-linux](https://github.com/butterpurse-dot/deepseek-harness-linux) - Community Linux packaging of the official Electron desktop app: AppImage, deb and tar.gz for x64 and arm64, checksums, AppImage auto-update, and an hourly upstream sync.
 - [westtrade/deepseek-desktop](https://github.com/westtrade/deepseek-harness-plugins/tree/main/deepseek-desktop) - Desktop window for DSH on Neutralinojs: boots dsh --profile web, hides to the tray on close, and keeps a single instance instead of opening a second window.
+- [DSH for Android](https://github.com/bekov001/dsh-android) - Native Android messenger client for DeepSeek Harness (Kotlin + Jetpack Compose, no WebView, 2.5 MB APK, MIT): pin sessions as named chats, live streaming over WebSocket mux, Keystore-encrypted pairing, and built-in demo mode (pairs via `@linxin666/dsh-remote-web-ui`; approval cards not yet implemented).
 
 ## Browser & Remote
 
