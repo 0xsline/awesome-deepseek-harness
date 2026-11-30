@@ -808,6 +808,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Rings the user's phone through the /call-me iPhone app when a run needs an answer: the agent asks out loud and the spoken reply goes back into the run as text. The app is a paid subscription.
 - [SteelUnion/dsh-softsensor-hub](https://github.com/SteelUnion/dsh-softsensor-hub) - Event hub for DSH: collectors produce events, rules rank them into critical/warn/info, and the store keeps them for later review. It never acts on its own.
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - WeChat channel with a durable serial queue: messages land on disk first, one reply at a time, and unfinished work survives a restart.
+- [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - Connects DSH to a business system over the Bridge v1 protocol: the system's events reach only the people it names in their chat (13 IM platforms via a dsh-im fork), approval cards are decided by a person and recorded in that system, and questions are answered with the asker's own rights.
 
 ## Fun & Lifestyle
 
