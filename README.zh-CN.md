@@ -201,6 +201,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [MountBatten718/dsh-session-handoff](https://github.com/MountBatten718/dsh-session-handoff) - 会话接力：`/handoff` 用 LLM 总结最近的对话轮次，在同一工作区新建会话并把总结作为首条消息注入后自动打开；上下文或会话体积变大时也可自动触发。支持 DSH `0.1.0-rc.5`–`rc.8`、`0.1.1-rc.2`、`0.2.0-rc.2` 与 `0.2.1-rc.2`。
 - [YunongDai2005/dsh-theone](https://github.com/YunongDai2005/dsh-theone) - 只开一个主聊天：每条消息自动分到所属话题，在该话题自己的会话和项目文件夹里继续；分错可一键换话题，也可撤销。
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - 把会话可见历史里最老的一段替换成一条消息，消息中带抽取式的一行索引和无损本地归档的路径，使每轮请求携带的 token 变少。
+- [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - 接入 Docsy 公共文档端点：按版本给出带原始发布方来源链接的答案，无需账号。
 
 ## Memory & Knowledge
 
@@ -561,7 +562,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-mini-remote](https://github.com/xingzhen199186/dsh-mini-remote) - DSH 会话的手机网页遥控端：三种显示模式（只看最新结论 / 聊天 / 含 diff 的完整执行轨迹），局域网、Tailscale 或 Cloudflare Tunnel 三条路径各自扫码配对，手机端可排队下发指令、应答审批与提问卡片，并支持飞书长连接通道。
 - [dsh-windows-computer-use](https://github.com/shinji00222/dsh-windows-computer-use) - Windows 电脑控制（C# 原生引擎）：纯文本模型读取 UI Automation 控件、批量填表并回读；控件重新渲染后按唯一身份找回；验证码拒绝代填，通过 DSH 审批框交给用户；Esc 随时停止。
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - 用企业微信智能机器人在手机上遥控 DSH Desktop 会话：切换会话与模型、收任务结果和生成的文件、审批与回答提问、向运行中的任务插话；在 Desktop 设置页扫码完成配置。
-- [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - 接入托管 ReMCP，让 agent 通过 OAuth 操作已配对的 macOS、Windows 和 Linux 电脑（文件、终端、桌面界面、浏览器与系统诊断）；同一仓库还提供 Docsy 文档连接器。
+- [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - 接入托管 ReMCP，让 agent 通过 OAuth 操作已配对的 macOS、Windows 和 Linux 电脑（文件、终端、桌面界面、浏览器与系统诊断）。
 
 ## Models & Inference
 
