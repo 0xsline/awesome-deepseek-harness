@@ -202,6 +202,7 @@ Management panel: Settings → Plugins.
 - [MountBatten718/dsh-session-handoff](https://github.com/MountBatten718/dsh-session-handoff) - Session handoff: `/handoff` summarizes recent turns with an LLM, opens a new session in the same workspace with the summary as its first message, and can trigger automatically when the context window or session size grows. Supports DSH `0.1.0-rc.5`–`rc.8`, `0.1.1-rc.2`, `0.2.0-rc.2` and `0.2.1-rc.2`.
 - [YunongDai2005/dsh-theone](https://github.com/YunongDai2005/dsh-theone) - One main chat: each message is routed to the topic it belongs to and continued in that topic's own session and project folder; misroutes can be moved in one click and undone.
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - Replaces the oldest span of a session's visible history with one message carrying an extractive index and the path of a lossless local archive, so each request sends fewer tokens.
+- [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - Adds Docsy's public documentation endpoint: version-aware answers with links to the original publisher sources, no account required.
 
 ## Memory & Knowledge
 
@@ -564,7 +565,7 @@ Management panel: Settings → Plugins.
 - [dsh-mini-remote](https://github.com/xingzhen199186/dsh-mini-remote) - Mobile web remote for a DSH session: three view modes (latest conclusion / chat / full trace with diffs), LAN, Tailscale or Cloudflare Tunnel routes with per-route QR pairing, instruction queueing and approval or question cards on the phone, plus a Feishu long-connection channel.
 - [dsh-windows-computer-use](https://github.com/shinji00222/dsh-windows-computer-use) - Windows computer use with a native C# engine: text-only models read UI Automation controls and fill forms in verified batches, stale control refs can be re-found by unique identity, and CAPTCHAs are refused and handed back to the user via the DSH approval prompt; Esc stops the turn.
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - Drive DSH Desktop sessions from a WeCom (企业微信) smart bot on your phone: switch sessions and models, get task results with generated files, answer approvals and questions, steer running turns; QR setup from the Desktop settings page.
-- [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - Connects hosted ReMCP so the agent can operate paired macOS, Windows, and Linux computers (files, terminal, desktop UI, browser, diagnostics) over OAuth; the same repository also ships a Docsy documentation connector.
+- [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - Connects hosted ReMCP so the agent can operate paired macOS, Windows, and Linux computers (files, terminal, desktop UI, browser, diagnostics) over OAuth.
 
 ## Models & Inference
 
