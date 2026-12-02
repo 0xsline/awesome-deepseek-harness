@@ -757,7 +757,7 @@ Management panel: Settings → Plugins.
 - [pdf-background-gray-codex-skill](https://github.com/zjsthmjialin/pdf-background-gray-codex-skill) - Whitens gray/off-white scan backgrounds in image-based PDFs while preserving resolution, page geometry and anti-aliased text edges (lossless Flate write-back) via a single Python script.
 - [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - Verifiable research-report engine for DeepSeek Harness: content-addressed evidence ledger (claim-to-snapshot binding, tamper-evident) and versioned sealed reports with per-claim verification verdicts and a manifest SHA-256 seal.
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel for DSH: turns a storyboard JSON into a 1080x1920 vertical promo video rendered with Remotion (7 tools: doctor, setup, catalog, guide, validate, render, verify).
-- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Styled motion video creation in DeepSeek Harness with a director preset and 9 tools: platform styles from lovideo.ai, local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline or cloud TTS/music, style distillation, and MP4/Jianying project export.
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Styled motion video creation in DeepSeek Harness with a director preset and 9 tools: platform styles from [lovideo.ai](https://lovideo.ai), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline or cloud TTS/music, style distillation, and MP4/Jianying project export.
 
 ## Office & Documents
 
