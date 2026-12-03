@@ -1051,7 +1051,8 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-codemode](https://github.com/Yum-wu/dsh-plugin-codemode) - JavaScript orchestration over DeepSeek Harness tools using Node.js VM or QuickJS WebAssembly backends.
 - [dsh-tray](https://github.com/liulifu/dsh-tray) - Windows system-tray guardian for DeepSeek Harness: launch/stop/restart the dsh service, multi-profile port bindings, snapshot-based quick recovery, plugin enable/disable, SQLite version ledger, and a client sentinel that detects a plugin failing to load, disables it and restores DSH.
 
-- [zilliztech/dsh-milvus](https://github.com/zilliztech/dsh-milvus) - Read-only DSH Web plugin for inspecting and searching Milvus or Zilliz Cloud collections from chat, including scalar, BM25, dense, and hybrid queries.
+- [zilliztech/dsh-milvus](https://github.com/zilliztech/dsh-milvus) - Read-only DSH Web plugin for inspecting and searching Milvus or Zilliz Cloud collections from chat, including scalar, BM25, dense, and hybrid queries.- [iOS-SMS-Bomber](https://github.com/Mianyang1999/iOS-SMS-Bomber) - Turn obfuscated Python scripts into a native iOS app (IPA): briefcase 0.3.19 + toga-iOS pipeline with a GitHub Actions workflow that builds an unsigned IPA in the cloud on macOS runners; one-tap GUI for SMS/phone-bomb tool scripts, fully self-signed install, no Mac required.
+
 
 - [zoahdev/dsh-discussions-radar](https://github.com/zoahdev/dsh-discussions-radar) - Official GitHub Discussions radar: list/filter/search the official boards (Ideas/Q&A/Show Your Plugins!/General/Announcements) (CLI + `discussions_radar` tool).
 - [dsh-case](https://github.com/ZhijiangTang/dsh-case) - Name-case conversion across 8 styles: camel, snake, kebab, Pascal, and more.
