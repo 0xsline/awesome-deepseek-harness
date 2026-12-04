@@ -810,6 +810,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 ## Fun & Lifestyle
 
+- [dsh-work-companion](https://github.com/kanbisennin/dsh-work-companion) - 常驻输入框旁的工作陪伴桌宠：等待/思考/说话三段动画跟随 agent 状态切换，可为每个状态导入自定义 GIF，并支持速度、大小、间距调节。
+
 - [Iven Pet](https://github.com/IvenKooLab/desktop-pet) - macOS / Windows 独立 3D 绒质桌宠，支持动作轮播、鼠标互动，以及 DSH、ZCode 的本地工作状态联动。
 
 - [dsh-nexttavern](https://github.com/a86582751/dsh-nexttavern) - 面向 DSH 0.1.7-rc.2 / Web 的角色扮演：角色卡导入与创作、世界线、世界书和分层长期记忆。
