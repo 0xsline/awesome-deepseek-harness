@@ -504,6 +504,7 @@ Management panel: Settings → Plugins.
 - [harness-unity-bridge](https://github.com/WarrenMondeville/agents-unity-bridge) - File-based bridge that lets DeepSeek Harness control the Unity Editor: run EditMode/PlayMode tests, compile scripts, refresh assets, read console logs, control Play Mode, and build — via a deterministic Python CLI, a Unity UPM package, and an installable DSH skill (`unity-bridge`).
 - [xingzhen199186/dsh-jev-ultrafast](https://github.com/xingzhen199186/dsh-jev-ultrafast) - Drive a real browser from one natural-language goal: a decision service picks each operation and element, so a DSH session spends one tool call.
 - [dsh-codex-computer-use](https://github.com/Han-1413141/dsh-codex-computer-use) - Let a DSH model inspect and operate Windows applications through an installed Codex Computer Use runtime, with per-session app approval.
+- [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - Use the DSH on your computer from a phone or another computer: QR pairing, sessions, messages, approvals, file uploads and images, read-aloud and voice input; LAN, Tailscale, Cloudflare tunnels, self-hosted and multi-user relays coexist; remote window, A/B collaboration and whole-setup migration; file writes, commands and folder management are off by default. (Formerly dsh-mini-remote.)
 
 ## Models & Inference
 
