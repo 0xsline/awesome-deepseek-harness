@@ -932,6 +932,7 @@ Management panel: Settings → Plugins.
 - [WJDdidi-1/dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) - Preflight for plugin authors: packs the plugin the way npm would, installs the tarball, imports the root export the loader mounts and mounts the panel, so a `files` list that forgets `client.js` or a bundle the host would drop fails before release; also `init`, `dev` (reload against a running app) and `release`.
 - [WJDdidi-1/dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) - A ~70-line plugin to copy from: one sidebar tab, a host half, a bundle manifest and a passing preflight, installable with `dsh plugin add dsh-plugin-example`.
 - [westtrade/dsh-plugin-showcase](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-plugin-showcase) - Plugin showcase: a catalog page of community DSH plugins with images, descriptions, stars and GitHub links, plus install/remove buttons that run dsh plugin add for you.
+- [dsh-go-ios-armor-fixes](https://github.com/Mianyang1999/dsh-go-ios-armor-fixes) - iOS fixes for the dsh-go-combined-ios unrestricted plugin for DSH Go: the engine no longer hangs on startup, permission presets stop erroring, and the panel stops reporting a false "armor broken"; ships full source, git-applicable patches, offline install tooling, and a CI that installs from the static registry with standard npm.
 
 ## Runtime & Operations
 
@@ -1051,7 +1052,8 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-codemode](https://github.com/Yum-wu/dsh-plugin-codemode) - JavaScript orchestration over DeepSeek Harness tools using Node.js VM or QuickJS WebAssembly backends.
 - [dsh-tray](https://github.com/liulifu/dsh-tray) - Windows system-tray guardian for DeepSeek Harness: launch/stop/restart the dsh service, multi-profile port bindings, snapshot-based quick recovery, plugin enable/disable, SQLite version ledger, and a client sentinel that detects a plugin failing to load, disables it and restores DSH.
 
-- [zilliztech/dsh-milvus](https://github.com/zilliztech/dsh-milvus) - Read-only DSH Web plugin for inspecting and searching Milvus or Zilliz Cloud collections from chat, including scalar, BM25, dense, and hybrid queries.
+- [zilliztech/dsh-milvus](https://github.com/zilliztech/dsh-milvus) - Read-only DSH Web plugin for inspecting and searching Milvus or Zilliz Cloud collections from chat, including scalar, BM25, dense, and hybrid queries.- [iOS-SMS-Bomber](https://github.com/Mianyang1999/iOS-SMS-Bomber) - Turn obfuscated Python scripts into a native iOS app (IPA): briefcase 0.3.19 + toga-iOS pipeline with a GitHub Actions workflow that builds an unsigned IPA in the cloud on macOS runners; one-tap GUI for SMS/phone-bomb tool scripts, fully self-signed install, no Mac required.
+
 
 - [zoahdev/dsh-discussions-radar](https://github.com/zoahdev/dsh-discussions-radar) - Official GitHub Discussions radar: list/filter/search the official boards (Ideas/Q&A/Show Your Plugins!/General/Announcements) (CLI + `discussions_radar` tool).
 - [dsh-case](https://github.com/ZhijiangTang/dsh-case) - Name-case conversion across 8 styles: camel, snake, kebab, Pascal, and more.
