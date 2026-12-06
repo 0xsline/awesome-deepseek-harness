@@ -257,6 +257,7 @@ Management panel: Settings → Plugins.
 - [DocsMint](https://github.com/HiAi-gg/dsh-docsmint) - Workspace panel and agent tools for document search, reading, creation and updates through Cloud OAuth or self-hosted API keys.
 
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - Learning-mode agent preset plus a sidebar knowledge-base panel: answers retrieve topic library → global topics → model knowledge → web in that order, citing the source on a hit and marking unverified misses; cards are grouped by source file and linked to related cards, with archive, verify and AI-correction actions (npm: `dsh-study-mode`).
+- [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - Adds a `memory_search` tool over a human-curated memory library: the AI distills session trajectories into draft cards, a person approves each card before it is stored, and every card keeps its source, reviewer and status.
 
 ## Input & Editing
 
@@ -693,6 +694,7 @@ Management panel: Settings → Plugins.
 - [huuthuan-nguyen/dsh-knowcode](https://github.com/huuthuan-nguyen/dsh-knowcode) - Code graph and knowledge base over an embedded FalkorDB: AST symbols, caller/callee tracing, refactor blast radius, affected-test discovery, clone detection, cross-language porting contracts and spec-to-code traceability.
 - [dsh-visual-edit](https://github.com/Han-1413141/dsh-visual-edit) - Select elements, draw arrows or frame areas in DSH previews, send visual feedback to chat and compare before-and-after snapshots.
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - Compare two running Vite implementations in DSH conversations, choose blind, and review adoption against current project edits.
+- [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - Adds an `ai_review` tool: an independent judge model from a different model family reviews code, docs or plans against a rubric, with line-numbered evidence, deterministic quote verification and a structured verdict.
 
 ## Security & Governance
 
