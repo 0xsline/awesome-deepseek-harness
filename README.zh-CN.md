@@ -1096,6 +1096,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [awesome-whale-girl](https://github.com/wytyKen/awesome-whale-girl) - DeepSeek 鲸鱼娘（蓝色大肥鱼）生态的精选列表：素材、人格设定、记忆、QQ / 微信 / B 站接入、桌宠与语音，中英双语。
 - [DeepSeek Harness Handbook](https://github.com/sandbaseai/deepseek-harness-handbook) - 从 Agent 视角讲解 DSH 运行、扩展与排障的来源可追溯手册，提供 162 篇英文 canonical 指南、189 份多语言文档、可搜索的 [Awesome 资源地图](https://sandbaseai.github.io/deepseek-harness-handbook/awesome-deepseek-harness-resources.html)，以及 Install Doctor 和 Failure Router 速查工具
 - [DeepSeek Harness Anatomy](https://github.com/ChenYu1991ppak/deepseek-harness-anatomy) - 17 章渐进式源码研读教程，逐层拆解 DSH 工程骨架，从最小 agent 循环到端到端多智能体系统，每章配可运行的 Python 教学代码。
+- [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - 10 章渐进式 TypeScript 教程（每章仅 15~85 行新增代码），1:1 严格对照官方 DSH 源码包（插件内核、LIFO 清理、审批门卫、对话树、Spill/压缩、只读沙箱、Skills/MCP、自进化热重载），附免 API Key [在线模拟终端](https://jklhlil01.github.io/learn-deepseek-harness/) 与 [交互式架构图解站](https://jklhlil01.github.io/learn-deepseek-harness/guide/)。
 - [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - 带日期的 AI harness 系统提示词与工具定义存档，包含实抓和转述资料，以及一份 DSH 提示词抓取记录。
 - [pydsh](https://github.com/ChenYu1991ppak/Pydsh) - DSH 的最小 Python 教学复刻：Cordis 插件容器、agent 循环、会话事件流与 LLM 软映射层——一条命令、零配置。
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 中文 Vibe Coding 教程，设有 DeepSeek Harness 专题：保姆级入门、服务器部署、Agent 预设详解、极简模式实测与精选插件推荐。
