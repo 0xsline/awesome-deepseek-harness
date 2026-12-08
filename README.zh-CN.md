@@ -297,6 +297,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [JohnXu22786/snippet-expander](https://github.com/JohnXu22786/snippet-expander) - Steno：发送前的行内 #tag 快捷展开——多库、别名、{{变量}}、递归防护。
 - [opencues/opencues](https://github.com/opencues/opencues/tree/master/integrations/dsh) - 输入框内的同义词提示与下划线补全：行尾输入 `_` 即自动填充，拼写错误随打随标。走 `ctx.llm`，无需自备 API key。
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - 列出当前会话通过微信桥实际收到的附件，并按需将其中一个采纳到工作区。
+- [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) - 输入框“改进”按钮：结合匹配的项目文件和当前对话，就地改写键入或听写的草稿，检查链接、数字和代码是否保留、提到的文件是否存在，并可撤销。可选在发送时自动改进，短回复直接发送。MIT。
 
 ## UI, Themes & Interaction
 
