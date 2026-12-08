@@ -202,6 +202,7 @@ Management panel: Settings → Plugins.
 - [MountBatten718/dsh-session-handoff](https://github.com/MountBatten718/dsh-session-handoff) - Session handoff: `/handoff` summarizes recent turns with an LLM, opens a new session in the same workspace with the summary as its first message, and can trigger automatically when the context window or session size grows. Supports DSH `0.1.0-rc.5`–`rc.8`, `0.1.1-rc.2`, `0.2.0-rc.2` and `0.2.1-rc.2`.
 - [YunongDai2005/dsh-theone](https://github.com/YunongDai2005/dsh-theone) - One main chat: each message is routed to the topic it belongs to and continued in that topic's own session and project folder; misroutes can be moved in one click and undone.
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - Replaces the oldest span of a session's visible history with one message carrying an extractive index and the path of a lossless local archive, so each request sends fewer tokens.
+- [AI Context & Session Memory · WarmPass](https://github.com/zhiyuanvision-lang/WarmPass) - Distills local coding-agent sessions into a short handoff capsule so another agent can resume.
 
 ## Memory & Knowledge
 
@@ -257,6 +258,7 @@ Management panel: Settings → Plugins.
 - [DocsMint](https://github.com/HiAi-gg/dsh-docsmint) - Workspace panel and agent tools for document search, reading, creation and updates through Cloud OAuth or self-hosted API keys.
 
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - Learning-mode agent preset plus a sidebar knowledge-base panel: answers retrieve topic library → global topics → model knowledge → web in that order, citing the source on a hit and marking unverified misses; cards are grouped by source file and linked to related cards, with archive, verify and AI-correction actions (npm: `dsh-study-mode`).
+- [Markdown Notes & Agent Memory · BothPage](https://github.com/zhiyuanvision-lang/BothPage) - Local Markdown + Git notes and project memory co-maintained by developers and agents.
 
 ## Input & Editing
 
@@ -693,6 +695,8 @@ Management panel: Settings → Plugins.
 - [huuthuan-nguyen/dsh-knowcode](https://github.com/huuthuan-nguyen/dsh-knowcode) - Code graph and knowledge base over an embedded FalkorDB: AST symbols, caller/callee tracing, refactor blast radius, affected-test discovery, clone detection, cross-language porting contracts and spec-to-code traceability.
 - [dsh-visual-edit](https://github.com/Han-1413141/dsh-visual-edit) - Select elements, draw arrows or frame areas in DSH previews, send visual feedback to chat and compare before-and-after snapshots.
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - Compare two running Vite implementations in DSH conversations, choose blind, and review adoption against current project edits.
+- [AI Refactor & Bugfix Guard · KeepFix](https://github.com/zhiyuanvision-lang/KeepFix) - Guards historical bug fixes: warns before agent edits and flags deleted or reordered fix code.
+- [Git Diff & AI Code Review · ClaimDiff](https://github.com/zhiyuanvision-lang/ClaimDiff) - Local Git diff & AI code review panel: groups multi-file AI edits by feature and flags unimplemented claims and silent edits.
 
 ## Security & Governance
 
@@ -757,6 +761,7 @@ Management panel: Settings → Plugins.
 - [pdf-background-gray-codex-skill](https://github.com/zjsthmjialin/pdf-background-gray-codex-skill) - Whitens gray/off-white scan backgrounds in image-based PDFs while preserving resolution, page geometry and anti-aliased text edges (lossless Flate write-back) via a single Python script.
 - [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - Verifiable research-report engine for DeepSeek Harness: content-addressed evidence ledger (claim-to-snapshot binding, tamper-evident) and versioned sealed reports with per-claim verification verdicts and a manifest SHA-256 seal.
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel for DSH: turns a storyboard JSON into a 1080x1920 vertical promo video rendered with Remotion (7 tools: doctor, setup, catalog, guide, validate, render, verify).
+- [Markdown Mindmap · Inkmap](https://github.com/zhiyuanvision-lang/InkMap) - Opens local Markdown as a two-way editable mind map with Mermaid flowcharts.
 
 ## Office & Documents
 
@@ -1086,6 +1091,7 @@ Management panel: Settings → Plugins.
 - [westtrade/dsh-moleculer](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-moleculer) - Moleculer integration: joins a Moleculer mesh, publishes every service as a model tool, exposes the same set over MCP and reports service joins, leaves and changes to the running model.
 
 - [dsh-download-file](https://github.com/zchrissirhcz/dsh-download-file) - Save any URL (intranet GitLab raw, public GitHub, etc.) to a local file — text or binary — with a text preview and skip-on-exists.
+- [Visual Modular Workflow & DAG · WireDag](https://github.com/zhiyuanvision-lang/WireDag) - Visual polyglot workflow DAG with cached incremental reruns and contract checks.
 
 ## Related
 

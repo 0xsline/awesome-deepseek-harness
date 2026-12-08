@@ -201,6 +201,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [MountBatten718/dsh-session-handoff](https://github.com/MountBatten718/dsh-session-handoff) - 会话接力：`/handoff` 用 LLM 总结最近的对话轮次，在同一工作区新建会话并把总结作为首条消息注入后自动打开；上下文或会话体积变大时也可自动触发。支持 DSH `0.1.0-rc.5`–`rc.8`、`0.1.1-rc.2`、`0.2.0-rc.2` 与 `0.2.1-rc.2`。
 - [YunongDai2005/dsh-theone](https://github.com/YunongDai2005/dsh-theone) - 只开一个主聊天：每条消息自动分到所属话题，在该话题自己的会话和项目文件夹里继续；分错可一键换话题，也可撤销。
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - 把会话可见历史里最老的一段替换成一条消息，消息中带抽取式的一行索引和无损本地归档的路径，使每轮请求携带的 token 变少。
+- [AI 上下文与对话记忆同步 · WarmPass](https://github.com/zhiyuanvision-lang/WarmPass) - 把本机编程智能体会话压成简短交接摘要，换工具后接着做。
 
 ## Memory & Knowledge
 
@@ -254,6 +255,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DocsMint](https://github.com/HiAi-gg/dsh-docsmint) - 工作区面板与智能体工具，支持文档搜索、读取、创建和更新，可连接 Cloud OAuth 或自托管 API 密钥。
 
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - 学习模式 agent 预设 + 侧边栏知识库面板：回答按 主题库 → 全局主题 → 模型知识 → 网络 四级检索，命中标出处、查不到标未验证；面板按出处文件分组、卡片互链，支持归档/核实/AI 校验补充（npm：`dsh-study-mode`）。
+- [AI 研发与实验笔记 · BothPage](https://github.com/zhiyuanvision-lang/BothPage) - 由开发者与智能体共同维护的本机 Markdown + Git 笔记与项目记忆。
 
 ## Input & Editing
 
@@ -690,6 +692,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huuthuan-nguyen/dsh-knowcode](https://github.com/huuthuan-nguyen/dsh-knowcode) - 基于内嵌 FalkorDB 的代码图谱与知识库：AST 符号、调用链追溯、重构影响面、受影响测试发现、克隆检测、跨语言移植契约与规格到代码的可追溯性。
 - [dsh-visual-edit](https://github.com/Han-1413141/dsh-visual-edit) - 在 DSH 预览中点选元素、画箭头或框选区域，将修改意见加入对话，并查看更新前后的截图对比。
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - 在 DSH 主对话中比较两版真实运行的 Vite 应用、盲选，并结合项目当前改动审查采用。
+- [AI 代码重构防误删与防回归 · KeepFix](https://github.com/zhiyuanvision-lang/KeepFix) - 守住历史 Bug 修复：智能体改代码前提醒，修复被删除或顺序颠倒时标出。
+- [Git 代码审查与改动对比 · ClaimDiff](https://github.com/zhiyuanvision-lang/ClaimDiff) - 本地 Git diff 与 AI 代码审查面板：按功能点聚合跨文件改动，预警漏改与暗改。
 
 ## Security & Governance
 
@@ -756,6 +760,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [JohnXu22786/docgen](https://github.com/JohnXu22786/docgen) - 文档工坊技能包：纯提示词（Agent Skills）文档生成——README、PR 描述、changelog 与代码审查；零第三方依赖。
 - [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - DeepSeek Harness 可核查研究报告引擎：内容寻址证据账本（claim ↔ 快照绑定、防篡改）与版本化封存报告，每条 claim 带核查结论，manifest SHA-256 封印报告目录。
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel（精酿）的 DSH 插件：把分镜 JSON 渲染成 1080×1920 竖版宣传片（Remotion），含 doctor、setup、catalog、guide、validate、render、verify 共 7 个工具。
+- [Markdown 思维导图 · Inkmap](https://github.com/zhiyuanvision-lang/InkMap) - 把本地 Markdown 打开为可双向编辑的思维导图与 Mermaid 流程图。
 
 ## Office & Documents
 
@@ -1088,6 +1093,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [westtrade/dsh-moleculer](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-moleculer) - Moleculer 集成：接入 Moleculer 网格，把每个服务发布为模型工具，同时以 MCP 暴露同一组工具，并把服务上下线变化告知模型。
 
 - [dsh-download-file](https://github.com/zchrissirhcz/dsh-download-file) - 把任意 URL（内网 GitLab raw、公网 GitHub 等）保存为本地文件，文本/二进制皆可，带文本预览与「已存在即跳过」。
+- [可视化模块编排与工作流 · WireDag](https://github.com/zhiyuanvision-lang/WireDag) - 可视化多语言工作流有向无环图，缓存增量续跑并校验模块契约。
 
 ## Related
 
