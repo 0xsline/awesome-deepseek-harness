@@ -736,6 +736,7 @@ Management panel: Settings → Plugins.
 
 - [01men/ybkkasi](https://github.com/01men/ybkkasi) - Enterprise AI asset governance: registers MCP servers, skills, agents, AI apps, model channels, SaaS connectors and NAS storage in one self-hosted ledger with lifecycle state machines, per-tool RBAC, department x agent x skill cost attribution, dependency topology and an append-only audit trail.
 - [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) - Per-turn counter for persistent operations: it reminds the model, then stops and asks before going further. Read-only actions are not counted.
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs the Windows DSH desktop app's commands, files, search and GUI terminal inside a WSL 2 distro, so the agent works in a POSIX login shell instead of PowerShell/cmd; confined commands run under bubblewrap in a systemd user scope and fail closed without bwrap, file access reads ext4 directly, enforcement is `partial` with the gaps listed.
 
 ## Output & Deliverables
 

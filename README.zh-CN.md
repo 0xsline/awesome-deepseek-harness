@@ -734,6 +734,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [01men/ybkkasi](https://github.com/01men/ybkkasi) - 企业 AI 资产治理：把 MCP 服务、Skill、Agent、AI 应用、模型渠道、SaaS 连接器与 NAS 存储登记进同一套自托管台账，带生命周期状态机、逐工具 RBAC、部门 x Agent x Skill 三维成本归因、依赖拓扑与可追加审计日志。
 - [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) - 持久化操作的逐轮计数器：先提醒模型，再在继续之前停下来询问；只读操作不计入。
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 把 Windows 上 DSH 桌面应用的命令、文件、搜索与 GUI 终端放进 WSL 2 发行版执行，模型拿到的是 POSIX 登录 shell 而不是 PowerShell/cmd；受限命令在发行版内跑 bubblewrap + systemd 会话 scope，缺 bwrap 时失败关闭，文件直读 ext4，`enforcement: partial` 与已知缺口一并声明。
 
 ## Output & Deliverables
 
