@@ -656,6 +656,7 @@ Management panel: Settings → Plugins.
 - [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) - Structured Git tools (status/diff/log/branch/stage/commit/stash/show) with a destructive-command guard.
 - [dsh-plugin-check](https://github.com/dsh-external/dsh-plugin-check) - Plugin health checks (manifest/patch format/build pitfalls/hub status).
 - [dsh-plugin-pub-review](https://github.com/weopenfire-git/dsh-plugin-pub-review) - Publish-readiness review for DSH plugins: official docs freshness check, 30+ static checks with a Ready/Not-Ready verdict, and publish preflight + command guidance.
+- [Git Diff 审查 · ClaimDiff](https://github.com/zhiyuanvision-lang/ClaimDiff) - Local Git diff & AI code review sidebar panel: aggregates massive multi-file agent diffs by feature, catches unimplemented claims & silent edits, and supports feature-level commit/revert.
 - [dsh-ops-skill](https://github.com/dragon43pp/dsh-ops-skill) - Read-only DSH runtime reliability kit: versioned redacted state contracts, protected snapshots, review-oriented upgrade diffs, and isolated regression checks; no privileged Docker default. *Folder-based Skill; not a DSH profile bundle.*
 - [dsh-verification-receipt](https://github.com/030611/dsh-verification-receipt) - Writes local JSONL summaries of per-turn tool counts and coarse verification signals without storing prompts, tool arguments, or result text.
 - [dsh-inspect](https://github.com/dsh-external/dsh-inspect) - Adversarial checkup → fix → review loop.
