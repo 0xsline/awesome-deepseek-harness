@@ -765,6 +765,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) - 按声明的主键连接两张表，按声明字段与容差比对，输出 Markdown 报告、JSON 结果与差异工作簿；只报告差异，不裁决对错。
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - 核对发票台账：按代码与号码识别重复、核对算式一致性、付款方不一致、日期异常与模板占位符，输出异常清单与工作簿。
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - 把 .docx、.xlsx、.xlsm、.csv、.tsv 中的表格转换成规则核查器可读的 table JSON；识别不了时明确报告，不做猜测。
+- [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) - 零依赖 DSH 科研论文工作台：常驻毫秒级 PDF 双语对照、1–100 自由并发持久翻译、120k 上下文自适应深度精讲、原生 DSH 会话联动、规则+AI 双层自动分类管理、全局 UI 暗黑主题、可配置提示词/术语表与学科预设、多源学术/知网检索（arXiv/OpenAlex/Crossref/PubMed/Semantic Scholar/CNKI）、双语 PDF 与 Obsidian 同步。默认纯本地解析、索引与阅读，论文与笔记不出本机；仅在你主动调用已配置模型、云端 PaddleOCR 或在线检索时向对应服务发送必要文本。
 
 ## Notifications & Channels
 
