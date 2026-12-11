@@ -157,6 +157,7 @@ Management panel: Settings → Plugins.
 
 ## Context & Search
 
+- [dsh-session-search](https://github.com/lmx494/dsh-session-search) - Cross-session body search for DeepSeek Harness: literal substring matching over the session logs the caller is authorized to see (Chinese single characters included), hits shown as session title + role + context snippet, and one click jumps to the session and highlights the matched line.
 - [ymck-x/dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) - Injects a small continuity pointer at the start of a new session, naming the previous session and any handoff file, and reuses DSH's own compaction summary when there is no handoff file.
 - [zoahdev/dsh-github-intelligence](https://github.com/zoahdev/dsh-github-intelligence) - Read-only developer-intelligence tools across 16 ecosystems (GitHub, GitLab, Gitee, npm, PyPI, crates.io, Docker Hub, Hugging Face, Hacker News, Stack Overflow, Reddit, dev.to, RubyGems, NuGet, Go, ArXiv) with TTL caching and no API key.
 - [youdotcom-oss/dsh-plugin-youcom](https://github.com/youdotcom-oss/dsh-plugin-youcom) - You.com web search and page-fetch providers for DeepSeek Harness, returning source lists and extracted page text through a configurable API key and endpoint.
