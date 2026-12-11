@@ -766,6 +766,7 @@ Management panel: Settings → Plugins.
 - [dsh-excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) - Joins two spreadsheets on a declared key and compares declared fields within declared tolerances, producing a Markdown report, a JSON result and a diff workbook; it reports differences rather than adjudicating them.
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - Checks an invoice ledger for duplicates keyed on code + number, arithmetic consistency, payer mismatch, date anomalies and template placeholders, and emits an anomaly list plus a workbook.
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - Converts tables in .docx, .xlsx, .xlsm, .csv and .tsv files into the table JSON consumed by the rule checkers, and reports when it could not rather than guessing.
+- [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) - Zero-dependency DSH academic paper workbench: resident millisecond PDF bilingual reader, 1–100 concurrent persistent translation with Prefix-Cache optimization, 120k-context adaptive deep explainer, native DSH sessions, rule+AI hybrid auto-classification, global dark theme, customizable prompts/glossaries/presets (UI + public RPC/HTTP API), multi-source academic search (arXiv/OpenAlex/Crossref/PubMed/Semantic Scholar/CNKI), bilingual PDF export, and Obsidian sync. Local-first by default — PDFs and notes stay on your machine; data leaves only when invoking your configured LLM, PaddleOCR, or search endpoints.
 
 ## Notifications & Channels
 
