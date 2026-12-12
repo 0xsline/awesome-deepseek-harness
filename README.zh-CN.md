@@ -153,6 +153,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [westtrade/dsh-cron-schedule](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-cron-schedule) - 定时任务：到点在工作区目录中新建对话并交给它任务，支持 cron 预设、按任务选模型、补跑或跳过漏掉的运行，并提供 cron_* 工具给模型。
 - [westtrade/dsh-goal-vector](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-goal-vector) - 目标向量：命名的优先级目标清单，对话采用后模型在整个会话中遵循；带管理页、输入框选择器和 goal_vector_* 工具。
 - [mili1360/dsh-proactive](https://github.com/mili1360/dsh-proactive) - 在长任务于回合结束之后跑完时唤醒会话，并让模型自己安排唤醒（一次、固定间隔或带抖动的 cron），受静默时段与每日预算限制。
+- [dsh-broadcast](https://github.com/Yyhy110421/dsh-broadcast) - 把一条指令发给选中的多个 DSH 会话，支持附件与可选的结果汇总。
+- [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - 持久等待文件出现、文件修改或进程退出，条件满足后自动唤醒原会话。
+- [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - 在需要人工参与的步骤暂停任务，显示带有完成、跳过与取消操作的原生确认卡片。
 
 ## Context & Search
 
@@ -382,6 +385,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [Ragnoryok1/dsh-client-locale-ru](https://github.com/Ragnoryok1/dsh-client-locale-ru) - 为 Web 界面提供俄语（ru）语言包：584 个 namespace、67,724 条字符串，含 520 个第三方插件词典，以及俄语复数形式与排版。
 - [jjoni12/dsh-locale-ko](https://github.com/jjoni12/dsh-locale-ko) - 韩语界面语言包，通过官方语言包 API 在 设置 → 通用 → 语言 中添加韩语（한국어）。
+- [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - 一键收起或展开工作区上方的侧栏入口组，并在 localStorage 中保存状态。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 版 DSH 0.2.1-rc.5 的永久删除对话增强，支持嵌套子代理清理、原生确认弹窗和中断重试，需按仓库说明从源码安装。
@@ -561,6 +565,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-mini-remote](https://github.com/xingzhen199186/dsh-mini-remote) - DSH 会话的手机网页遥控端：三种显示模式（只看最新结论 / 聊天 / 含 diff 的完整执行轨迹），局域网、Tailscale 或 Cloudflare Tunnel 三条路径各自扫码配对，手机端可排队下发指令、应答审批与提问卡片，并支持飞书长连接通道。
 - [dsh-windows-computer-use](https://github.com/shinji00222/dsh-windows-computer-use) - Windows 电脑控制（C# 原生引擎）：纯文本模型读取 UI Automation 控件、批量填表并回读；控件重新渲染后按唯一身份找回；验证码拒绝代填，通过 DSH 审批框交给用户；Esc 随时停止。
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - 用企业微信智能机器人在手机上遥控 DSH Desktop 会话：切换会话与模型、收任务结果和生成的文件、审批与回答提问、向运行中的任务插话；在 Desktop 设置页扫码完成配置。
+- [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - 让内置浏览器窗口不抢前台焦点、不遮挡其他窗口，同时保留浏览器操作能力，仅支持 Windows。
 
 ## Models & Inference
 
@@ -734,6 +739,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [01men/ybkkasi](https://github.com/01men/ybkkasi) - 企业 AI 资产治理：把 MCP 服务、Skill、Agent、AI 应用、模型渠道、SaaS 连接器与 NAS 存储登记进同一套自托管台账，带生命周期状态机、逐工具 RBAC、部门 x Agent x Skill 三维成本归因、依赖拓扑与可追加审计日志。
 - [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) - 持久化操作的逐轮计数器：先提醒模型，再在继续之前停下来询问；只读操作不计入。
+- [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - 只读检查 AGENTS.md、SKILL.md 与插件提示文件中的规则冲突，并给出文件与行号建议。
 
 ## Output & Deliverables
 
@@ -986,6 +992,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [tagayamajin/dsh-backup-skill](https://github.com/tagayamajin/dsh-backup-skill) - DSH 技能（非插件）：把插件、profile、插件配置、离线 node_modules 与历史会话打包成一个迁移包（内含同版本安装包），并在新机恢复时校验依赖、改写 `.modules.yaml` 路径、检测恢复期间 DSH 被重启——DSH 无法启动时同样可用。
 - [maple564/dsh-on-android](https://github.com/maple564/dsh-on-android) - 在 Android 的 PRoot/Alpine（musl、aarch64）沙箱里运行 `dsh web`：一条命令安装、`dsh-go` 启动器，并解决 node-pty 的 glibc 预编译包、`--expose-internals` 不能进 `NODE_OPTIONS`、`DSH_PERMISSION_MODE` 只认启动环境、容器内缺 workspace-write 后端四个问题；把手机挂载目录（`/var/minis/mounts/Documents/...`）注册为工作区，让 harness 直接读写手机文件。
 - [mili1360/dsh-session-vacuum](https://github.com/mili1360/dsh-session-vacuum) - 在磁盘上删除会话日志中只写不读的流式碎片行，使长会话加载时展开的对象数变少；替换文件前按加载器契约自校验，原文件保留为 .orig。
+- [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - 检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。
+- [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - 为白名单内的 Windows 系统设置创建快照并比较变化，支持恢复注册表、hosts 与用户环境变量。
 
 ## Domain & Specialist Skills
 
@@ -1088,6 +1096,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [westtrade/dsh-moleculer](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-moleculer) - Moleculer 集成：接入 Moleculer 网格，把每个服务发布为模型工具，同时以 MCP 暴露同一组工具，并把服务上下线变化告知模型。
 
 - [dsh-download-file](https://github.com/zchrissirhcz/dsh-download-file) - 把任意 URL（内网 GitLab raw、公网 GitHub 等）保存为本地文件，文本/二进制皆可，带文本预览与「已存在即跳过」。
+- [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - 通过基线快照识别并最小化或关闭任务期间新开的窗口，仅支持 Windows。
 
 ## Related
 
