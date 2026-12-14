@@ -382,6 +382,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [Ragnoryok1/dsh-client-locale-ru](https://github.com/Ragnoryok1/dsh-client-locale-ru) - 为 Web 界面提供俄语（ru）语言包：584 个 namespace、67,724 条字符串，含 520 个第三方插件词典，以及俄语复数形式与排版。
 - [jjoni12/dsh-locale-ko](https://github.com/jjoni12/dsh-locale-ko) - 韩语界面语言包，通过官方语言包 API 在 设置 → 通用 → 语言 中添加韩语（한국어）。
+- [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - 分屏工作区：不限数量的真实会话支持左右、上下、2×2 与自动网格排布，可拖动缩放的浮窗，以及应用内独立窗口和桌面端系统窗口。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 版 DSH 0.2.1-rc.5 的永久删除对话增强，支持嵌套子代理清理、原生确认弹窗和中断重试，需按仓库说明从源码安装。
@@ -632,6 +633,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-subagent-custom](https://github.com/xingzhen199186/dsh-subagent-custom) - 子代理模型管控：由 Jev 判定本轮任务类别，再把子代理自身的请求改写为该类别对应的 provider、model 与推理强度；会话内可用继承/自动/手动三种方式指定模型，每个角色可带一条先于任务注入的前置提示词，并记录最近的派发流水。
 - [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) - DSH 模型整理：隐藏用不到的模型，给模型和渠道改备注名（保留厂商计费后缀），用箭头调整模型与渠道排序。只改显示，不重写渠道配置。
 - [cursor-to-dsh](https://github.com/lukeinx/cursor-to-dsh) - 通过官方 `@cursor/sdk` 和自己的 API Key，把 Cursor 模型注册为 DSH 的 `cursor` 提供方：实时模型目录与推理强度，每个 DSH 会话复用一个 Cursor agent 只发新增内容，Cursor 内置工具关闭，工具由 DSH 执行并在同一个 Cursor run 里继续。
+- [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - 声明式自动思考档位：Auto 解析为模型声明的默认档，会话标题、上下文压缩、自动复审等廉价调用自动降到 low；悬浮窗实时显示每次请求的档位决策，另有并行工作策略开关。
 
 ## Git & Engineering
 
@@ -807,6 +809,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - 通过 /call-me iPhone 应用在运行需要回答时给用户的手机打电话：Agent 把问题读出来，用户口头回答，回答以文字形式回到运行中。该应用为付费订阅。
 - [SteelUnion/dsh-softsensor-hub](https://github.com/SteelUnion/dsh-softsensor-hub) - DSH 事件中枢：采集器产生事件，规则将其分级为 critical/warn/info，存储层留存供事后查看；自身从不代为执行。
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - 带持久化串行队列的微信通道：消息先落盘，每次只回一条，未完成的工作可在重启后继续。
+- [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - 模型输出时演奏生成式背景音乐，完成、审批/等待、思考与工具执行各有可配置提示音；全部由 Web Audio 本地合成，包内无音频素材、运行时不联网。
 
 ## Fun & Lifestyle
 

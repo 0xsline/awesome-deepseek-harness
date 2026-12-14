@@ -381,6 +381,7 @@ Management panel: Settings → Plugins.
 - [01men/DeptAI-UI-DSH](https://github.com/01men/DeptAI-UI-DSH) - Collaboration front-office for AI agents and humans: department boards, tickets, approvals and industry calculations run inside the DSH conversation and panel, so agents do the work in chat while humans stay accountable in the panel. It calls the 01men/ybkkasi governance base over existing contracts instead of re-implementing governance.
 - [LUgABeEEE/dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) - Lightweight sidebar UI: five fold switches, three density presets and three width presets, from one footer row plus a settings section; no dependencies, no host service.
 - [Ragnoryok1/dsh-client-locale-ru](https://github.com/Ragnoryok1/dsh-client-locale-ru) - Russian (ru) language pack for the Web GUI: 584 namespaces and 67,724 strings, including dictionaries of 520 third-party plugins, with ru plural forms and screen typography.
+- [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - Split-screen workspace: unlimited real sessions in side-by-side, stacked, 2x2 or auto-grid layouts, draggable and resizable floating panes, plus in-app and native system windows on Desktop.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Windows desktop enhancement for DSH 0.2.1-rc.5 that permanently deletes conversations and nested subagents, with native confirmation and interrupted-cleanup retry; uses a documented local source installer.
@@ -639,6 +640,7 @@ Management panel: Settings → Plugins.
 - [dsh-subagent-custom](https://github.com/xingzhen199186/dsh-subagent-custom) - Subagent model control: a Jev classifier labels each turn, and the subagent's own request is rewritten to the provider, model and reasoning effort that label maps to; per-session inherit/auto/manual selection, one prompt per role injected ahead of the task, and a ledger of recent dispatches.
 - [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) - Keeps the DSH model selector tidy: hide models, rename models and channels while preserving the provider billing suffix, and reorder both with arrows. Display-only; never rewrites provider configuration.
 - [cursor-to-dsh](https://github.com/lukeinx/cursor-to-dsh) - Cursor models as the `cursor` LLM provider through the official `@cursor/sdk` and your own API key: live model catalog and reasoning efforts, one Cursor agent per DSH session sending only new content, Cursor built-in tools off and DSH tools executed by DSH within the same Cursor run.
+- [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - Declarative automatic thinking depths: Auto resolves to the model's declared default while cheap host-owned calls (session titles, compaction, auto-review) drop to Low, with a live floating overlay of each request's decision and a parallel-work policy switch.
 
 ## Git & Engineering
 
@@ -808,6 +810,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Rings the user's phone through the /call-me iPhone app when a run needs an answer: the agent asks out loud and the spoken reply goes back into the run as text. The app is a paid subscription.
 - [SteelUnion/dsh-softsensor-hub](https://github.com/SteelUnion/dsh-softsensor-hub) - Event hub for DSH: collectors produce events, rules rank them into critical/warn/info, and the store keeps them for later review. It never acts on its own.
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - WeChat channel with a durable serial queue: messages land on disk first, one reply at a time, and unfinished work survives a restart.
+- [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - Generative background music while the agent is outputting, with configurable chimes for completion, approval/waiting, thinking and tool runs; all synthesized locally with Web Audio, no bundled audio assets and no network at runtime.
 
 ## Fun & Lifestyle
 
