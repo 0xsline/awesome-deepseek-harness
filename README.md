@@ -526,6 +526,7 @@ Management panel: Settings → Plugins.
 - [AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) - Local-first desktop, CLI and Docker app that runs DeepSeek Harness as its agent runtime, with WeChat and Feishu channels, per-bot memory, file access and computer use.
 - [deepseek-harness-linux](https://github.com/butterpurse-dot/deepseek-harness-linux) - Community Linux packaging of the official Electron desktop app: AppImage, deb and tar.gz for x64 and arm64, checksums, AppImage auto-update, and an hourly upstream sync.
 - [westtrade/deepseek-desktop](https://github.com/westtrade/deepseek-harness-plugins/tree/main/deepseek-desktop) - Desktop window for DSH on Neutralinojs: boots dsh --profile web, hides to the tray on close, and keeps a single instance instead of opening a second window.
+- [dsh-xlink](https://github.com/July-X/dsh-xlink) - Windows x64 / Intel macOS desktop manager for DSH: install, switch and roll back kernel versions, sandbox-preflight and bisect plugins, and keep a 90-day local usage ledger.
 
 ## Browser & Remote
 
