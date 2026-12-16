@@ -568,6 +568,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Nikodem5/dsh-web-terminal](https://github.com/Nikodem5/dsh-web-terminal) - 在 DSH 工作区内运行多个可交互的终端会话。
 - [dsh-vscode-workbench](https://github.com/tingfeng347/dsh-vscode-workbench) - 在 DSH 中提供带文件浏览器和 Monaco 编辑器的 VS Code 风格工作台。
 - [OmniMux](https://github.com/omnimux-ai/omnimux-client) - 提供基于 DSH 的本地桌面工作台，用于制作电商与创作者短视频。
+- [DSH for Android](https://github.com/bekov001/dsh-android) - 原生 Android 客户端，支持与 DSH 配对、置顶会话和流式接收消息。
 
 ## Browser & Remote
 
