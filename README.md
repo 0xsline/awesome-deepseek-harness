@@ -320,6 +320,7 @@ Management panel: Settings → Plugins.
 - [kadaliao/dsh-prompt-en](https://github.com/kadaliao/dsh-prompt-en) - Adds translations or English corrections under prompts and saves vocabulary for review.
 - [ackniuw/dsh-image-drag-fix](https://github.com/ackniuw/dsh-image-drag-fix) - Fixes image format errors when dragging pictures from QQ or WeChat into DSH on Windows.
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) - Organizes prompt templates in the sidebar and fills variables before inserting a draft into the conversation.
+- [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) - Rewrites a typed or dictated prompt in the composer using the current conversation and relevant project files.
 
 ## UI, Themes & Interaction
 
