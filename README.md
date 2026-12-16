@@ -500,6 +500,7 @@ Management panel: Settings → Plugins.
 - [gabrielbav/dsh-workspace#dsh-plugin-session-delete](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete) - Adds permanent deletion for DSH sessions and workspaces.
 - [khglobal/dsh-universe](https://github.com/khglobal/dsh-universe) - Visualizes sessions, agents and scheduled tasks across workspaces as a live pixel city.
 - [YunongDai2005/dsh-thetwo](https://github.com/YunongDai2005/dsh-thetwo) - Syncs sessions and attachments between paired LAN computers and requests confirmation before handing off tasks.
+- [dsh-iTab](https://github.com/super-new13/dsh-iTab) - Adds browser-style session tabs to the web client with drag reordering and closed-tab recovery.
 
 ## IDE & Clients
 
