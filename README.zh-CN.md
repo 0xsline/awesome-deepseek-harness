@@ -807,6 +807,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [tianacloud/dsh-tiana](https://github.com/tianacloud/dsh-tiana) - 通过 DSH 侧栏的 Tiana 面板发布网页应用、SQLite 数据库和后端 API。
 - [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) - 调用已配置供应商的图像模型生成图片，并将结果整理到图库中。
 - [khglobal/dsh-nocco](https://github.com/khglobal/dsh-nocco) - 根据工作区内的需求描述构建带登录、角色管理和 SQLite 存储的本地网页应用。
+- [liyupi/memecub](https://github.com/liyupi/memecub) - 通过 MemeCub MCP 服务与配套技能搜索表情包并插入文章。
 
 ## Office & Documents
 
