@@ -848,6 +848,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [khglobal/dsh-nocco](https://github.com/khglobal/dsh-nocco) - 根据工作区内的需求描述构建带登录、角色管理和 SQLite 存储的本地网页应用。
 - [liyupi/memecub](https://github.com/liyupi/memecub) - 通过 MemeCub MCP 服务与配套技能搜索表情包并插入文章。
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - 用风格预设制作动态视频，支持 Chrome 和 FFmpeg 本地渲染，导出 MP4 或剪映工程。
+- [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - 管理腾讯会议、读取逐字稿，并使用已配置的模型生成会后文档。
 
 ## Office & Documents
 
