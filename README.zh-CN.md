@@ -514,6 +514,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [benz-ai-x/dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) - 在画布上展示工作区会话关系，支持从已完成的回合创建对话分支。
 - [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - 集中管理多个项目的会话，将提示词分发到对应工作区，并通过提及调用其他项目或机器人。
 - [dsh-session-delete-lite](https://github.com/GTilor/dsh-session-delete) - 在侧栏提供永久删除功能，清除本地会话及其关联缓存与工具输出。
+- [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - 在指定工作区创建会话，可同时提交首条消息。
 
 ## IDE & Clients
 

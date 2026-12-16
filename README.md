@@ -515,6 +515,7 @@ Management panel: Settings → Plugins.
 - [benz-ai-x/dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) - Maps workspace sessions on a canvas and branches conversations from completed turns.
 - [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - Organizes sessions across projects, routes prompts to workspaces and calls other projects or bots by mention.
 - [dsh-session-delete-lite](https://github.com/GTilor/dsh-session-delete) - Adds a sidebar action that permanently removes a local session and its associated cache and tool output.
+- [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - Creates a session in a selected workspace and optionally queues its first message.
 
 ## IDE & Clients
 
