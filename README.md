@@ -156,6 +156,7 @@ Management panel: Settings → Plugins.
 - [mili1360/dsh-proactive](https://github.com/mili1360/dsh-proactive) - Wakes a session when a long background task finishes after the turn has ended, and lets the model schedule its own wake-ups (once, interval, or cron with jitter) under quiet hours and a daily budget.
 - [LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) - Splits a goal into parallel tasks, resumes interrupted work and combines the results into a report.
 - [fatwang2/dsh-projects](https://github.com/fatwang2/dsh-projects) - Organizes project goals on a board and coordinates parallel work across agents.
+- [wychmod/dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) - Dispatches tasks to background sessions and returns their reports to the main conversation.
 
 ## Context & Search
 

@@ -155,6 +155,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [mili1360/dsh-proactive](https://github.com/mili1360/dsh-proactive) - 在长任务于回合结束之后跑完时唤醒会话，并让模型自己安排唤醒（一次、固定间隔或带抖动的 cron），受静默时段与每日预算限制。
 - [LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) - 把目标拆成并行任务，支持中断续跑并将结果汇总为报告。
 - [fatwang2/dsh-projects](https://github.com/fatwang2/dsh-projects) - 通过看板管理项目目标，协调多个智能体并行执行任务。
+- [wychmod/dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) - 将任务分派到后台会话执行，并把报告送回主会话。
 
 ## Context & Search
 
