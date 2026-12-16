@@ -530,6 +530,7 @@ Management panel: Settings → Plugins.
 - [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - Creates a session in a selected workspace and optionally queues its first message.
 - [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - Archives sessions on a schedule using workspace, age, size and title rules, with previews and exclusions.
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) - Maps the main goals and branches of long conversations as a horizontal or vertical tree.
+- [zuoyunlai/dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) - Tracks active windows locally on Windows and generates daily usage statistics, optional AI reports and reminders.
 
 ## IDE & Clients
 

@@ -529,6 +529,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - 在指定工作区创建会话，可同时提交首条消息。
 - [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - 按工作区、时间、体积和标题规则定时归档会话，支持预览和排除列表。
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) - 用横向或纵向树状图展示长会话的主要目标与分支。
+- [zuoyunlai/dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) - 在 Windows 本地记录前台窗口使用情况，生成每日统计、可选的 AI 日报与提醒。
 
 ## IDE & Clients
 
