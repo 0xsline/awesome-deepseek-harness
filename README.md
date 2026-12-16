@@ -497,6 +497,7 @@ Management panel: Settings → Plugins.
 - [answertsundere/dsh-canvas-plugin](https://github.com/answertsundere/dsh-canvas-plugin) - Conversation-branch canvas: full-bleed session lineage graph, fork from any message, parallel runs with live streaming, deterministic branch comparison, and a per-session agent swarm web view.
 - [gabrielbav/dsh-workspace#dsh-plugin-session-delete](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete) - Adds permanent deletion for DSH sessions and workspaces.
 - [khglobal/dsh-universe](https://github.com/khglobal/dsh-universe) - Visualizes sessions, agents and scheduled tasks across workspaces as a live pixel city.
+- [YunongDai2005/dsh-thetwo](https://github.com/YunongDai2005/dsh-thetwo) - Syncs sessions and attachments between paired LAN computers and requests confirmation before handing off tasks.
 
 ## IDE & Clients
 

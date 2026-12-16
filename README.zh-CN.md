@@ -496,6 +496,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [answertsundere/dsh-canvas-plugin](https://github.com/answertsundere/dsh-canvas-plugin) - 会话分支画布：全幅血缘图、任意消息分叉、并行分支实时流式、确定性对比，以及每会话的 Agent 实况蛛网视图。
 - [gabrielbav/dsh-workspace#dsh-plugin-session-delete](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete) - 为 DSH 会话和工作区添加永久删除功能。
 - [khglobal/dsh-universe](https://github.com/khglobal/dsh-universe) - 将不同工作区的会话、智能体和定时任务实时显示为像素城市。
+- [YunongDai2005/dsh-thetwo](https://github.com/YunongDai2005/dsh-thetwo) - 在配对的局域网电脑间同步会话与附件，任务转交前需用户确认。
 
 ## IDE & Clients
 
