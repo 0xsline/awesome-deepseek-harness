@@ -533,6 +533,7 @@ Management panel: Settings → Plugins.
 - [westtrade/deepseek-desktop](https://github.com/westtrade/deepseek-harness-plugins/tree/main/deepseek-desktop) - Desktop window for DSH on Neutralinojs: boots dsh --profile web, hides to the tray on close, and keeps a single instance instead of opening a second window.
 - [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) - Sends approval requests and questions from DSH sessions to a phone and relays replies back to the desktop.
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - Native HarmonyOS client with a companion DSH plugin for sign-in, session updates and notifications.
+- [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - Displays agents, subagents and other content side by side in resizable panels in a DSH web client.
 
 ## Browser & Remote
 

@@ -530,6 +530,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [westtrade/deepseek-desktop](https://github.com/westtrade/deepseek-harness-plugins/tree/main/deepseek-desktop) - DSH 桌面窗口（Neuralino 无关，基于 Neutralinojs）：启动 dsh --profile web，关闭时收进托盘，保持单实例而不再开第二个窗口。
 - [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) - 把 DSH 会话中的授权请求和提问转到手机，并将回复传回桌面端。
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - 原生鸿蒙客户端，配套 DSH 插件提供登录、会话更新与通知。
+- [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - 在 DSH 网页客户端中用可缩放的多栏面板并排查看智能体、子智能体和其他内容。
 
 ## Browser & Remote
 
