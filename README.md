@@ -538,6 +538,7 @@ Management panel: Settings → Plugins.
 - [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) - Sends approval requests and questions from DSH sessions to a phone and relays replies back to the desktop.
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - Native HarmonyOS client with a companion DSH plugin for sign-in, session updates and notifications.
 - [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - Displays agents, subagents and other content side by side in resizable panels in a DSH web client.
+- [Nikodem5/dsh-web-terminal](https://github.com/Nikodem5/dsh-web-terminal) - Runs multiple interactive terminal sessions inside a DSH workspace.
 
 ## Browser & Remote
 

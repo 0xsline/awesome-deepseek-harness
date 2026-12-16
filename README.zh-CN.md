@@ -535,6 +535,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) - 把 DSH 会话中的授权请求和提问转到手机，并将回复传回桌面端。
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - 原生鸿蒙客户端，配套 DSH 插件提供登录、会话更新与通知。
 - [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - 在 DSH 网页客户端中用可缩放的多栏面板并排查看智能体、子智能体和其他内容。
+- [Nikodem5/dsh-web-terminal](https://github.com/Nikodem5/dsh-web-terminal) - 在 DSH 工作区内运行多个可交互的终端会话。
 
 ## Browser & Remote
 
