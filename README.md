@@ -1200,6 +1200,7 @@ Management panel: Settings → Plugins.
 - [DeepSeek](https://deepseek.com) - Official site.
 - [DeepSeekDSH](https://deepseekdsh.com/) - Free independent DeepSeek Harness guides — install, configure, plugins, MCP and troubleshooting, in English and Chinese.
 - [AgentPlugins](https://agentplugins-2v1.pages.dev/) - Indexes DeepSeek Harness and Codex plugins by GitHub stars and recent updates.
+- [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - Teaches DSH architecture through a ten-chapter TypeScript tutorial, browser terminal simulator and interactive lab.
 
 ### Friendly links
 

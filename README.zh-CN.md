@@ -1202,6 +1202,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DeepSeek](https://deepseek.com) - 官方入口
 - [DeepSeekDSH](https://deepseekdsh.com/) - 免费独立的 DeepSeek Harness 指南站——安装、配置、插件、MCP 与排错，中英文。
 - [AgentPlugins](https://agentplugins-2v1.pages.dev/) - 按 GitHub 星标数和近期更新整理 DeepSeek Harness 与 Codex 插件。
+- [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - 通过十章 TypeScript 教程、浏览器终端模拟器和交互实验讲解 DSH 架构。
 
 ### 友情链接
 
