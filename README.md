@@ -614,6 +614,7 @@ Management panel: Settings → Plugins.
 - [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) - Provides a touch-friendly LAN dashboard for inspecting DSH sessions and notifications from a phone.
 - [natgurlain/dsh-browser-agent](https://github.com/natgurlain/dsh-browser-agent) - Pairs a browser extension with DSH so users can approve actions on tabs in Chrome, Brave or Firefox.
 - [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - Connects AgentDeck on iOS and Android to DSH for remote control over ACP.
+- [Minke Computer Use](https://github.com/heerte869-droid/minke) - Controls native macOS apps and Chrome tabs through a companion app on Apple silicon Macs.
 
 ## Models & Inference
 

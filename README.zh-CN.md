@@ -611,6 +611,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) - 提供适合触屏的局域网控制台，可在手机上查看 DSH 会话和通知。
 - [natgurlain/dsh-browser-agent](https://github.com/natgurlain/dsh-browser-agent) - 将浏览器扩展与 DSH 配对，由用户审批对 Chrome、Brave 或 Firefox 标签页的操作。
 - [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - 通过 ACP 将 iOS 和 Android 上的 AgentDeck 接入 DSH，实现远程控制。
+- [Minke Computer Use](https://github.com/heerte869-droid/minke) - 通过 Apple 芯片 Mac 上的配套应用操作原生 macOS 应用和 Chrome 标签页。
 
 ## Models & Inference
 
