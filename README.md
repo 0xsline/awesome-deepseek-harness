@@ -205,6 +205,7 @@ Management panel: Settings → Plugins.
 - [YunongDai2005/dsh-theone](https://github.com/YunongDai2005/dsh-theone) - One main chat: each message is routed to the topic it belongs to and continued in that topic's own session and project folder; misroutes can be moved in one click and undone.
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - Replaces the oldest span of a session's visible history with one message carrying an extractive index and the path of a lossless local archive, so each request sends fewer tokens.
 - [pengfeis/dsh-super-search](https://github.com/pengfeis/dsh-super-search) - Searches session titles, user messages and assistant replies across workspaces while excluding tool output and reasoning.
+- [specstream/dsh-plugin-specstream](https://github.com/specstream/specstream-tools/tree/main/packages/dsh-plugin-specstream) - Adds SpecStream web search, page retrieval and research reports to DSH.
 
 ## Memory & Knowledge
 
