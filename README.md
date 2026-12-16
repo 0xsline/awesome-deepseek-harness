@@ -401,6 +401,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - Groups skills into presets, controls their visibility to users and models, and tracks usage.
 - [dsh-rightbar-quicknav](https://github.com/zuoyunlai/dsh-rightbar-quicknav) - Adds a collapsible icon strip for switching between right sidebar panels.
 - [dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette) - Customizes light and dark DSH themes with preset and user-defined color palettes.
+- [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) - Adds a chat interface with handoff to agent mode and memory migration across platforms.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.

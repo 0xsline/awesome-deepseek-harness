@@ -402,6 +402,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - 将技能分组为预设，分别设置用户与模型可见范围并统计调用次数。
 - [dsh-rightbar-quicknav](https://github.com/zuoyunlai/dsh-rightbar-quicknav) - 添加可折叠的图标栏，快速切换右侧面板。
 - [dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette) - 通过预设和自定义配色调整 DSH 的明暗主题。
+- [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) - 提供可切换到智能体模式的聊天界面，支持跨平台迁移记忆。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
