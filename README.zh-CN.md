@@ -575,6 +575,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - 用企业微信智能机器人在手机上遥控 DSH Desktop 会话：切换会话与模型、收任务结果和生成的文件、审批与回答提问、向运行中的任务插话；在 Desktop 设置页扫码完成配置。
 - [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) - 连接 macOS 或 Windows 上的 Ego Lite，支持浏览网页、填写表单和截图。
 - [huanlin-labs/dsh-computer-browser](https://github.com/huanlin-labs/dsh-computer-browser) - 通过浏览器自动化和桌面输入操作 Windows 应用与 Chrome 标签页。
+- [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) - 提供适合触屏的局域网控制台，可在手机上查看 DSH 会话和通知。
 
 ## Models & Inference
 

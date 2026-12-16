@@ -578,6 +578,7 @@ Management panel: Settings → Plugins.
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - Drive DSH Desktop sessions from a WeCom (企业微信) smart bot on your phone: switch sessions and models, get task results with generated files, answer approvals and questions, steer running turns; QR setup from the Desktop settings page.
 - [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) - Connects DSH to Ego Lite on macOS or Windows for browser navigation, form filling and screenshots.
 - [huanlin-labs/dsh-computer-browser](https://github.com/huanlin-labs/dsh-computer-browser) - Controls Windows applications and Chrome tabs through browser automation and desktop input.
+- [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) - Provides a touch-friendly LAN dashboard for inspecting DSH sessions and notifications from a phone.
 
 ## Models & Inference
 
