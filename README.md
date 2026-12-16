@@ -268,6 +268,7 @@ Management panel: Settings → Plugins.
 - [revive123456/dsh-obsidian-notes](https://github.com/revive123456/dsh-obsidian-notes) - Browses and edits local Markdown notes in the sidebar and sends selected passages to the agent with source line numbers.
 - [dsh-chronicle](https://github.com/zuoyunlai/dsh-chronicle) - Records session events in weekly Markdown files and extracts decisions and conventions.
 - [EXhypr-hub/dsh-know](https://github.com/EXhypr-hub/dsh-know) - Combines keyword and vector search over local documents and returns excerpts with file names and page references.
+- [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - Keeps separate Markdown memories for each persona and retrieves earlier conversations across sessions.
 
 ## Input & Editing
 
