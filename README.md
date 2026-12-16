@@ -796,6 +796,7 @@ Management panel: Settings → Plugins.
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel for DSH: turns a storyboard JSON into a 1080x1920 vertical promo video rendered with Remotion (7 tools: doctor, setup, catalog, guide, validate, render, verify).
 - [tianacloud/dsh-tiana](https://github.com/tianacloud/dsh-tiana) - Publishes web apps, SQLite databases and backend APIs from the DSH sidebar through Tiana.
 - [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) - Generates images with the configured model provider and collects results in a gallery.
+- [khglobal/dsh-nocco](https://github.com/khglobal/dsh-nocco) - Builds local web apps with sign-in, roles and SQLite storage from a description in the workspace.
 
 ## Office & Documents
 
