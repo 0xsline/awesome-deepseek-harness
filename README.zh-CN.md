@@ -874,6 +874,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-lanya](https://github.com/bamboosir1109/dsh-lanya) - 在 Windows 上通过单独配置的配套服务将 QQ 接入角色设定、本地语音和持久记忆。
 - [LeeRolling/dsh-notify-context](https://github.com/LeeRolling/dsh-notify-context) - 在回合完成、等待授权或提问时发送桌面通知，客户端位于前台时静音。
 - [dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn) - 通过本机 HTTP 接口调用桌面端已配置的模型、角色和 MCP 工具，执行一轮智能体对话。
+- [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - 通过 Bridge v1 将业务系统接入聊天，支持定向通知、审批卡片和按用户权限查询。
 
 ## Fun & Lifestyle
 

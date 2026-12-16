@@ -875,6 +875,7 @@ Management panel: Settings → Plugins.
 - [dsh-lanya](https://github.com/bamboosir1109/dsh-lanya) - Connects QQ on Windows to character profiles, local speech and persistent memory through separately configured services.
 - [LeeRolling/dsh-notify-context](https://github.com/LeeRolling/dsh-notify-context) - Shows desktop notifications for completed turns, approval requests and questions, with muting when the client is active.
 - [dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn) - Exposes a local HTTP endpoint for running a desktop agent turn with the configured model, persona and MCP tools.
+- [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - Connects business systems to chat via Bridge v1 for targeted notifications, approval cards and permission-aware queries.
 
 ## Fun & Lifestyle
 
