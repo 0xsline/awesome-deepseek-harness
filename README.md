@@ -219,6 +219,7 @@ Management panel: Settings → Plugins.
 - [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - Retrieves version-specific documentation from Docsy with links to the original sources.
 - [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - Adds Google search results from SearchApi to the DSH web search tool.
 - [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) - Searches text in session logs the caller can access and jumps from a matching excerpt to the conversation.
+- [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - Combines multiple search engines with page retrieval, image search and WeChat article search through MCP and a DSH plugin.
 
 ## Memory & Knowledge
 
@@ -424,6 +425,8 @@ Management panel: Settings → Plugins.
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) - Localizes the DSH plugin marketplace, categories and installed plugin descriptions into Russian.
 - [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - Adds a button to collapse or restore the sidebar entry group above the workspace, with the state saved in localStorage.
 - [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - Displays multiple sessions in resizable split panes, grids or floating windows.
+- [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - Customizes web themes, sidebar styles and fonts and adds a file preview tab with an editor.
+- [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - Shows the latest tool call or context update above the composer in a view tailored to the action.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
@@ -531,6 +534,7 @@ Management panel: Settings → Plugins.
 - [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - Archives sessions on a schedule using workspace, age, size and title rules, with previews and exclusions.
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) - Maps the main goals and branches of long conversations as a horizontal or vertical tree.
 - [zuoyunlai/dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) - Tracks active windows locally on Windows and generates daily usage statistics, optional AI reports and reminders.
+- [xiaonerner0821/dsh-multi-session](https://github.com/xiaonerner0821/dsh-multi-session) - Groups session tabs by workspace on the web and desktop with drag reordering and a history of closed tabs.
 
 ## IDE & Clients
 

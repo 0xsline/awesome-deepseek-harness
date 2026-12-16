@@ -218,6 +218,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - 通过 Docsy 查询指定版本的文档，并提供原始来源链接。
 - [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - 通过 SearchApi 为 DSH 网页搜索工具接入 Google 搜索结果。
 - [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) - 在当前身份有权访问的会话日志中搜索正文，从匹配片段跳转到原会话。
+- [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - 通过 MCP 和配套 DSH 插件整合多引擎搜索、网页抓取、图片与微信公众号文章搜索。
 
 ## Memory & Knowledge
 
@@ -425,6 +426,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) - 为 DSH 插件市场界面、分类和已安装插件的描述提供俄语本地化。
 - [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - 一键收起或展开工作区上方的侧栏入口组，并在 localStorage 中保存状态。
 - [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - 用可调整大小的分栏、网格或浮窗同时显示多个会话。
+- [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - 自定义网页端主题、侧栏样式和字体，提供带编辑器的文件预览标签页。
+- [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - 在输入框上方按操作类型展示最近的工具调用或上下文更新。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
@@ -530,6 +533,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - 按工作区、时间、体积和标题规则定时归档会话，支持预览和排除列表。
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) - 用横向或纵向树状图展示长会话的主要目标与分支。
 - [zuoyunlai/dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) - 在 Windows 本地记录前台窗口使用情况，生成每日统计、可选的 AI 日报与提醒。
+- [xiaonerner0821/dsh-multi-session](https://github.com/xiaonerner0821/dsh-multi-session) - 将网页端和桌面端会话标签按工作区分组，支持拖动排序和查看最近关闭的标签。
 
 ## IDE & Clients
 
