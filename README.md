@@ -988,6 +988,7 @@ Management panel: Settings → Plugins.
 - [gabrielbav/dsh-workspace#dsh-plugin-aws](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-aws) - Manages AWS MCP servers from DSH settings, individually or by service group.
 - [Sivan757/dsh-agent-plugins-market](https://github.com/Sivan757/dsh-agent-plugins-market) - Installs and manages skills and extensions from Git repositories for Claude Code, Codex, Cursor and Kimi.
 - [qianmokillstar/dsh-plugins](https://github.com/qianmokillstar/dsh-plugins) - Indexes community plugin installation tests with version, risk and privacy notes and troubleshooting guidance.
+- [taxueseek/plugin-fast-adapt](https://github.com/taxueseek/plugin-fast-adapt) - Scans plugins for breaking changes, runs Cordis smoke tests and scaffolds new plugins.
 
 ## Runtime & Operations
 
