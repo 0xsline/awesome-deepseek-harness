@@ -863,6 +863,7 @@ Management panel: Settings → Plugins.
 - [dsh-pet-plugin](https://github.com/zuoyunlai/dsh-pet-plugin) - Photo-real desk pet for the DSH window: five personas (violet, crimson, indigo, silver, whale-maid) with expression sprites plus dance, hair-flip and walk 24 fps alpha clips and a 10 s single-shot stage clip, scheduled lines with an optional edge-tts neural voice, five effects, and a small chat box that answers through a one-shot host model call without writing to your session.
 
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) - DSH game market and runtime: games fill the main workspace while the agent runs long tasks, a whale in the corner shows agent status, and progress auto-saves and resumes; 5 built-in games with a game SDK/CLI and community catalog.
+- [Lamplit](https://github.com/lysforge/dsh-lamplit) - Combines WeChat Reading, GitHub books and local EPUB, PDF and Markdown files in a reader with AI-assisted notes.
 
 ## Plugin Ecosystem & Development
 

@@ -862,6 +862,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-pet-plugin](https://github.com/zuoyunlai/dsh-pet-plugin) - DSH 窗口里的超写实桌宠：五个形象（薇/绯/靛/银/鲸鱼女仆）各有五张表情立绘，跳舞、撩发、走路以 24fps VP9 alpha 视频播放，另有一条 10 秒单镜头舞台片段，按活跃时段主动说话（可选 edge-tts 神经音色），五种特效，小输入框通过一次性宿主模型调用回话、不写进会话。
 
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) - DSH 游戏市场与运行时：Agent 跑长任务时游戏铺满主工作区，右下角小鲸鱼显示状态，进度自动保存可续；内置 5 款游戏，附游戏 SDK/CLI 与社区目录。
+- [Lamplit](https://github.com/lysforge/dsh-lamplit) - 在同一书架阅读微信读书、GitHub 书库和本地 EPUB、PDF、Markdown 文件，支持划词提问与笔记。
 
 ## Plugin Ecosystem & Development
 
