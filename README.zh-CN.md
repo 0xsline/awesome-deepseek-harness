@@ -388,6 +388,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [xingzhen199186/dsh-entry-drawer](https://github.com/xingzhen199186/dsh-entry-drawer) - 将侧栏快捷入口折叠到首行，给会话历史留出更多空间。
 - [AD199-gif/dsh-nav-tidy](https://github.com/AD199-gif/dsh-nav-tidy) - 隐藏选定的侧栏入口，同时保留对应插件的运行状态。
 - [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - 在侧栏汇集会话中的文件、图片、视频和链接，支持搜索和去重。
+- [Rearpoem/dsh-link-start](https://github.com/Rearpoem/dsh-link-start) - 在启动动画中显示 DSH 实时状态，支持跳过和减少动态效果。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。

@@ -387,6 +387,7 @@ Management panel: Settings → Plugins.
 - [xingzhen199186/dsh-entry-drawer](https://github.com/xingzhen199186/dsh-entry-drawer) - Collapses sidebar shortcuts into the first row to leave more space for conversation history.
 - [AD199-gif/dsh-nav-tidy](https://github.com/AD199-gif/dsh-nav-tidy) - Hides selected sidebar entries without disabling their plugins.
 - [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - Collects files, images, videos and links from conversations in a searchable sidebar with duplicate detection.
+- [Rearpoem/dsh-link-start](https://github.com/Rearpoem/dsh-link-start) - Shows a skippable animated startup screen with live DSH status and a reduced-motion option.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
