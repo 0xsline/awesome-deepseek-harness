@@ -313,6 +313,7 @@ Management panel: Settings → Plugins.
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - Lists the attachments the current session actually received through the WeChat bridge and adopts one into the workspace on demand.
 - [dsh-marktext](https://github.com/Roland0511/dsh-marktext) - Edits rendered Markdown in the sidebar with support for tables, formulas, diagrams and local images.
 - [kadaliao/dsh-prompt-en](https://github.com/kadaliao/dsh-prompt-en) - Adds translations or English corrections under prompts and saves vocabulary for review.
+- [ackniuw/dsh-image-drag-fix](https://github.com/ackniuw/dsh-image-drag-fix) - Fixes image format errors when dragging pictures from QQ or WeChat into DSH on Windows.
 
 ## UI, Themes & Interaction
 

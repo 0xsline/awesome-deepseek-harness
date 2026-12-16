@@ -312,6 +312,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - 列出当前会话通过微信桥实际收到的附件，并按需将其中一个采纳到工作区。
 - [dsh-marktext](https://github.com/Roland0511/dsh-marktext) - 在侧栏所见即所得地编辑 Markdown，支持表格、公式、图表和本地图片。
 - [kadaliao/dsh-prompt-en](https://github.com/kadaliao/dsh-prompt-en) - 在提示词下方显示英文翻译或纠错建议，可保存词汇供复习。
+- [ackniuw/dsh-image-drag-fix](https://github.com/ackniuw/dsh-image-drag-fix) - 修复 Windows 上从 QQ 或微信拖入图片时的格式报错。
 
 ## UI, Themes & Interaction
 
