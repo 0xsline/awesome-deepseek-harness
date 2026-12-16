@@ -264,6 +264,7 @@ Management panel: Settings → Plugins.
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - Learning-mode agent preset plus a sidebar knowledge-base panel: answers retrieve topic library → global topics → model knowledge → web in that order, citing the source on a hit and marking unverified misses; cards are grouped by source file and linked to related cards, with archive, verify and AI-correction actions (npm: `dsh-study-mode`).
 - [revive123456/dsh-obsidian-notes](https://github.com/revive123456/dsh-obsidian-notes) - Browses and edits local Markdown notes in the sidebar and sends selected passages to the agent with source line numbers.
 - [dsh-chronicle](https://github.com/zuoyunlai/dsh-chronicle) - Records session events in weekly Markdown files and extracts decisions and conventions.
+- [EXhypr-hub/dsh-know](https://github.com/EXhypr-hub/dsh-know) - Combines keyword and vector search over local documents and returns excerpts with file names and page references.
 
 ## Input & Editing
 
