@@ -972,6 +972,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [gabrielbav/dsh-workspace#dsh-connectors](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-connectors) - 在 DSH 会话中接入 Linear、Jira、GitHub 和 GitLab 等项目管理与代码托管服务。
 - [gabrielbav/dsh-workspace#dsh-plugin-aws](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-aws) - 在 DSH 设置中按服务组或逐个管理 AWS MCP 服务器。
 - [Sivan757/dsh-agent-plugins-market](https://github.com/Sivan757/dsh-agent-plugins-market) - 从 Git 仓库安装和管理 Claude Code、Codex、Cursor 与 Kimi 的技能和扩展。
+- [qianmokillstar/dsh-plugins](https://github.com/qianmokillstar/dsh-plugins) - 汇集社区插件的安装实测记录，标注版本、风险和隐私信息并提供排错指引。
 
 ## Runtime & Operations
 
