@@ -423,6 +423,7 @@ Management panel: Settings → Plugins.
 - [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) - Applies themes to Markdown previews and exports documents and slides to PDF, Word or PowerPoint.
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) - Localizes the DSH plugin marketplace, categories and installed plugin descriptions into Russian.
 - [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - Adds a button to collapse or restore the sidebar entry group above the workspace, with the state saved in localStorage.
+- [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - Displays multiple sessions in resizable split panes, grids or floating windows.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
@@ -713,6 +714,7 @@ Management panel: Settings → Plugins.
 - [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - Uses the WaveSpeedAI CLI to generate and edit images, video, audio and 3D assets.
 - [MLX Stack](https://github.com/mukhanov/mlx-stack) - Serves local MLX and GGUF models to DSH from a macOS menu bar app with a configurable memory budget.
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - Compares New API relay pricing and availability and synchronizes providers and models with DSH.
+- [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - Selects reasoning effort by request type and displays each decision in an overlay.
 
 ## Git & Engineering
 
@@ -903,6 +905,7 @@ Management panel: Settings → Plugins.
 - [dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn) - Exposes a local HTTP endpoint for running a desktop agent turn with the configured model, persona and MCP tools.
 - [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - Connects business systems to chat via Bridge v1 for targeted notifications, approval cards and permission-aware queries.
 - [psympsym/dsh-notify](https://github.com/psympsym/dsh-notify) - Routes notifications to desktop alerts, messaging apps or webhooks with per-channel rules and focus-aware muting.
+- [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - Generates background music and configurable notification sounds for agent activity with Web Audio.
 
 ## Fun & Lifestyle
 

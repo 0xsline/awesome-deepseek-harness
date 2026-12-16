@@ -424,6 +424,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) - 为 Markdown 预览切换主题，将文档和幻灯片导出为 PDF、Word 或 PowerPoint。
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) - 为 DSH 插件市场界面、分类和已安装插件的描述提供俄语本地化。
 - [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - 一键收起或展开工作区上方的侧栏入口组，并在 localStorage 中保存状态。
+- [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - 用可调整大小的分栏、网格或浮窗同时显示多个会话。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
@@ -706,6 +707,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - 通过 WaveSpeedAI CLI 生成和编辑图片、视频、音频及三维素材。
 - [MLX Stack](https://github.com/mukhanov/mlx-stack) - 通过 macOS 菜单栏应用为 DSH 提供本地 MLX 和 GGUF 模型服务，可设置内存预算。
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - 对比 New API 中转服务的定价和可用率，将供应商和模型同步到 DSH。
+- [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - 根据请求类型选择推理强度，并在浮层中显示每次选择。
 
 ## Git & Engineering
 
@@ -902,6 +904,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn) - 通过本机 HTTP 接口调用桌面端已配置的模型、角色和 MCP 工具，执行一轮智能体对话。
 - [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - 通过 Bridge v1 将业务系统接入聊天，支持定向通知、审批卡片和按用户权限查询。
 - [psympsym/dsh-notify](https://github.com/psympsym/dsh-notify) - 按渠道规则将通知发送至桌面、即时通信应用或 Webhook，支持根据窗口焦点静音。
+- [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - 通过 Web Audio 为智能体活动生成背景音乐和可配置提示音。
 
 ## Fun & Lifestyle
 
