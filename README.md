@@ -160,6 +160,9 @@ Management panel: Settings → Plugins.
 - [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) - Coordinates teams of bots with separate models, personas, skills, memories and schedules.
 - [harrylabsj/kiwi](https://github.com/harrylabsj/kiwi/tree/main/integrations/plugins/kiwi-dsh-plugin) - Connects DSH to the Kiwi Network for browsing merchant listings, requesting quotes and negotiating purchases.
 - [OpenPals](https://github.com/chishan-ai/openpals) - Provides shared rooms for people and agents with synchronized channels and tool approvals.
+- [dsh-broadcast](https://github.com/Yyhy110421/dsh-broadcast) - Sends one instruction to selected existing DSH sessions, with attachments and optional answer collection.
+- [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - Persists waits for file creation, file changes or process exit and wakes the original session when the condition is met.
+- [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - Pauses tasks at steps requiring human input and shows a native confirmation card with done, skip and cancel actions.
 
 ## Context & Search
 
@@ -418,6 +421,7 @@ Management panel: Settings → Plugins.
 - [afspero/CanvasMind](https://github.com/afspero/CanvasMind) - Combines a project canvas, Excalidraw whiteboard and component editor with local JSON storage.
 - [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) - Applies themes to Markdown previews and exports documents and slides to PDF, Word or PowerPoint.
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) - Localizes the DSH plugin marketplace, categories and installed plugin descriptions into Russian.
+- [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - Adds a button to collapse or restore the sidebar entry group above the workspace, with the state saved in localStorage.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
@@ -628,6 +632,7 @@ Management panel: Settings → Plugins.
 - [Minke Computer Use](https://github.com/heerte869-droid/minke) - Controls native macOS apps and Chrome tabs through a companion app on Apple silicon Macs.
 - [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - Connects to ReMCP over OAuth to operate files, terminals and desktops on paired macOS, Windows and Linux machines.
 - [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - Pairs a phone or another computer with DSH for remote messaging, approvals, voice input and file uploads.
+- [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - Keeps the built-in browser window from taking foreground focus or covering other windows while browser operations remain available. Windows only.
 
 ## Models & Inference
 
@@ -813,6 +818,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-vpn-guard](https://github.com/huanlin-labs/dsh-vpn-guard) - Shows the outbound IP address, region, network and latency for a connection, with optional Clash or Mihomo integration.
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - Checks dsh-superagent policies and deployment settings offline before rollout.
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs commands, file operations, search and the desktop terminal inside WSL 2 on Windows.
+- [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - Read-only linter for AGENTS.md, SKILL.md and plugin prompt files that reports conflicting rules with file and line suggestions.
 
 ## Output & Deliverables
 
@@ -1085,6 +1091,8 @@ Management panel: Settings → Plugins.
 - [mili1360/dsh-session-vacuum](https://github.com/mili1360/dsh-session-vacuum) - Deletes the write-only streaming fragment rows from session logs on disk so a long session loads into fewer objects; the pruned log is checked against the loader contract before the file is replaced, and the previous file is kept as .orig.
 - [dsh-storage-monitor](https://github.com/zixiaog/dsh-storage-monitor) - Shows disk usage by category, restores deleted sessions from trash and migrates DSH_HOME between drives.
 - [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - Runs read-only installation checks and compares results over time to identify new problems.
+- [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - Scans DSH session replay sizes and shrinks historical system-prompt snapshots with backups to reduce oversized requests.
+- [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - Snapshots and diffs allowlisted Windows system settings and restores registry keys, hosts and user environment variables.
 
 ## Domain & Specialist Skills
 
@@ -1195,6 +1203,7 @@ Management panel: Settings → Plugins.
 - [xingbei437/dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) - Refreshes the codebase-memory index when a session starts or changes its working directory.
 - [dsh-eye](https://github.com/chddydwd/dsh-eye) - Keeps recent Windows screen captures in memory and locates controls by window text or name.
 - [dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) - Downloads files over parallel HTTP connections with range requests, resume support and rate limits.
+- [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - Minimizes or closes windows opened during an agent task using a baseline snapshot. Windows only.
 
 ## Related
 

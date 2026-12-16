@@ -159,6 +159,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) - 协调多个机器人协作，分别配置模型、角色、技能、记忆和定时任务。
 - [harrylabsj/kiwi](https://github.com/harrylabsj/kiwi/tree/main/integrations/plugins/kiwi-dsh-plugin) - 连接 Kiwi Network，支持浏览商家报价、发起询价和协商采购。
 - [OpenPals](https://github.com/chishan-ai/openpals) - 为多名用户与智能体提供协作房间，支持共享频道和工具审批。
+- [dsh-broadcast](https://github.com/Yyhy110421/dsh-broadcast) - 把一条指令发给选中的多个 DSH 会话，支持附件与可选的结果汇总。
+- [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - 持久等待文件出现、文件修改或进程退出，条件满足后自动唤醒原会话。
+- [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - 在需要人工参与的步骤暂停任务，显示带有完成、跳过与取消操作的原生确认卡片。
 
 ## Context & Search
 
@@ -419,6 +422,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [afspero/CanvasMind](https://github.com/afspero/CanvasMind) - 将项目画布、Excalidraw 白板和组件编辑器整合到同一工作区，数据以 JSON 格式保存在本地。
 - [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) - 为 Markdown 预览切换主题，将文档和幻灯片导出为 PDF、Word 或 PowerPoint。
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) - 为 DSH 插件市场界面、分类和已安装插件的描述提供俄语本地化。
+- [dsh-sidebar-fold](https://github.com/Yyhy110421/dsh-sidebar-fold) - 一键收起或展开工作区上方的侧栏入口组，并在 localStorage 中保存状态。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
@@ -625,6 +629,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Minke Computer Use](https://github.com/heerte869-droid/minke) - 通过 Apple 芯片 Mac 上的配套应用操作原生 macOS 应用和 Chrome 标签页。
 - [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - 通过 OAuth 接入 ReMCP，操作已配对的 macOS、Windows 和 Linux 设备上的文件、终端和桌面。
 - [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - 将手机或另一台电脑与 DSH 配对，远程收发消息、处理审批、语音输入和上传文件。
+- [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - 让内置浏览器窗口不抢前台焦点、不遮挡其他窗口，同时保留浏览器操作能力，仅支持 Windows。
 
 ## Models & Inference
 
@@ -811,6 +816,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huanlin-labs/dsh-vpn-guard](https://github.com/huanlin-labs/dsh-vpn-guard) - 显示出口 IP、地区、网络和延迟，可选接入 Clash 或 Mihomo。
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - 在部署前离线检查 dsh-superagent 策略与部署配置。
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 在 Windows 上将命令执行、文件操作、搜索和桌面端终端接入 WSL 2。
+- [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - 只读检查 AGENTS.md、SKILL.md 与插件提示文件中的规则冲突，并给出文件与行号建议。
 
 ## Output & Deliverables
 
@@ -1084,6 +1090,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [mili1360/dsh-session-vacuum](https://github.com/mili1360/dsh-session-vacuum) - 在磁盘上删除会话日志中只写不读的流式碎片行，使长会话加载时展开的对象数变少；替换文件前按加载器契约自校验，原文件保留为 .orig。
 - [dsh-storage-monitor](https://github.com/zixiaog/dsh-storage-monitor) - 分类显示磁盘占用，支持从回收站恢复会话和跨盘迁移 DSH_HOME。
 - [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - 对安装环境执行只读检查，对比历次结果以发现新问题。
+- [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - 检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。
+- [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - 为白名单内的 Windows 系统设置创建快照并比较变化，支持恢复注册表、hosts 与用户环境变量。
 
 ## Domain & Specialist Skills
 
@@ -1197,6 +1205,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [xingbei437/dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) - 在会话启动或切换工作目录时刷新对应仓库的 codebase-memory 索引。
 - [dsh-eye](https://github.com/chddydwd/dsh-eye) - 在内存中保留近期 Windows 屏幕画面，并按窗口文字或名称定位控件。
 - [dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) - 通过并行 HTTP 连接分片下载文件，支持断点续传和限速。
+- [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - 通过基线快照识别并最小化或关闭任务期间新开的窗口，仅支持 Windows。
 
 ## Related
 
