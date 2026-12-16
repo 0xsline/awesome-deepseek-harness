@@ -579,6 +579,7 @@ Management panel: Settings → Plugins.
 - [dsh-vscode-workbench](https://github.com/tingfeng347/dsh-vscode-workbench) - Adds a VS Code-style workspace with a file explorer and Monaco editor inside DSH.
 - [OmniMux](https://github.com/omnimux-ai/omnimux-client) - Provides a local desktop workspace for producing e-commerce and creator videos with DSH.
 - [DSH for Android](https://github.com/bekov001/dsh-android) - Native Android client for pairing with DSH, pinning conversations and streaming messages.
+- [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 
 ## Browser & Remote
 
