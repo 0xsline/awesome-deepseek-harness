@@ -1110,6 +1110,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) - 在工作区生成学习大纲与 Markdown 课程，通过追问引导学习。
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - 管理小说大纲和角色设定，跟踪章节修订并导出 EPUB 电子书。
 - [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) - 接入 BulkPublish MCP 服务，起草、定时发布和分析社交媒体帖子。
+- [liyupi/vibefather](https://github.com/liyupi/vibefather) - 通过 VibeFather MCP 服务和配套技能搜索网页设计模板。
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - DSH 设置内的 Skills 管理器：从 Git 仓库导入 Agent Skills，按仓库分组管理，逐项启用或停用，并可展开查看 SKILL.md 正文；停用的技能不会注册进模型。

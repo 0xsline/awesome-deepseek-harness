@@ -1110,6 +1110,7 @@ Management panel: Settings → Plugins.
 - [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) - Builds a syllabus and Markdown lessons in the workspace and guides learners through follow-up questions.
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - Organizes novel outlines and characters, tracks chapter revisions and exports finished books as EPUB files.
 - [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) - Connects to the BulkPublish MCP server to draft, schedule, publish and analyze social media posts.
+- [liyupi/vibefather](https://github.com/liyupi/vibefather) - Searches web design templates through the VibeFather MCP server and a bundled agent skill.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
