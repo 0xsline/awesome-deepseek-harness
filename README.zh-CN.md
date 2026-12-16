@@ -560,6 +560,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - 在 DSH 网页客户端中用可缩放的多栏面板并排查看智能体、子智能体和其他内容。
 - [Nikodem5/dsh-web-terminal](https://github.com/Nikodem5/dsh-web-terminal) - 在 DSH 工作区内运行多个可交互的终端会话。
 - [dsh-vscode-workbench](https://github.com/tingfeng347/dsh-vscode-workbench) - 在 DSH 中提供带文件浏览器和 Monaco 编辑器的 VS Code 风格工作台。
+- [OmniMux](https://github.com/omnimux-ai/omnimux-client) - 提供基于 DSH 的本地桌面工作台，用于制作电商与创作者短视频。
 
 ## Browser & Remote
 
