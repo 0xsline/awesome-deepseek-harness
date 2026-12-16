@@ -1167,6 +1167,7 @@ Management panel: Settings → Plugins.
 - [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) - Connects to the BulkPublish MCP server to draft, schedule, publish and analyze social media posts.
 - [liyupi/vibefather](https://github.com/liyupi/vibefather) - Searches web design templates through the VibeFather MCP server and a bundled agent skill.
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - Guides novel writing from planning through revision and continuity checks and exports an interactive HTML archive.
+- [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - Runs a roundtable on education and career decisions and summarizes disagreements, facts to check and next steps.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
