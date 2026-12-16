@@ -605,6 +605,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-computer-browser](https://github.com/huanlin-labs/dsh-computer-browser) - Controls Windows applications and Chrome tabs through browser automation and desktop input.
 - [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) - Provides a touch-friendly LAN dashboard for inspecting DSH sessions and notifications from a phone.
 - [natgurlain/dsh-browser-agent](https://github.com/natgurlain/dsh-browser-agent) - Pairs a browser extension with DSH so users can approve actions on tabs in Chrome, Brave or Firefox.
+- [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - Connects AgentDeck on iOS and Android to DSH for remote control over ACP.
 
 ## Models & Inference
 

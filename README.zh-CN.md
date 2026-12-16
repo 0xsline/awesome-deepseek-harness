@@ -602,6 +602,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huanlin-labs/dsh-computer-browser](https://github.com/huanlin-labs/dsh-computer-browser) - 通过浏览器自动化和桌面输入操作 Windows 应用与 Chrome 标签页。
 - [ohmykreee/dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) - 提供适合触屏的局域网控制台，可在手机上查看 DSH 会话和通知。
 - [natgurlain/dsh-browser-agent](https://github.com/natgurlain/dsh-browser-agent) - 将浏览器扩展与 DSH 配对，由用户审批对 Chrome、Brave 或 Firefox 标签页的操作。
+- [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - 通过 ACP 将 iOS 和 Android 上的 AgentDeck 接入 DSH，实现远程控制。
 
 ## Models & Inference
 
