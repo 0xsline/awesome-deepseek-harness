@@ -868,6 +868,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - 带持久化串行队列的微信通道：消息先落盘，每次只回一条，未完成的工作可在重启后继续。
 - [dsh-lanya](https://github.com/bamboosir1109/dsh-lanya) - 在 Windows 上通过单独配置的配套服务将 QQ 接入角色设定、本地语音和持久记忆。
 - [LeeRolling/dsh-notify-context](https://github.com/LeeRolling/dsh-notify-context) - 在回合完成、等待授权或提问时发送桌面通知，客户端位于前台时静音。
+- [dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn) - 通过本机 HTTP 接口调用桌面端已配置的模型、角色和 MCP 工具，执行一轮智能体对话。
 
 ## Fun & Lifestyle
 
