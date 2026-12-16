@@ -494,6 +494,7 @@ Management panel: Settings → Plugins.
 - [westtrade/dsh-project-cost](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-project-cost) - Project spend meter: money spent per workspace directory from session token usage, priced against the routerai.ru public model catalog, with workspace badges and a costs panel.
 - [answertsundere/dsh-canvas-plugin](https://github.com/answertsundere/dsh-canvas-plugin) - Conversation-branch canvas: full-bleed session lineage graph, fork from any message, parallel runs with live streaming, deterministic branch comparison, and a per-session agent swarm web view.
 - [gabrielbav/dsh-workspace#dsh-plugin-session-delete](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete) - Adds permanent deletion for DSH sessions and workspaces.
+- [khglobal/dsh-universe](https://github.com/khglobal/dsh-universe) - Visualizes sessions, agents and scheduled tasks across workspaces as a live pixel city.
 
 ## IDE & Clients
 

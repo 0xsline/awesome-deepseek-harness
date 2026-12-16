@@ -493,6 +493,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [westtrade/dsh-project-cost](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-project-cost) - 项目花费统计：按会话 token 用量和 routerai.ru 公开模型价格计算每个工作区目录的支出，带工作区徽标与费用面板。
 - [answertsundere/dsh-canvas-plugin](https://github.com/answertsundere/dsh-canvas-plugin) - 会话分支画布：全幅血缘图、任意消息分叉、并行分支实时流式、确定性对比，以及每会话的 Agent 实况蛛网视图。
 - [gabrielbav/dsh-workspace#dsh-plugin-session-delete](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-session-delete) - 为 DSH 会话和工作区添加永久删除功能。
+- [khglobal/dsh-universe](https://github.com/khglobal/dsh-universe) - 将不同工作区的会话、智能体和定时任务实时显示为像素城市。
 
 ## IDE & Clients
 
