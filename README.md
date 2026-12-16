@@ -919,6 +919,7 @@ Management panel: Settings → Plugins.
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) - DSH game market and runtime: games fill the main workspace while the agent runs long tasks, a whale in the corner shows agent status, and progress auto-saves and resumes; 5 built-in games with a game SDK/CLI and community catalog.
 - [Lamplit](https://github.com/lysforge/dsh-lamplit) - Combines WeChat Reading, GitHub books and local EPUB, PDF and Markdown files in a reader with AI-assisted notes.
 - [kadaliao/dsh-atlas](https://github.com/kadaliao/dsh-atlas) - Maps geotagged photos from the macOS Photos library onto a globe and replays travel routes.
+- [dsh-pet-remielle](https://github.com/Cyrus0719/dsh-pet-remielle) - Adds an animated Windows desktop pet that connects to DSH conversations.
 
 ## Plugin Ecosystem & Development
 

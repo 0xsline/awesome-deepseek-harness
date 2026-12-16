@@ -918,6 +918,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) - DSH 游戏市场与运行时：Agent 跑长任务时游戏铺满主工作区，右下角小鲸鱼显示状态，进度自动保存可续；内置 5 款游戏，附游戏 SDK/CLI 与社区目录。
 - [Lamplit](https://github.com/lysforge/dsh-lamplit) - 在同一书架阅读微信读书、GitHub 书库和本地 EPUB、PDF、Markdown 文件，支持划词提问与笔记。
 - [kadaliao/dsh-atlas](https://github.com/kadaliao/dsh-atlas) - 将 macOS 照片图库中带地理位置的照片标到地球仪上，支持回放旅行路线。
+- [dsh-pet-remielle](https://github.com/Cyrus0719/dsh-pet-remielle) - 在 Windows 桌面添加可与 DSH 会话交互的动画桌宠。
 
 ## Plugin Ecosystem & Development
 
