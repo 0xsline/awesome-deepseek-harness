@@ -254,6 +254,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DocsMint](https://github.com/HiAi-gg/dsh-docsmint) - 工作区面板与智能体工具，支持文档搜索、读取、创建和更新，可连接 Cloud OAuth 或自托管 API 密钥。
 
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - 学习模式 agent 预设 + 侧边栏知识库面板：回答按 主题库 → 全局主题 → 模型知识 → 网络 四级检索，命中标出处、查不到标未验证；面板按出处文件分组、卡片互链，支持归档/核实/AI 校验补充（npm：`dsh-study-mode`）。
+- [revive123456/dsh-obsidian-notes](https://github.com/revive123456/dsh-obsidian-notes) - 在侧栏浏览和编辑本地 Markdown 笔记，可将选段连同来源和行号发给智能体。
 
 ## Input & Editing
 
