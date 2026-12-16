@@ -266,6 +266,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-chronicle](https://github.com/zuoyunlai/dsh-chronicle) - 将会话事件按周写入 Markdown 文件并提取决策与约定。
 - [EXhypr-hub/dsh-know](https://github.com/EXhypr-hub/dsh-know) - 在本地知识库中结合关键词和向量检索，返回带文件名和页码的原文片段。
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - 为每个人格单独保存 Markdown 记忆，支持跨会话检索历史对话。
+- [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - 在 DSH 空闲时将历史会话整理成按工作区管理、带版本记录的记忆。
 
 ## Input & Editing
 

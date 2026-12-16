@@ -269,6 +269,7 @@ Management panel: Settings → Plugins.
 - [dsh-chronicle](https://github.com/zuoyunlai/dsh-chronicle) - Records session events in weekly Markdown files and extracts decisions and conventions.
 - [EXhypr-hub/dsh-know](https://github.com/EXhypr-hub/dsh-know) - Combines keyword and vector search over local documents and returns excerpts with file names and page references.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - Keeps separate Markdown memories for each persona and retrieves earlier conversations across sessions.
+- [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - Consolidates past sessions into versioned workspace memories while DSH is idle.
 
 ## Input & Editing
 
