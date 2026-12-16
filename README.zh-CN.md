@@ -694,6 +694,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [cursor-to-dsh](https://github.com/lukeinx/cursor-to-dsh) - 通过官方 `@cursor/sdk` 和自己的 API Key，把 Cursor 模型注册为 DSH 的 `cursor` 提供方：实时模型目录与推理强度，每个 DSH 会话复用一个 Cursor agent 只发新增内容，Cursor 内置工具关闭，工具由 DSH 执行并在同一个 Cursor run 里继续。
 - [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) - 为现有 Qwen Token Plan 路由中的 Qwen4 模型添加推理强度选项。
 - [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - 通过 WaveSpeedAI CLI 生成和编辑图片、视频、音频及三维素材。
+- [MLX Stack](https://github.com/mukhanov/mlx-stack) - 通过 macOS 菜单栏应用为 DSH 提供本地 MLX 和 GGUF 模型服务，可设置内存预算。
 
 ## Git & Engineering
 
