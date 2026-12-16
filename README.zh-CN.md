@@ -389,6 +389,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [AD199-gif/dsh-nav-tidy](https://github.com/AD199-gif/dsh-nav-tidy) - 隐藏选定的侧栏入口，同时保留对应插件的运行状态。
 - [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - 在侧栏汇集会话中的文件、图片、视频和链接，支持搜索和去重。
 - [Rearpoem/dsh-link-start](https://github.com/Rearpoem/dsh-link-start) - 在启动动画中显示 DSH 实时状态，支持跳过和减少动态效果。
+- [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - 将技能分组为预设，分别设置用户与模型可见范围并统计调用次数。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
@@ -572,6 +573,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-windows-computer-use](https://github.com/shinji00222/dsh-windows-computer-use) - Windows 电脑控制（C# 原生引擎）：纯文本模型读取 UI Automation 控件、批量填表并回读；控件重新渲染后按唯一身份找回；验证码拒绝代填，通过 DSH 审批框交给用户；Esc 随时停止。
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - 用企业微信智能机器人在手机上遥控 DSH Desktop 会话：切换会话与模型、收任务结果和生成的文件、审批与回答提问、向运行中的任务插话；在 Desktop 设置页扫码完成配置。
 - [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) - 连接 macOS 或 Windows 上的 Ego Lite，支持浏览网页、填写表单和截图。
+- [huanlin-labs/dsh-computer-browser](https://github.com/huanlin-labs/dsh-computer-browser) - 通过浏览器自动化和桌面输入操作 Windows 应用与 Chrome 标签页。
 
 ## Models & Inference
 
@@ -747,6 +749,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) - 持久化操作的逐轮计数器：先提醒模型，再在继续之前停下来询问；只读操作不计入。
 - [kcgoofee-jpg/dsh-secret-form](https://github.com/kcgoofee-jpg/dsh-secret-form) - 为终端提示、侧栏浏览器和 Ego Lite 提供独立的密码输入表单。
 - [gabrielbav/dsh-workspace#dsh-plugin-airlock](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-airlock) - 在隔离区检查插件、技能和子智能体，再放行、阻止或请求人工批准安装。
+- [huanlin-labs/dsh-isolation-gate](https://github.com/huanlin-labs/dsh-isolation-gate) - 按目录设置访问权限，记录每次判定，并由所有者审批扩权申请。
+- [huanlin-labs/dsh-vpn-guard](https://github.com/huanlin-labs/dsh-vpn-guard) - 显示出口 IP、地区、网络和延迟，可选接入 Clash 或 Mihomo。
+- [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - 在部署前离线检查 dsh-superagent 策略与部署配置。
 
 ## Output & Deliverables
 

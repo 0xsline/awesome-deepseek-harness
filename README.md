@@ -388,6 +388,7 @@ Management panel: Settings → Plugins.
 - [AD199-gif/dsh-nav-tidy](https://github.com/AD199-gif/dsh-nav-tidy) - Hides selected sidebar entries without disabling their plugins.
 - [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - Collects files, images, videos and links from conversations in a searchable sidebar with duplicate detection.
 - [Rearpoem/dsh-link-start](https://github.com/Rearpoem/dsh-link-start) - Shows a skippable animated startup screen with live DSH status and a reduced-motion option.
+- [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - Groups skills into presets, controls their visibility to users and models, and tracks usage.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
@@ -575,6 +576,7 @@ Management panel: Settings → Plugins.
 - [dsh-windows-computer-use](https://github.com/shinji00222/dsh-windows-computer-use) - Windows computer use with a native C# engine: text-only models read UI Automation controls and fill forms in verified batches, stale control refs can be re-found by unique identity, and CAPTCHAs are refused and handed back to the user via the DSH approval prompt; Esc stops the turn.
 - [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) - Drive DSH Desktop sessions from a WeCom (企业微信) smart bot on your phone: switch sessions and models, get task results with generated files, answer approvals and questions, steer running turns; QR setup from the Desktop settings page.
 - [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) - Connects DSH to Ego Lite on macOS or Windows for browser navigation, form filling and screenshots.
+- [huanlin-labs/dsh-computer-browser](https://github.com/huanlin-labs/dsh-computer-browser) - Controls Windows applications and Chrome tabs through browser automation and desktop input.
 
 ## Models & Inference
 
@@ -749,6 +751,9 @@ Management panel: Settings → Plugins.
 - [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) - Per-turn counter for persistent operations: it reminds the model, then stops and asks before going further. Read-only actions are not counted.
 - [kcgoofee-jpg/dsh-secret-form](https://github.com/kcgoofee-jpg/dsh-secret-form) - Collects passwords through a separate form for terminal prompts, the sidebar browser and Ego Lite.
 - [gabrielbav/dsh-workspace#dsh-plugin-airlock](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-airlock) - Screens plugins, skills and subagents in quarantine before allowing, blocking or requesting approval for installation.
+- [huanlin-labs/dsh-isolation-gate](https://github.com/huanlin-labs/dsh-isolation-gate) - Sets directory access levels, records access decisions and asks the owner to approve broader permissions.
+- [huanlin-labs/dsh-vpn-guard](https://github.com/huanlin-labs/dsh-vpn-guard) - Shows the outbound IP address, region, network and latency for a connection, with optional Clash or Mihomo integration.
+- [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - Checks dsh-superagent policies and deployment settings offline before rollout.
 
 ## Output & Deliverables
 
