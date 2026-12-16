@@ -259,6 +259,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - 学习模式 agent 预设 + 侧边栏知识库面板：回答按 主题库 → 全局主题 → 模型知识 → 网络 四级检索，命中标出处、查不到标未验证；面板按出处文件分组、卡片互链，支持归档/核实/AI 校验补充（npm：`dsh-study-mode`）。
 - [revive123456/dsh-obsidian-notes](https://github.com/revive123456/dsh-obsidian-notes) - 在侧栏浏览和编辑本地 Markdown 笔记，可将选段连同来源和行号发给智能体。
+- [dsh-chronicle](https://github.com/zuoyunlai/dsh-chronicle) - 将会话事件按周写入 Markdown 文件并提取决策与约定。
 
 ## Input & Editing
 
@@ -393,6 +394,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - 在侧栏汇集会话中的文件、图片、视频和链接，支持搜索和去重。
 - [Rearpoem/dsh-link-start](https://github.com/Rearpoem/dsh-link-start) - 在启动动画中显示 DSH 实时状态，支持跳过和减少动态效果。
 - [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - 将技能分组为预设，分别设置用户与模型可见范围并统计调用次数。
+- [dsh-rightbar-quicknav](https://github.com/zuoyunlai/dsh-rightbar-quicknav) - 添加可折叠的图标栏，快速切换右侧面板。
+- [dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette) - 通过预设和自定义配色调整 DSH 的明暗主题。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
@@ -1020,6 +1023,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [maple564/dsh-on-android](https://github.com/maple564/dsh-on-android) - 在 Android 的 PRoot/Alpine（musl、aarch64）沙箱里运行 `dsh web`：一条命令安装、`dsh-go` 启动器，并解决 node-pty 的 glibc 预编译包、`--expose-internals` 不能进 `NODE_OPTIONS`、`DSH_PERMISSION_MODE` 只认启动环境、容器内缺 workspace-write 后端四个问题；把手机挂载目录（`/var/minis/mounts/Documents/...`）注册为工作区，让 harness 直接读写手机文件。
 - [mili1360/dsh-session-vacuum](https://github.com/mili1360/dsh-session-vacuum) - 在磁盘上删除会话日志中只写不读的流式碎片行，使长会话加载时展开的对象数变少；替换文件前按加载器契约自校验，原文件保留为 .orig。
 - [dsh-storage-monitor](https://github.com/zixiaog/dsh-storage-monitor) - 分类显示磁盘占用，支持从回收站恢复会话和跨盘迁移 DSH_HOME。
+- [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - 对安装环境执行只读检查，对比历次结果以发现新问题。
 
 ## Domain & Specialist Skills
 

@@ -262,6 +262,7 @@ Management panel: Settings → Plugins.
 
 - [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) - Learning-mode agent preset plus a sidebar knowledge-base panel: answers retrieve topic library → global topics → model knowledge → web in that order, citing the source on a hit and marking unverified misses; cards are grouped by source file and linked to related cards, with archive, verify and AI-correction actions (npm: `dsh-study-mode`).
 - [revive123456/dsh-obsidian-notes](https://github.com/revive123456/dsh-obsidian-notes) - Browses and edits local Markdown notes in the sidebar and sends selected passages to the agent with source line numbers.
+- [dsh-chronicle](https://github.com/zuoyunlai/dsh-chronicle) - Records session events in weekly Markdown files and extracts decisions and conventions.
 
 ## Input & Editing
 
@@ -392,6 +393,8 @@ Management panel: Settings → Plugins.
 - [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - Collects files, images, videos and links from conversations in a searchable sidebar with duplicate detection.
 - [Rearpoem/dsh-link-start](https://github.com/Rearpoem/dsh-link-start) - Shows a skippable animated startup screen with live DSH status and a reduced-motion option.
 - [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) - Groups skills into presets, controls their visibility to users and models, and tracks usage.
+- [dsh-rightbar-quicknav](https://github.com/zuoyunlai/dsh-rightbar-quicknav) - Adds a collapsible icon strip for switching between right sidebar panels.
+- [dsh-theme-palette](https://github.com/zuoyunlai/dsh-theme-palette) - Customizes light and dark DSH themes with preset and user-defined color palettes.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
@@ -1021,6 +1024,7 @@ Management panel: Settings → Plugins.
 - [maple564/dsh-on-android](https://github.com/maple564/dsh-on-android) - Run `dsh web` inside an Android PRoot/Alpine sandbox (musl, aarch64): one-command install, `dsh-go` launcher, and fixes for the glibc-prebuilt `node-pty`, `--expose-internals` inside `NODE_OPTIONS`, bootstrap-only `DSH_PERMISSION_MODE`, and the missing workspace-write backend; registers a phone mount directory (`/var/minis/mounts/Documents/...`) as the workspace so the harness reads and writes real phone files.
 - [mili1360/dsh-session-vacuum](https://github.com/mili1360/dsh-session-vacuum) - Deletes the write-only streaming fragment rows from session logs on disk so a long session loads into fewer objects; the pruned log is checked against the loader contract before the file is replaced, and the previous file is kept as .orig.
 - [dsh-storage-monitor](https://github.com/zixiaog/dsh-storage-monitor) - Shows disk usage by category, restores deleted sessions from trash and migrates DSH_HOME between drives.
+- [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - Runs read-only installation checks and compares results over time to identify new problems.
 
 ## Domain & Specialist Skills
 
