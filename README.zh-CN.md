@@ -1078,6 +1078,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [sagirimo/BioDSH](https://github.com/sagirimo/BioDSH) - 面向医生和湿实验科研人员的生信分析智能体，提供桌面版和 `dsh-biodsh` 插件包（npm）：BioDSH 智能体预设、17 个与 R 逐项对照过的分析技能（单细胞、bulk RNA-seq limma-voom、生存分析、稳健标准误回归、方差分析）、每条消息从 2000+ 技能库中自动挑选技能，以及按时间/步数的收敛护栏。
 - [rxdage/one-mic-minutes](https://github.com/rxdage/one-mic-minutes) - 结合参会名单与本地声纹匹配，将单设备会议录音整理成标注发言人的纪要。
 - [markthc/dsh-caidazi-boards](https://github.com/markthc/dsh-caidazi-boards) - 结合财搭子 MCP 数据和价格图表，为存储芯片、AI 基础设施和数据中心生成研究看板。
+- [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) - 在工作区生成学习大纲与 Markdown 课程，通过追问引导学习。
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - DSH 设置内的 Skills 管理器：从 Git 仓库导入 Agent Skills，按仓库分组管理，逐项启用或停用，并可展开查看 SKILL.md 正文；停用的技能不会注册进模型。
