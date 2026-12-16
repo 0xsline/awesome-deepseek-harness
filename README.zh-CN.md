@@ -696,6 +696,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) - 为现有 Qwen Token Plan 路由中的 Qwen4 模型添加推理强度选项。
 - [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - 通过 WaveSpeedAI CLI 生成和编辑图片、视频、音频及三维素材。
 - [MLX Stack](https://github.com/mukhanov/mlx-stack) - 通过 macOS 菜单栏应用为 DSH 提供本地 MLX 和 GGUF 模型服务，可设置内存预算。
+- [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - 对比 New API 中转服务的定价和可用率，将供应商和模型同步到 DSH。
 
 ## Git & Engineering
 

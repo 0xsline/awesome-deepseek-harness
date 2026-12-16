@@ -703,6 +703,7 @@ Management panel: Settings → Plugins.
 - [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) - Adds reasoning effort options for Qwen4 models on existing Qwen Token Plan routes.
 - [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - Uses the WaveSpeedAI CLI to generate and edit images, video, audio and 3D assets.
 - [MLX Stack](https://github.com/mukhanov/mlx-stack) - Serves local MLX and GGUF models to DSH from a macOS menu bar app with a configurable memory budget.
+- [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - Compares New API relay pricing and availability and synchronizes providers and models with DSH.
 
 ## Git & Engineering
 
