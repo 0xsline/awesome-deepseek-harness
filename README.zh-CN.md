@@ -586,6 +586,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [OmniMux](https://github.com/omnimux-ai/omnimux-client) - 提供基于 DSH 的本地桌面工作台，用于制作电商与创作者短视频。
 - [DSH for Android](https://github.com/bekov001/dsh-android) - 原生 Android 客户端，支持与 DSH 配对、置顶会话和流式接收消息。
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
+- [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
 
 ## Browser & Remote
 
