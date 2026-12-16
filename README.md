@@ -386,6 +386,7 @@ Management panel: Settings → Plugins.
 - [Ragnoryok1/dsh-client-locale-ru](https://github.com/Ragnoryok1/dsh-client-locale-ru) - Russian (ru) language pack for the Web GUI: 584 namespaces and 67,724 strings, including dictionaries of 520 third-party plugins, with ru plural forms and screen typography.
 - [xingzhen199186/dsh-entry-drawer](https://github.com/xingzhen199186/dsh-entry-drawer) - Collapses sidebar shortcuts into the first row to leave more space for conversation history.
 - [AD199-gif/dsh-nav-tidy](https://github.com/AD199-gif/dsh-nav-tidy) - Hides selected sidebar entries without disabling their plugins.
+- [modusensus/dsh-artifacts](https://github.com/modusensus/dsh-artifacts) - Collects files, images, videos and links from conversations in a searchable sidebar with duplicate detection.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
