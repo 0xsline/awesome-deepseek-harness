@@ -536,6 +536,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - 原生鸿蒙客户端，配套 DSH 插件提供登录、会话更新与通知。
 - [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - 在 DSH 网页客户端中用可缩放的多栏面板并排查看智能体、子智能体和其他内容。
 - [Nikodem5/dsh-web-terminal](https://github.com/Nikodem5/dsh-web-terminal) - 在 DSH 工作区内运行多个可交互的终端会话。
+- [dsh-vscode-workbench](https://github.com/tingfeng347/dsh-vscode-workbench) - 在 DSH 中提供带文件浏览器和 Monaco 编辑器的 VS Code 风格工作台。
 
 ## Browser & Remote
 

@@ -539,6 +539,7 @@ Management panel: Settings → Plugins.
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - Native HarmonyOS client with a companion DSH plugin for sign-in, session updates and notifications.
 - [DeepSeek Insight](https://github.com/mitmplay/dsh-insight) - Displays agents, subagents and other content side by side in resizable panels in a DSH web client.
 - [Nikodem5/dsh-web-terminal](https://github.com/Nikodem5/dsh-web-terminal) - Runs multiple interactive terminal sessions inside a DSH workspace.
+- [dsh-vscode-workbench](https://github.com/tingfeng347/dsh-vscode-workbench) - Adds a VS Code-style workspace with a file explorer and Monaco editor inside DSH.
 
 ## Browser & Remote
 
