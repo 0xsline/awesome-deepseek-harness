@@ -529,6 +529,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [deepseek-harness-linux](https://github.com/butterpurse-dot/deepseek-harness-linux) - 官方 Electron 桌面端的社区 Linux 打包：x64 与 arm64 的 AppImage、deb 和 tar.gz，提供校验和、AppImage 自动更新，并每小时同步上游。
 - [westtrade/deepseek-desktop](https://github.com/westtrade/deepseek-harness-plugins/tree/main/deepseek-desktop) - DSH 桌面窗口（Neuralino 无关，基于 Neutralinojs）：启动 dsh --profile web，关闭时收进托盘，保持单实例而不再开第二个窗口。
 - [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) - 把 DSH 会话中的授权请求和提问转到手机，并将回复传回桌面端。
+- [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - 原生鸿蒙客户端，配套 DSH 插件提供登录、会话更新与通知。
 
 ## Browser & Remote
 
