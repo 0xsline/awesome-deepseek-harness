@@ -501,6 +501,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [khglobal/dsh-universe](https://github.com/khglobal/dsh-universe) - 将不同工作区的会话、智能体和定时任务实时显示为像素城市。
 - [YunongDai2005/dsh-thetwo](https://github.com/YunongDai2005/dsh-thetwo) - 在配对的局域网电脑间同步会话与附件，任务转交前需用户确认。
 - [dsh-iTab](https://github.com/super-new13/dsh-iTab) - 为网页客户端添加浏览器式会话标签，支持拖动排序和恢复已关闭的标签。
+- [SSHOOTING/dsh-event-fix](https://github.com/SSHOOTING/dsh-event-fix) - 按会话步骤统计失败调用、重试与重复操作。
 
 ## IDE & Clients
 
