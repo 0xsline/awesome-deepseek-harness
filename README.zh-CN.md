@@ -269,6 +269,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [EXhypr-hub/dsh-know](https://github.com/EXhypr-hub/dsh-know) - 在本地知识库中结合关键词和向量检索，返回带文件名和页码的原文片段。
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - 为每个人格单独保存 Markdown 记忆，支持跨会话检索历史对话。
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - 在 DSH 空闲时将历史会话整理成按工作区管理、带版本记录的记忆。
+- [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - 将会话历史整理为记忆卡片草稿，经人工审核后存入可检索、可追溯来源的记忆库。
 
 ## Input & Editing
 
@@ -750,6 +751,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - 在桌面端和网页端会话中并排比较回答、文件或实时页面，支持盲选。
 - [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) - 在 gVisor 沙箱中为每个编程会话提供独立的仓库副本和分支。
 - [planrun](https://github.com/wangqiqi/planrun) - 在项目仓库内记录开发计划、执行过程、验证结果和复盘。
+- [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - 由另一模型按评分标准审查代码、文档或计划，并标出支持结论的原文行号。
 
 ## Security & Governance
 

@@ -272,6 +272,7 @@ Management panel: Settings → Plugins.
 - [EXhypr-hub/dsh-know](https://github.com/EXhypr-hub/dsh-know) - Combines keyword and vector search over local documents and returns excerpts with file names and page references.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - Keeps separate Markdown memories for each persona and retrieves earlier conversations across sessions.
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - Consolidates past sessions into versioned workspace memories while DSH is idle.
+- [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - Turns session history into draft memory cards and adds approved cards to a searchable library with source references.
 
 ## Input & Editing
 
@@ -753,6 +754,7 @@ Management panel: Settings → Plugins.
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - Compares answers, files or live pages side by side in desktop and web conversations, with optional blind selection.
 - [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) - Gives each coding session its own repository checkout and branch in a gVisor sandbox.
 - [planrun](https://github.com/wangqiqi/planrun) - Tracks development plans, execution, verification and retrospectives in the project repository.
+- [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - Uses a second model to review code, documents or plans against a rubric and cite supporting lines.
 
 ## Security & Governance
 
