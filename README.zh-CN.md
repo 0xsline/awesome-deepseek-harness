@@ -1134,6 +1134,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [dsh-download-file](https://github.com/zchrissirhcz/dsh-download-file) - 把任意 URL（内网 GitLab raw、公网 GitHub 等）保存为本地文件，文本/二进制皆可，带文本预览与「已存在即跳过」。
 - [xingbei437/dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) - 在会话启动或切换工作目录时刷新对应仓库的 codebase-memory 索引。
+- [dsh-eye](https://github.com/chddydwd/dsh-eye) - 在内存中保留近期 Windows 屏幕画面，并按窗口文字或名称定位控件。
 
 ## Related
 

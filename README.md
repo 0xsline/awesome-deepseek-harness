@@ -1132,6 +1132,7 @@ Management panel: Settings → Plugins.
 
 - [dsh-download-file](https://github.com/zchrissirhcz/dsh-download-file) - Save any URL (intranet GitLab raw, public GitHub, etc.) to a local file — text or binary — with a text preview and skip-on-exists.
 - [xingbei437/dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) - Refreshes the codebase-memory index when a session starts or changes its working directory.
+- [dsh-eye](https://github.com/chddydwd/dsh-eye) - Keeps recent Windows screen captures in memory and locates controls by window text or name.
 
 ## Related
 
