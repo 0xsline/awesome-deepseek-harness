@@ -206,6 +206,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - 把会话可见历史里最老的一段替换成一条消息，消息中带抽取式的一行索引和无损本地归档的路径，使每轮请求携带的 token 变少。
 - [pengfeis/dsh-super-search](https://github.com/pengfeis/dsh-super-search) - 跨工作区搜索会话标题、用户提问和助手回复，排除工具输出与推理过程。
 - [specstream/dsh-plugin-specstream](https://github.com/specstream/specstream-tools/tree/main/packages/dsh-plugin-specstream) - 为 DSH 接入 SpecStream 网页搜索、页面抓取和研究报告工具。
+- [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - 同时搜索知乎和网页，将回答与引用来源并排展示。
 
 ## Memory & Knowledge
 

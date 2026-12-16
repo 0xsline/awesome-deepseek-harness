@@ -207,6 +207,7 @@ Management panel: Settings → Plugins.
 - [mili1360/dsh-history-fold](https://github.com/mili1360/dsh-history-fold) - Replaces the oldest span of a session's visible history with one message carrying an extractive index and the path of a lossless local archive, so each request sends fewer tokens.
 - [pengfeis/dsh-super-search](https://github.com/pengfeis/dsh-super-search) - Searches session titles, user messages and assistant replies across workspaces while excluding tool output and reasoning.
 - [specstream/dsh-plugin-specstream](https://github.com/specstream/specstream-tools/tree/main/packages/dsh-plugin-specstream) - Adds SpecStream web search, page retrieval and research reports to DSH.
+- [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - Searches Zhihu and the web and displays answers alongside their sources.
 
 ## Memory & Knowledge
 
