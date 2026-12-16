@@ -209,6 +209,7 @@ Management panel: Settings → Plugins.
 - [pengfeis/dsh-super-search](https://github.com/pengfeis/dsh-super-search) - Searches session titles, user messages and assistant replies across workspaces while excluding tool output and reasoning.
 - [specstream/dsh-plugin-specstream](https://github.com/specstream/specstream-tools/tree/main/packages/dsh-plugin-specstream) - Adds SpecStream web search, page retrieval and research reports to DSH.
 - [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - Searches Zhihu and the web and displays answers alongside their sources.
+- [Archerkattri/dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) - Uses Qwen Token Plan credits for web searches and returns summaries with source links.
 
 ## Memory & Knowledge
 
@@ -671,6 +672,7 @@ Management panel: Settings → Plugins.
 - [dsh-subagent-custom](https://github.com/xingzhen199186/dsh-subagent-custom) - Subagent model control: a Jev classifier labels each turn, and the subagent's own request is rewritten to the provider, model and reasoning effort that label maps to; per-session inherit/auto/manual selection, one prompt per role injected ahead of the task, and a ledger of recent dispatches.
 - [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) - Keeps the DSH model selector tidy: hide models, rename models and channels while preserving the provider billing suffix, and reorder both with arrows. Display-only; never rewrites provider configuration.
 - [cursor-to-dsh](https://github.com/lukeinx/cursor-to-dsh) - Cursor models as the `cursor` LLM provider through the official `@cursor/sdk` and your own API key: live model catalog and reasoning efforts, one Cursor agent per DSH session sending only new content, Cursor built-in tools off and DSH tools executed by DSH within the same Cursor run.
+- [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) - Adds reasoning effort options for Qwen4 models on existing Qwen Token Plan routes.
 
 ## Git & Engineering
 
