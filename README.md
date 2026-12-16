@@ -619,6 +619,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - Connects AgentDeck on iOS and Android to DSH for remote control over ACP.
 - [Minke Computer Use](https://github.com/heerte869-droid/minke) - Controls native macOS apps and Chrome tabs through a companion app on Apple silicon Macs.
 - [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - Connects to ReMCP over OAuth to operate files, terminals and desktops on paired macOS, Windows and Linux machines.
+- [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - Pairs a phone or another computer with DSH for remote messaging, approvals, voice input and file uploads.
 
 ## Models & Inference
 
