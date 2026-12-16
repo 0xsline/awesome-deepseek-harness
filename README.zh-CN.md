@@ -502,6 +502,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [YunongDai2005/dsh-thetwo](https://github.com/YunongDai2005/dsh-thetwo) - 在配对的局域网电脑间同步会话与附件，任务转交前需用户确认。
 - [dsh-iTab](https://github.com/super-new13/dsh-iTab) - 为网页客户端添加浏览器式会话标签，支持拖动排序和恢复已关闭的标签。
 - [SSHOOTING/dsh-event-fix](https://github.com/SSHOOTING/dsh-event-fix) - 按会话步骤统计失败调用、重试与重复操作。
+- [benz-ai-x/dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) - 在画布上展示工作区会话关系，支持从已完成的回合创建对话分支。
 
 ## IDE & Clients
 

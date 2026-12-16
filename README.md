@@ -503,6 +503,7 @@ Management panel: Settings → Plugins.
 - [YunongDai2005/dsh-thetwo](https://github.com/YunongDai2005/dsh-thetwo) - Syncs sessions and attachments between paired LAN computers and requests confirmation before handing off tasks.
 - [dsh-iTab](https://github.com/super-new13/dsh-iTab) - Adds browser-style session tabs to the web client with drag reordering and closed-tab recovery.
 - [SSHOOTING/dsh-event-fix](https://github.com/SSHOOTING/dsh-event-fix) - Reports failed calls, retries and repeated actions by step in a DSH session.
+- [benz-ai-x/dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) - Maps workspace sessions on a canvas and branches conversations from completed turns.
 
 ## IDE & Clients
 
