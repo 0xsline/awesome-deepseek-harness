@@ -406,6 +406,7 @@ Management panel: Settings → Plugins.
 - [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) - Adds a chat interface with handoff to agent mode and memory migration across platforms.
 - [manyuemeiquqi/dsh-gta6](https://github.com/manyuemeiquqi/dsh-gta6) - Adds a Vice City theme with a wanted-level indicator for agent activity.
 - [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) - Turns the center pane into a draggable dashboard of live data cards backed by individual sessions.
+- [afspero/CanvasMind](https://github.com/afspero/CanvasMind) - Combines a project canvas, Excalidraw whiteboard and component editor with local JSON storage.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
