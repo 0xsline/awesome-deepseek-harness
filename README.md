@@ -841,6 +841,7 @@ Management panel: Settings → Plugins.
 - [SteelUnion/dsh-softsensor-hub](https://github.com/SteelUnion/dsh-softsensor-hub) - Event hub for DSH: collectors produce events, rules rank them into critical/warn/info, and the store keeps them for later review. It never acts on its own.
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - WeChat channel with a durable serial queue: messages land on disk first, one reply at a time, and unfinished work survives a restart.
 - [dsh-lanya](https://github.com/bamboosir1109/dsh-lanya) - Connects QQ on Windows to character profiles, local speech and persistent memory through separately configured services.
+- [LeeRolling/dsh-notify-context](https://github.com/LeeRolling/dsh-notify-context) - Shows desktop notifications for completed turns, approval requests and questions, with muting when the client is active.
 
 ## Fun & Lifestyle
 
