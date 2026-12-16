@@ -211,6 +211,7 @@ Management panel: Settings → Plugins.
 - [specstream/dsh-plugin-specstream](https://github.com/specstream/specstream-tools/tree/main/packages/dsh-plugin-specstream) - Adds SpecStream web search, page retrieval and research reports to DSH.
 - [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - Searches Zhihu and the web and displays answers alongside their sources.
 - [Archerkattri/dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) - Uses Qwen Token Plan credits for web searches and returns summaries with source links.
+- [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - Retrieves version-specific documentation from Docsy with links to the original sources.
 
 ## Memory & Knowledge
 
@@ -616,6 +617,7 @@ Management panel: Settings → Plugins.
 - [natgurlain/dsh-browser-agent](https://github.com/natgurlain/dsh-browser-agent) - Pairs a browser extension with DSH so users can approve actions on tabs in Chrome, Brave or Firefox.
 - [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - Connects AgentDeck on iOS and Android to DSH for remote control over ACP.
 - [Minke Computer Use](https://github.com/heerte869-droid/minke) - Controls native macOS apps and Chrome tabs through a companion app on Apple silicon Macs.
+- [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - Connects to ReMCP over OAuth to operate files, terminals and desktops on paired macOS, Windows and Linux machines.
 
 ## Models & Inference
 

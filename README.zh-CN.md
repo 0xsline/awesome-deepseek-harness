@@ -210,6 +210,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [specstream/dsh-plugin-specstream](https://github.com/specstream/specstream-tools/tree/main/packages/dsh-plugin-specstream) - 为 DSH 接入 SpecStream 网页搜索、页面抓取和研究报告工具。
 - [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - 同时搜索知乎和网页，将回答与引用来源并排展示。
 - [Archerkattri/dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) - 使用 Qwen Token Plan 额度搜索网页，返回摘要与来源链接。
+- [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - 通过 Docsy 查询指定版本的文档，并提供原始来源链接。
 
 ## Memory & Knowledge
 
@@ -613,6 +614,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [natgurlain/dsh-browser-agent](https://github.com/natgurlain/dsh-browser-agent) - 将浏览器扩展与 DSH 配对，由用户审批对 Chrome、Brave 或 Firefox 标签页的操作。
 - [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - 通过 ACP 将 iOS 和 Android 上的 AgentDeck 接入 DSH，实现远程控制。
 - [Minke Computer Use](https://github.com/heerte869-droid/minke) - 通过 Apple 芯片 Mac 上的配套应用操作原生 macOS 应用和 Chrome 标签页。
+- [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - 通过 OAuth 接入 ReMCP，操作已配对的 macOS、Windows 和 Linux 设备上的文件、终端和桌面。
 
 ## Models & Inference
 
