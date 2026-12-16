@@ -1039,6 +1039,7 @@ Management panel: Settings → Plugins.
 - [Sivan757/dsh-agent-plugins-market](https://github.com/Sivan757/dsh-agent-plugins-market) - Installs and manages skills and extensions from Git repositories for Claude Code, Codex, Cursor and Kimi.
 - [qianmokillstar/dsh-plugins](https://github.com/qianmokillstar/dsh-plugins) - Indexes community plugin installation tests with version, risk and privacy notes and troubleshooting guidance.
 - [taxueseek/plugin-fast-adapt](https://github.com/taxueseek/plugin-fast-adapt) - Scans plugins for breaking changes, runs Cordis smoke tests and scaffolds new plugins.
+- [SimpleAI2026/SimpleDSHPlugins#Star500Plugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin) - Lists DSH plugins with more than 500 GitHub stars in a dedicated panel.
 
 ## Runtime & Operations
 
@@ -1209,6 +1210,7 @@ Management panel: Settings → Plugins.
 - [dsh-eye](https://github.com/chddydwd/dsh-eye) - Keeps recent Windows screen captures in memory and locates controls by window text or name.
 - [dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) - Downloads files over parallel HTTP connections with range requests, resume support and rate limits.
 - [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - Minimizes or closes windows opened during an agent task using a baseline snapshot. Windows only.
+- [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) - Provides a creative workspace for images, video, brainstorming, games and novels.
 
 ## Related
 

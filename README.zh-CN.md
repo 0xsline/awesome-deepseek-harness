@@ -1037,6 +1037,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Sivan757/dsh-agent-plugins-market](https://github.com/Sivan757/dsh-agent-plugins-market) - 从 Git 仓库安装和管理 Claude Code、Codex、Cursor 与 Kimi 的技能和扩展。
 - [qianmokillstar/dsh-plugins](https://github.com/qianmokillstar/dsh-plugins) - 汇集社区插件的安装实测记录，标注版本、风险和隐私信息并提供排错指引。
 - [taxueseek/plugin-fast-adapt](https://github.com/taxueseek/plugin-fast-adapt) - 扫描插件升级中的不兼容变更，运行 Cordis 冒烟测试并生成插件脚手架。
+- [SimpleAI2026/SimpleDSHPlugins#Star500Plugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin) - 在专用面板中列出 GitHub 星标数超过 500 的 DSH 插件。
 
 ## Runtime & Operations
 
@@ -1211,6 +1212,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-eye](https://github.com/chddydwd/dsh-eye) - 在内存中保留近期 Windows 屏幕画面，并按窗口文字或名称定位控件。
 - [dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) - 通过并行 HTTP 连接分片下载文件，支持断点续传和限速。
 - [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - 通过基线快照识别并最小化或关闭任务期间新开的窗口，仅支持 Windows。
+- [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) - 为图片、视频、灵感整理、游戏与小说创作提供工作台。
 
 ## Related
 
