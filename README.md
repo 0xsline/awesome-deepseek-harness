@@ -825,6 +825,7 @@ Management panel: Settings → Plugins.
 - [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) - Generates images with the configured model provider and collects results in a gallery.
 - [khglobal/dsh-nocco](https://github.com/khglobal/dsh-nocco) - Builds local web apps with sign-in, roles and SQLite storage from a description in the workspace.
 - [liyupi/memecub](https://github.com/liyupi/memecub) - Searches for memes and inserts them into articles through the MemeCub MCP server and skill.
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Creates motion videos with style presets, local Chrome and FFmpeg rendering, and export to MP4 or Jianying projects.
 
 ## Office & Documents
 
