@@ -674,6 +674,7 @@ Management panel: Settings → Plugins.
 - [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) - Keeps the DSH model selector tidy: hide models, rename models and channels while preserving the provider billing suffix, and reorder both with arrows. Display-only; never rewrites provider configuration.
 - [cursor-to-dsh](https://github.com/lukeinx/cursor-to-dsh) - Cursor models as the `cursor` LLM provider through the official `@cursor/sdk` and your own API key: live model catalog and reasoning efforts, one Cursor agent per DSH session sending only new content, Cursor built-in tools off and DSH tools executed by DSH within the same Cursor run.
 - [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) - Adds reasoning effort options for Qwen4 models on existing Qwen Token Plan routes.
+- [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - Uses the WaveSpeedAI CLI to generate and edit images, video, audio and 3D assets.
 
 ## Git & Engineering
 

@@ -667,6 +667,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) - DSH 模型整理：隐藏用不到的模型，给模型和渠道改备注名（保留厂商计费后缀），用箭头调整模型与渠道排序。只改显示，不重写渠道配置。
 - [cursor-to-dsh](https://github.com/lukeinx/cursor-to-dsh) - 通过官方 `@cursor/sdk` 和自己的 API Key，把 Cursor 模型注册为 DSH 的 `cursor` 提供方：实时模型目录与推理强度，每个 DSH 会话复用一个 Cursor agent 只发新增内容，Cursor 内置工具关闭，工具由 DSH 执行并在同一个 Cursor run 里继续。
 - [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) - 为现有 Qwen Token Plan 路由中的 Qwen4 模型添加推理强度选项。
+- [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) - 通过 WaveSpeedAI CLI 生成和编辑图片、视频、音频及三维素材。
 
 ## Git & Engineering
 
