@@ -972,6 +972,7 @@ Management panel: Settings → Plugins.
 - [westtrade/dsh-plugin-showcase](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-plugin-showcase) - Plugin showcase: a catalog page of community DSH plugins with images, descriptions, stars and GitHub links, plus install/remove buttons that run dsh plugin add for you.
 - [gabrielbav/dsh-workspace#dsh-connectors](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-connectors) - Connects DSH sessions to project management and code hosting services including Linear, Jira, GitHub and GitLab.
 - [gabrielbav/dsh-workspace#dsh-plugin-aws](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-aws) - Manages AWS MCP servers from DSH settings, individually or by service group.
+- [Sivan757/dsh-agent-plugins-market](https://github.com/Sivan757/dsh-agent-plugins-market) - Installs and manages skills and extensions from Git repositories for Claude Code, Codex, Cursor and Kimi.
 
 ## Runtime & Operations
 
