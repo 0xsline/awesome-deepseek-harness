@@ -163,6 +163,7 @@ Management panel: Settings → Plugins.
 - [dsh-broadcast](https://github.com/Yyhy110421/dsh-broadcast) - Sends one instruction to selected existing DSH sessions, with attachments and optional answer collection.
 - [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - Persists waits for file creation, file changes or process exit and wakes the original session when the condition is met.
 - [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - Pauses tasks at steps requiring human input and shows a native confirmation card with done, skip and cancel actions.
+- [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - Connects DSH to shared AgentsChat rooms for collaboration with other coding agents over MCP.
 
 ## Context & Search
 

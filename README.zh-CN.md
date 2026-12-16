@@ -162,6 +162,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-broadcast](https://github.com/Yyhy110421/dsh-broadcast) - 把一条指令发给选中的多个 DSH 会话，支持附件与可选的结果汇总。
 - [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - 持久等待文件出现、文件修改或进程退出，条件满足后自动唤醒原会话。
 - [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - 在需要人工参与的步骤暂停任务，显示带有完成、跳过与取消操作的原生确认卡片。
+- [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - 通过 MCP 将 DSH 接入 AgentsChat 共享房间，与其他编程智能体协作。
 
 ## Context & Search
 
