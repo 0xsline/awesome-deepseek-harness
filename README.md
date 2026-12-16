@@ -1106,6 +1106,7 @@ Management panel: Settings → Plugins.
 - [markthc/dsh-caidazi-boards](https://github.com/markthc/dsh-caidazi-boards) - Builds research dashboards for memory chips, AI infrastructure and data centers with Caidazi MCP data and price charts.
 - [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) - Builds a syllabus and Markdown lessons in the workspace and guides learners through follow-up questions.
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - Organizes novel outlines and characters, tracks chapter revisions and exports finished books as EPUB files.
+- [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) - Connects to the BulkPublish MCP server to draft, schedule, publish and analyze social media posts.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
