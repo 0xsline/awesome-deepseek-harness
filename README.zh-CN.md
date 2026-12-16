@@ -634,6 +634,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - 通过 OAuth 接入 ReMCP，操作已配对的 macOS、Windows 和 Linux 设备上的文件、终端和桌面。
 - [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - 将手机或另一台电脑与 DSH 配对，远程收发消息、处理审批、语音输入和上传文件。
 - [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - 让内置浏览器窗口不抢前台焦点、不遮挡其他窗口，同时保留浏览器操作能力，仅支持 Windows。
+- [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - 在配对电脑之间共享会话，通过移动网页应用远程控制和审批。
 
 ## Models & Inference
 

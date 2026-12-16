@@ -637,6 +637,7 @@ Management panel: Settings → Plugins.
 - [getremcp/dsh-plugin](https://github.com/getremcp/dsh-plugin) - Connects to ReMCP over OAuth to operate files, terminals and desktops on paired macOS, Windows and Linux machines.
 - [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - Pairs a phone or another computer with DSH for remote messaging, approvals, voice input and file uploads.
 - [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - Keeps the built-in browser window from taking foreground focus or covering other windows while browser operations remain available. Windows only.
+- [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - Pairs computers for session sharing and provides a mobile web app for remote control and approvals.
 
 ## Models & Inference
 
