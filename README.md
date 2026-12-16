@@ -738,6 +738,7 @@ Management panel: Settings → Plugins.
 - [dsh-visual-edit](https://github.com/Han-1413141/dsh-visual-edit) - Select elements, draw arrows or frame areas in DSH previews, send visual feedback to chat and compare before-and-after snapshots.
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - Compares answers, files or live pages side by side in desktop and web conversations, with optional blind selection.
 - [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) - Gives each coding session its own repository checkout and branch in a gVisor sandbox.
+- [planrun](https://github.com/wangqiqi/planrun) - Tracks development plans, execution, verification and retrospectives in the project repository.
 
 ## Security & Governance
 

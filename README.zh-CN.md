@@ -735,6 +735,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-visual-edit](https://github.com/Han-1413141/dsh-visual-edit) - 在 DSH 预览中点选元素、画箭头或框选区域，将修改意见加入对话，并查看更新前后的截图对比。
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - 在桌面端和网页端会话中并排比较回答、文件或实时页面，支持盲选。
 - [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) - 在 gVisor 沙箱中为每个编程会话提供独立的仓库副本和分支。
+- [planrun](https://github.com/wangqiqi/planrun) - 在项目仓库内记录开发计划、执行过程、验证结果和复盘。
 
 ## Security & Governance
 
