@@ -278,6 +278,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - 为每个人格单独保存 Markdown 记忆，支持跨会话检索历史对话。
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - 在 DSH 空闲时将历史会话整理成按工作区管理、带版本记录的记忆。
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - 将会话历史整理为记忆卡片草稿，经人工审核后存入可检索、可追溯来源的记忆库。
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - 自托管 MCP 服务器，为团队的编程 Agent 提供共享记忆、代码索引和文档搜索；与代码关联的经验在代码变化时会被标记。Apache-2.0。
 
 ## Input & Editing
 

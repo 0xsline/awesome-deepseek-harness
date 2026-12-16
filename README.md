@@ -281,6 +281,7 @@ Management panel: Settings → Plugins.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - Keeps separate Markdown memories for each persona and retrieves earlier conversations across sessions.
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - Consolidates past sessions into versioned workspace memories while DSH is idle.
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - Turns session history into draft memory cards and adds approved cards to a searchable library with source references.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server for shared agent memory, a code index and document search; lessons linked to code are flagged when that code changes. Apache-2.0.
 
 ## Input & Editing
 
