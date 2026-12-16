@@ -1076,6 +1076,7 @@ Management panel: Settings → Plugins.
 - [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) - Finds new AI model, product and repo names on X, Hugging Face, GitHub and sitemaps and sizes the search terms behind them; an Agent Skill and a Python MCP server.
 - [sagirimo/BioDSH](https://github.com/sagirimo/BioDSH) - Bioinformatics agent for clinicians and wet-lab scientists, as a desktop app and the `dsh-biodsh` plugin bundle (npm): BioDSH agent preset, 17 analysis skills checked against R (single-cell, bulk RNA-seq limma-voom, survival, robust-SE regression, ANOVA), per-message skill selection from a 2,000+ skill library, and a time/step convergence guard.
 - [rxdage/one-mic-minutes](https://github.com/rxdage/one-mic-minutes) - Turns single-recorder meetings into speaker-attributed notes using an attendee list and local voice matching.
+- [markthc/dsh-caidazi-boards](https://github.com/markthc/dsh-caidazi-boards) - Builds research dashboards for memory chips, AI infrastructure and data centers with Caidazi MCP data and price charts.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
