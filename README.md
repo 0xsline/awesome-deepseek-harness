@@ -212,6 +212,7 @@ Management panel: Settings → Plugins.
 - [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - Searches Zhihu and the web and displays answers alongside their sources.
 - [Archerkattri/dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) - Uses Qwen Token Plan credits for web searches and returns summaries with source links.
 - [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - Retrieves version-specific documentation from Docsy with links to the original sources.
+- [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - Adds Google search results from SearchApi to the DSH web search tool.
 
 ## Memory & Knowledge
 

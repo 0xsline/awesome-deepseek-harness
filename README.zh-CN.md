@@ -211,6 +211,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [hAcKlyc/dsh-zsearch](https://github.com/hAcKlyc/dsh-zsearch) - 同时搜索知乎和网页，将回答与引用来源并排展示。
 - [Archerkattri/dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) - 使用 Qwen Token Plan 额度搜索网页，返回摘要与来源链接。
 - [getremcp/dsh-docsy](https://github.com/getremcp/dsh-docsy) - 通过 Docsy 查询指定版本的文档，并提供原始来源链接。
+- [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - 通过 SearchApi 为 DSH 网页搜索工具接入 Google 搜索结果。
 
 ## Memory & Knowledge
 
