@@ -410,6 +410,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [manyuemeiquqi/dsh-gta6](https://github.com/manyuemeiquqi/dsh-gta6) - 提供 Vice City 主题，用通缉星级显示智能体运行状态。
 - [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) - 将中栏变为可拖动的数据卡片看板，每张卡片由独立会话驱动。
 - [afspero/CanvasMind](https://github.com/afspero/CanvasMind) - 将项目画布、Excalidraw 白板和组件编辑器整合到同一工作区，数据以 JSON 格式保存在本地。
+- [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) - 为 Markdown 预览切换主题，将文档和幻灯片导出为 PDF、Word 或 PowerPoint。
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。

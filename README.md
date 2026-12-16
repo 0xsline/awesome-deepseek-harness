@@ -409,6 +409,7 @@ Management panel: Settings → Plugins.
 - [manyuemeiquqi/dsh-gta6](https://github.com/manyuemeiquqi/dsh-gta6) - Adds a Vice City theme with a wanted-level indicator for agent activity.
 - [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) - Turns the center pane into a draggable dashboard of live data cards backed by individual sessions.
 - [afspero/CanvasMind](https://github.com/afspero/CanvasMind) - Combines a project canvas, Excalidraw whiteboard and component editor with local JSON storage.
+- [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) - Applies themes to Markdown previews and exports documents and slides to PDF, Word or PowerPoint.
 
 ## Dashboards & Session UX
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
