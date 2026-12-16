@@ -158,6 +158,7 @@ Management panel: Settings → Plugins.
 - [fatwang2/dsh-projects](https://github.com/fatwang2/dsh-projects) - Organizes project goals on a board and coordinates parallel work across agents.
 - [wychmod/dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) - Dispatches tasks to background sessions and returns their reports to the main conversation.
 - [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) - Coordinates teams of bots with separate models, personas, skills, memories and schedules.
+- [harrylabsj/kiwi](https://github.com/harrylabsj/kiwi/tree/main/integrations/plugins/kiwi-dsh-plugin) - Connects DSH to the Kiwi Network for browsing merchant listings, requesting quotes and negotiating purchases.
 
 ## Context & Search
 

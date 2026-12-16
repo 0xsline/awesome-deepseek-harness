@@ -157,6 +157,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [fatwang2/dsh-projects](https://github.com/fatwang2/dsh-projects) - 通过看板管理项目目标，协调多个智能体并行执行任务。
 - [wychmod/dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) - 将任务分派到后台会话执行，并把报告送回主会话。
 - [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) - 协调多个机器人协作，分别配置模型、角色、技能、记忆和定时任务。
+- [harrylabsj/kiwi](https://github.com/harrylabsj/kiwi/tree/main/integrations/plugins/kiwi-dsh-plugin) - 连接 Kiwi Network，支持浏览商家报价、发起询价和协商采购。
 
 ## Context & Search
 
