@@ -519,6 +519,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - 集中管理多个项目的会话，将提示词分发到对应工作区，并通过提及调用其他项目或机器人。
 - [dsh-session-delete-lite](https://github.com/GTilor/dsh-session-delete) - 在侧栏提供永久删除功能，清除本地会话及其关联缓存与工具输出。
 - [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - 在指定工作区创建会话，可同时提交首条消息。
+- [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - 按工作区、时间、体积和标题规则定时归档会话，支持预览和排除列表。
 
 ## IDE & Clients
 
