@@ -315,6 +315,7 @@ Management panel: Settings → Plugins.
 - [dsh-marktext](https://github.com/Roland0511/dsh-marktext) - Edits rendered Markdown in the sidebar with support for tables, formulas, diagrams and local images.
 - [kadaliao/dsh-prompt-en](https://github.com/kadaliao/dsh-prompt-en) - Adds translations or English corrections under prompts and saves vocabulary for review.
 - [ackniuw/dsh-image-drag-fix](https://github.com/ackniuw/dsh-image-drag-fix) - Fixes image format errors when dragging pictures from QQ or WeChat into DSH on Windows.
+- [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) - Organizes prompt templates in the sidebar and fills variables before inserting a draft into the conversation.
 
 ## UI, Themes & Interaction
 
