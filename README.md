@@ -805,6 +805,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-isolation-gate](https://github.com/huanlin-labs/dsh-isolation-gate) - Sets directory access levels, records access decisions and asks the owner to approve broader permissions.
 - [huanlin-labs/dsh-vpn-guard](https://github.com/huanlin-labs/dsh-vpn-guard) - Shows the outbound IP address, region, network and latency for a connection, with optional Clash or Mihomo integration.
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - Checks dsh-superagent policies and deployment settings offline before rollout.
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs commands, file operations, search and the desktop terminal inside WSL 2 on Windows.
 
 ## Output & Deliverables
 

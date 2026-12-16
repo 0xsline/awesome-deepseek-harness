@@ -803,6 +803,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huanlin-labs/dsh-isolation-gate](https://github.com/huanlin-labs/dsh-isolation-gate) - 按目录设置访问权限，记录每次判定，并由所有者审批扩权申请。
 - [huanlin-labs/dsh-vpn-guard](https://github.com/huanlin-labs/dsh-vpn-guard) - 显示出口 IP、地区、网络和延迟，可选接入 Clash 或 Mihomo。
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - 在部署前离线检查 dsh-superagent 策略与部署配置。
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 在 Windows 上将命令执行、文件操作、搜索和桌面端终端接入 WSL 2。
 
 ## Output & Deliverables
 
