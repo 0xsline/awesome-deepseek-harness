@@ -1111,6 +1111,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-registry](https://github.com/vbarter/dsh-plugin-registry) - Unofficial community DeepSeek Harness plugin directory / registry at [dsplugin.app](https://dsplugin.app/): browse and publish with Manifest / `dsh.bundle` checks.
 - [DeepSeek](https://deepseek.com) - Official site.
 - [DeepSeekDSH](https://deepseekdsh.com/) - Free independent DeepSeek Harness guides — install, configure, plugins, MCP and troubleshooting, in English and Chinese.
+- [AgentPlugins](https://agentplugins-2v1.pages.dev/) - Indexes DeepSeek Harness and Codex plugins by GitHub stars and recent updates.
 
 ### Friendly links
 
