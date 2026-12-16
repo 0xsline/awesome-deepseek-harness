@@ -157,6 +157,7 @@ Management panel: Settings → Plugins.
 - [LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) - Splits a goal into parallel tasks, resumes interrupted work and combines the results into a report.
 - [fatwang2/dsh-projects](https://github.com/fatwang2/dsh-projects) - Organizes project goals on a board and coordinates parallel work across agents.
 - [wychmod/dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) - Dispatches tasks to background sessions and returns their reports to the main conversation.
+- [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) - Coordinates teams of bots with separate models, personas, skills, memories and schedules.
 
 ## Context & Search
 
@@ -308,6 +309,7 @@ Management panel: Settings → Plugins.
 - [opencues/opencues](https://github.com/opencues/opencues/tree/master/integrations/dsh) - Word alternatives and underscore-gated fill-ins in the composer: end a line with `_` and it is filled, misspellings are flagged as you type. Routes through `ctx.llm`, so it needs no API key of its own.
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - Lists the attachments the current session actually received through the WeChat bridge and adopts one into the workspace on demand.
 - [dsh-marktext](https://github.com/Roland0511/dsh-marktext) - Edits rendered Markdown in the sidebar with support for tables, formulas, diagrams and local images.
+- [kadaliao/dsh-prompt-en](https://github.com/kadaliao/dsh-prompt-en) - Adds translations or English corrections under prompts and saves vocabulary for review.
 
 ## UI, Themes & Interaction
 
@@ -793,6 +795,7 @@ Management panel: Settings → Plugins.
 - [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - Verifiable research-report engine for DeepSeek Harness: content-addressed evidence ledger (claim-to-snapshot binding, tamper-evident) and versioned sealed reports with per-claim verification verdicts and a manifest SHA-256 seal.
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel for DSH: turns a storyboard JSON into a 1080x1920 vertical promo video rendered with Remotion (7 tools: doctor, setup, catalog, guide, validate, render, verify).
 - [tianacloud/dsh-tiana](https://github.com/tianacloud/dsh-tiana) - Publishes web apps, SQLite databases and backend APIs from the DSH sidebar through Tiana.
+- [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) - Generates images with the configured model provider and collects results in a gallery.
 
 ## Office & Documents
 
@@ -896,6 +899,7 @@ Management panel: Settings → Plugins.
 
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) - DSH game market and runtime: games fill the main workspace while the agent runs long tasks, a whale in the corner shows agent status, and progress auto-saves and resumes; 5 built-in games with a game SDK/CLI and community catalog.
 - [Lamplit](https://github.com/lysforge/dsh-lamplit) - Combines WeChat Reading, GitHub books and local EPUB, PDF and Markdown files in a reader with AI-assisted notes.
+- [kadaliao/dsh-atlas](https://github.com/kadaliao/dsh-atlas) - Maps geotagged photos from the macOS Photos library onto a globe and replays travel routes.
 
 ## Plugin Ecosystem & Development
 

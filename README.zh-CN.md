@@ -156,6 +156,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) - 把目标拆成并行任务，支持中断续跑并将结果汇总为报告。
 - [fatwang2/dsh-projects](https://github.com/fatwang2/dsh-projects) - 通过看板管理项目目标，协调多个智能体并行执行任务。
 - [wychmod/dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) - 将任务分派到后台会话执行，并把报告送回主会话。
+- [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) - 协调多个机器人协作，分别配置模型、角色、技能、记忆和定时任务。
 
 ## Context & Search
 
@@ -307,6 +308,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [opencues/opencues](https://github.com/opencues/opencues/tree/master/integrations/dsh) - 输入框内的同义词提示与下划线补全：行尾输入 `_` 即自动填充，拼写错误随打随标。走 `ctx.llm`，无需自备 API key。
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - 列出当前会话通过微信桥实际收到的附件，并按需将其中一个采纳到工作区。
 - [dsh-marktext](https://github.com/Roland0511/dsh-marktext) - 在侧栏所见即所得地编辑 Markdown，支持表格、公式、图表和本地图片。
+- [kadaliao/dsh-prompt-en](https://github.com/kadaliao/dsh-prompt-en) - 在提示词下方显示英文翻译或纠错建议，可保存词汇供复习。
 
 ## UI, Themes & Interaction
 
@@ -792,6 +794,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - DeepSeek Harness 可核查研究报告引擎：内容寻址证据账本（claim ↔ 快照绑定、防篡改）与版本化封存报告，每条 claim 带核查结论，manifest SHA-256 封印报告目录。
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel（精酿）的 DSH 插件：把分镜 JSON 渲染成 1080×1920 竖版宣传片（Remotion），含 doctor、setup、catalog、guide、validate、render、verify 共 7 个工具。
 - [tianacloud/dsh-tiana](https://github.com/tianacloud/dsh-tiana) - 通过 DSH 侧栏的 Tiana 面板发布网页应用、SQLite 数据库和后端 API。
+- [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) - 调用已配置供应商的图像模型生成图片，并将结果整理到图库中。
 
 ## Office & Documents
 
@@ -895,6 +898,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) - DSH 游戏市场与运行时：Agent 跑长任务时游戏铺满主工作区，右下角小鲸鱼显示状态，进度自动保存可续；内置 5 款游戏，附游戏 SDK/CLI 与社区目录。
 - [Lamplit](https://github.com/lysforge/dsh-lamplit) - 在同一书架阅读微信读书、GitHub 书库和本地 EPUB、PDF、Markdown 文件，支持划词提问与笔记。
+- [kadaliao/dsh-atlas](https://github.com/kadaliao/dsh-atlas) - 将 macOS 照片图库中带地理位置的照片标到地球仪上，支持回放旅行路线。
 
 ## Plugin Ecosystem & Development
 
