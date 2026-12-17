@@ -716,6 +716,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [MLX Stack](https://github.com/mukhanov/mlx-stack) - 通过 macOS 菜单栏应用为 DSH 提供本地 MLX 和 GGUF 模型服务，可设置内存预算。
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - 对比 New API 中转服务的定价和可用率，将供应商和模型同步到 DSH。
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - 根据请求类型选择推理强度，并在浮层中显示每次选择。
+- [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - 零依赖 Node.js CLI，用于核查大模型网关密钥范围、流式 SSE 首字延迟（TTFT）与 429/529 首字前切换行为，附带脱敏的 DeepSeek Harness（dsh）自定义 Provider 配置模板。
 
 ## Git & Engineering
 
