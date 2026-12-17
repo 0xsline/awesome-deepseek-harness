@@ -828,6 +828,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - 在部署前离线检查 dsh-superagent 策略与部署配置。
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 在 Windows 上将命令执行、文件操作、搜索和桌面端终端接入 WSL 2。
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - 只读检查 AGENTS.md、SKILL.md 与插件提示文件中的规则冲突，并给出文件与行号建议。
+- [layer-guard](https://github.com/ztxtech/layer-guard) - 在代理写入前按类别规则检查新文件路径，给出正确的目录建议并签发短期写入回执；附带 DSH runnerCommand 沙箱适配器。
 
 ## Output & Deliverables
 
