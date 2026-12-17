@@ -1245,6 +1245,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [pydsh](https://github.com/ChenYu1991ppak/Pydsh) - DSH 的最小 Python 教学复刻：Cordis 插件容器、agent 循环、会话事件流与 LLM 软映射层——一条命令、零配置。
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 中文 Vibe Coding 教程，设有 DeepSeek Harness 专题：保姆级入门、服务器部署、Agent 预设详解、极简模式实测与精选插件推荐。
 - [TeamoRouter](https://teamorouter.com/docs/install-deepseek-harness) - 提供兼容 OpenAI 接口的按量计费模型服务，附 DSH 配置指南。
+- [Hopscotch](https://docs.hopscotchlabs.ai/integrations/deepseek-harness) - 兼容 OpenAI 接口的 LLM 路由服务，附 DSH 配置指南：在 `~/.dsh/settings.yaml` 或模型页面中将其添加为自定义提供方。
 - [dsh-plugin-registry](https://github.com/vbarter/dsh-plugin-registry) - 非官方社区 DeepSeek Harness 插件目录 / 注册表（[dsplugin.app](https://dsplugin.app/)）：浏览与发布，含 Manifest / `dsh.bundle` 校验。
 - [DeepSeek](https://deepseek.com) - 官方入口
 - [DeepSeekDSH](https://deepseekdsh.com/) - 免费独立的 DeepSeek Harness 指南站——安装、配置、插件、MCP 与排错，中英文。

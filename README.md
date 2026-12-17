@@ -1243,6 +1243,7 @@ Management panel: Settings → Plugins.
 - [pydsh](https://github.com/ChenYu1991ppak/Pydsh) - Minimal Python educational reproduction of DSH: Cordis plugin container, agent loop, session event stream, and LLM soft-mapping layer — one command, zero config.
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - Chinese Vibe Coding handbook with a dedicated DeepSeek Harness section: getting started, server deployment, agent presets, minimal-mode field test, and curated plugins.
 - [TeamoRouter](https://teamorouter.com/docs/install-deepseek-harness) - OpenAI-compatible provider with a DSH setup guide for accessing metered models.
+- [Hopscotch](https://docs.hopscotchlabs.ai/integrations/deepseek-harness) - OpenAI-compatible LLM router with a DSH guide for adding it as a custom provider in `~/.dsh/settings.yaml` or the Models page.
 - [dsh-plugin-registry](https://github.com/vbarter/dsh-plugin-registry) - Unofficial community DeepSeek Harness plugin directory / registry at [dsplugin.app](https://dsplugin.app/): browse and publish with Manifest / `dsh.bundle` checks.
 - [DeepSeek](https://deepseek.com) - Official site.
 - [DeepSeekDSH](https://deepseekdsh.com/) - Free independent DeepSeek Harness guides — install, configure, plugins, MCP and troubleshooting, in English and Chinese.
