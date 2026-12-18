@@ -837,6 +837,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 在 Windows 上将命令执行、文件操作、搜索和桌面端终端接入 WSL 2。
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - 只读检查 AGENTS.md、SKILL.md 与插件提示文件中的规则冲突，并给出文件与行号建议。
 - [layer-guard](https://github.com/ztxtech/layer-guard) - 按项目规则检查新文件路径并建议存放目录，附带 DSH 的 `runnerCommand` 沙箱适配器。
+- [finogeeks/finsafe](https://github.com/finogeeks/finsafe/tree/main/integrations/dsh) - 通过 Windows AppContainer 或 macOS Seatbelt 沙箱运行 DSH 桌面端工具，支持配置文件访问范围与权限。
 
 ## Output & Deliverables
 

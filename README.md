@@ -839,6 +839,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs commands, file operations, search and the desktop terminal inside WSL 2 on Windows.
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - Read-only linter for AGENTS.md, SKILL.md and plugin prompt files that reports conflicting rules with file and line suggestions.
 - [layer-guard](https://github.com/ztxtech/layer-guard) - Checks new file paths against project rules, suggests directories and includes a DSH `runnerCommand` sandbox adapter.
+- [finogeeks/finsafe](https://github.com/finogeeks/finsafe/tree/main/integrations/dsh) - Runs DSH Desktop tools in a Windows AppContainer or macOS Seatbelt sandbox with configurable file access and permissions.
 
 ## Output & Deliverables
 
