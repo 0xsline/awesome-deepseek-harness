@@ -97,6 +97,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-yawn](https://github.com/zhming0/dsh-yawn) - 面向 Web 的常驻 DSH 发行版：在 VM 或 Kubernetes 上部署一次，每个会话都在独立沙箱中运行（Docker、Kubernetes 或 Buildkite）。
 
 ## Agents & Orchestration
+- [dsh-think-loop-guard](https://github.com/abckfc4/dsh-think-loop-guard) - 监测流式推理中的退化复读，命中后中止当前尝试并重试同一个 agent step。
 
 - [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) - 通过本地 Kimi Code CLI 提供全部七类 Kimi ask/review/challenge/rescue/pursue/swarm/swarm-write 操作，包含托管钩子、任务、预算和产物；同时支持 Claude Code 和 Codex。
 - [dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin) - 可按需启用的 Jev/Luna 判断层，为 DeepSeek Harness 提供技能与文件筛选、任务监督、工具输出过滤、审批辅助及历史阶段导航；各项功能默认关闭。
@@ -221,6 +222,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - 通过 MCP 和配套 DSH 插件整合多引擎搜索、网页抓取、图片与微信公众号文章搜索。
 
 ## Memory & Knowledge
+- [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) - 给 DeepSeek Harness 的本地多轨记忆：原话、带引用的事实、阶段反思报告、日记与可选语义检索。
 
 - [SoloPup Memory](https://github.com/OakcoderX/solopup-memory) - 原生 DSH 文本记忆插件，保留原文出处、全局/项目范围、适用条件与修订历史；MIT 公开测试版。
 - [diqierjia/StrataGate-AgentMemory](https://github.com/diqierjia/StrataGate-AgentMemory) - 本地优先的跨会话记忆：L0-L5 分层短期记忆、事件卡片与知识图谱、带出处追溯的证据门控检索（npm：`stratagate-dsh`）。
