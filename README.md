@@ -830,6 +830,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - Checks dsh-superagent policies and deployment settings offline before rollout.
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs commands, file operations, search and the desktop terminal inside WSL 2 on Windows.
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - Read-only linter for AGENTS.md, SKILL.md and plugin prompt files that reports conflicting rules with file and line suggestions.
+- [finogeeks/finsafe](https://github.com/finogeeks/finsafe/tree/main/integrations/dsh) - FinShield plugin for DSH Desktop on Windows and macOS that runs DSH tool execution in an OS sandbox (AppContainer on Windows, Seatbelt on macOS) with file and permission controls.
 
 ## Output & Deliverables
 

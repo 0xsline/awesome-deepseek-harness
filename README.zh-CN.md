@@ -828,6 +828,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - 在部署前离线检查 dsh-superagent 策略与部署配置。
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 在 Windows 上将命令执行、文件操作、搜索和桌面端终端接入 WSL 2。
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - 只读检查 AGENTS.md、SKILL.md 与插件提示文件中的规则冲突，并给出文件与行号建议。
+- [finogeeks/finsafe](https://github.com/finogeeks/finsafe/tree/main/integrations/dsh) - 面向 Windows 和 macOS 上 DSH Desktop 的 FinShield 插件，在操作系统沙箱（Windows 为 AppContainer，macOS 为 Seatbelt）中运行 DSH 的工具执行，并提供文件与权限控制。
 
 ## Output & Deliverables
 
