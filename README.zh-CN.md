@@ -1175,6 +1175,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [liyupi/vibefather](https://github.com/liyupi/vibefather) - 通过 VibeFather MCP 服务和配套技能搜索网页设计模板。
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - 从规划、正文到润色与连续性检查辅助小说创作，支持导出交互式 HTML 档案。
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - 围绕升学和职业选择组织多视角圆桌讨论，汇总分歧、待核实事实和后续行动。
+- [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) - 将 DSH 接入西门子博途 V17–V21，支持查看项目和编辑程序块，未授权时仅可读取。
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - DSH 设置内的 Skills 管理器：从 Git 仓库导入 Agent Skills，按仓库分组管理，逐项启用或停用，并可展开查看 SKILL.md 正文；停用的技能不会注册进模型。
