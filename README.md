@@ -725,6 +725,7 @@ Management panel: Settings → Plugins.
 - [MLX Stack](https://github.com/mukhanov/mlx-stack) - Serves local MLX and GGUF models to DSH from a macOS menu bar app with a configurable memory budget.
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - Compares New API relay pricing and availability and synchronizes providers and models with DSH.
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - Selects reasoning effort by request type and displays each decision in an overlay.
+- [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - Measures time to first token and checks gateway failover on HTTP 429 or 529 before streaming starts, with DSH provider configuration examples.
 
 ## Git & Engineering
 
