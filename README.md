@@ -835,6 +835,7 @@ Management panel: Settings → Plugins.
 - [huanlin-labs/dsh-policy-validator](https://github.com/huanlin-labs/dsh-policy-validator) - Checks dsh-superagent policies and deployment settings offline before rollout.
 - [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs commands, file operations, search and the desktop terminal inside WSL 2 on Windows.
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - Read-only linter for AGENTS.md, SKILL.md and plugin prompt files that reports conflicting rules with file and line suggestions.
+- [layer-guard](https://github.com/ztxtech/layer-guard) - Checks new file paths against project rules, suggests directories and includes a DSH `runnerCommand` sandbox adapter.
 
 ## Output & Deliverables
 
