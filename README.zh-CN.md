@@ -736,6 +736,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-ops-skill](https://github.com/dragon43pp/dsh-ops-skill) - 只读 DSH 运行时可靠性工具包：版本化脱敏状态契约、受保护快照、面向人工审查的升级差异与隔离回归检查；默认不使用特权 Docker。*文件夹式 Skill，不是 DSH profile bundle。*
 - [dsh-verification-receipt](https://github.com/030611/dsh-verification-receipt) - 把每轮工具计数与粗粒度验证信号写入本地 JSONL，不保存提示词、工具参数或结果正文。
 - [dsh-inspect](https://github.com/dsh-external/dsh-inspect) - checkup → fix → review 对抗式闭环
+- [DomCraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft/tree/main/packages/harness) - 本机前端 UI 检查：72 条规则查出 HTML、JSX、Vue、CSS 与 Tailwind 里的 AI 味设计（紫色渐变、霓虹光晕、千篇一律的卡片）、WCAG 对比度与无障碍问题、不在网格上的间距，每条标到源码行；提供右侧栏工作台和 `domcraft` 技能。不调用模型。闭源；检查免费，源码定位、DESIGN.md 和补丁需开通 Pro。
 - [hermes-dsh-collab](https://github.com/Cavan-Ou/hermes-dsh-collab) - 把 DeepSeek Harness 接进 Hermes 管线：派单 spec 模板、模型档位路由、质量门、git 唯一写者约定，SKILL.md 技能包（bundle 可安装）。
 - [dsh-alphasolve](https://github.com/dsh-external/dsh-alphasolve) - AlphaSolve 工作流
 - [mstar-workflow](https://github.com/dsh-external/mstar-workflow) - 工作流引擎
