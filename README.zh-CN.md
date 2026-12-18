@@ -781,6 +781,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) - 在 gVisor 沙箱中为每个编程会话提供独立的仓库副本和分支。
 - [planrun](https://github.com/wangqiqi/planrun) - 在项目仓库内记录开发计划、执行过程、验证结果和复盘。
 - [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - 由另一模型按评分标准审查代码、文档或计划，并标出支持结论的原文行号。
+- [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - 在 DSH 会话中提供 Git 面板，支持按差异块暂存、查看提交历史和解决合并冲突。
 
 ## Security & Governance
 

@@ -784,6 +784,7 @@ Management panel: Settings → Plugins.
 - [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) - Gives each coding session its own repository checkout and branch in a gVisor sandbox.
 - [planrun](https://github.com/wangqiqi/planrun) - Tracks development plans, execution, verification and retrospectives in the project repository.
 - [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - Uses a second model to review code, documents or plans against a rubric and cite supporting lines.
+- [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - Adds a Git panel to each DSH session for staging individual hunks, reviewing commit history and resolving merge conflicts.
 
 ## Security & Governance
 
