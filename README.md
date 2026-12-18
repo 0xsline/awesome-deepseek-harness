@@ -98,6 +98,7 @@ Management panel: Settings → Plugins.
 - [dsh-yawn](https://github.com/zhming0/dsh-yawn) - Always-on DSH distribution for the web: deploy once on a VM or Kubernetes, and every session runs in its own sandbox (Docker, Kubernetes, or Buildkite).
 
 ## Agents & Orchestration
+- [dsh-think-loop-guard](https://github.com/abckfc4/dsh-think-loop-guard) - Detects degenerate repetition in streamed reasoning, aborts the current attempt, and retries the same agent step.
 
 - [linxule/kimi-plugin-cc](https://github.com/linxule/kimi-plugin-cc) - All seven Kimi ask/review/challenge/rescue/pursue/swarm/swarm-write providers through the local Kimi Code CLI, with managed hooks, jobs, budgets, and artifacts; also supports Claude Code and Codex.
 - [dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin) - Opt-in Jev/Luna decision layer for DeepSeek Harness: skill and file selection, task supervision, tool-output filtering, approval assistance and recorded-stage navigation; features are disabled by default.
@@ -222,6 +223,7 @@ Management panel: Settings → Plugins.
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - Combines multiple search engines with page retrieval, image search and WeChat article search through MCP and a DSH plugin.
 
 ## Memory & Knowledge
+- [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) - Local-first multi-track memory for DeepSeek Harness: raw transcripts, facts with references, reflection reports, diary, and optional semantic search.
 
 - [SoloPup Memory](https://github.com/OakcoderX/solopup-memory) - Native DSH text-memory plugin with original-source references, global/project scope, conditions, and correction history; MIT public beta.
 - [diqierjia/StrataGate-AgentMemory](https://github.com/diqierjia/StrataGate-AgentMemory) - Local-first cross-session memory: L0-L5 layered short-term memory, event cards plus a knowledge graph, and evidence-gated retrieval with source tracing (npm: `stratagate-dsh`).
