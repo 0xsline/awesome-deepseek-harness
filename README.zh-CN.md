@@ -742,6 +742,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-ops-skill](https://github.com/dragon43pp/dsh-ops-skill) - 只读 DSH 运行时可靠性工具包：版本化脱敏状态契约、受保护快照、面向人工审查的升级差异与隔离回归检查；默认不使用特权 Docker。*文件夹式 Skill，不是 DSH profile bundle。*
 - [dsh-verification-receipt](https://github.com/030611/dsh-verification-receipt) - 把每轮工具计数与粗粒度验证信号写入本地 JSONL，不保存提示词、工具参数或结果正文。
 - [dsh-inspect](https://github.com/dsh-external/dsh-inspect) - checkup → fix → review 对抗式闭环
+- [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - 在右侧栏索引本机的 TypeScript、JavaScript、Python、Go、Rust 代码库，列出一处改动会影响的调用方、路由和测试，并找出循环依赖。闭源，分析自己的代码免费 5 次，之后需开通 Pro。
 - [DomCraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft/tree/main/packages/harness) - 在本地检查前端代码的对比度、无障碍和间距问题。插件闭源，检查免费，源码定位和补丁生成需开通 Pro。
 - [hermes-dsh-collab](https://github.com/Cavan-Ou/hermes-dsh-collab) - 把 DeepSeek Harness 接进 Hermes 管线：派单 spec 模板、模型档位路由、质量门、git 唯一写者约定，SKILL.md 技能包（bundle 可安装）。
 - [dsh-alphasolve](https://github.com/dsh-external/dsh-alphasolve) - AlphaSolve 工作流
