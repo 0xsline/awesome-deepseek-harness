@@ -1184,6 +1184,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - 从规划、正文到润色与连续性检查辅助小说创作，支持导出交互式 HTML 档案。
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - 围绕升学和职业选择组织多视角圆桌讨论，汇总分歧、待核实事实和后续行动。
 - [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) - 将 DSH 接入西门子博途 V17–V21，支持查看项目和编辑程序块，未授权时仅可读取。
+- [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) - 确定性紫微斗数三层叠宫排盘（本命 × 大限 × 流年、正月初一换年、早晚子分离、1986–1991 中国夏令时预警、《全书》校订亮度）与《天纪》阳宅 64 卦起卦；提供原生 DSH Cordis 插件（`dsh.bundle.patch`）、STDIO MCP 服务器、CLI 与 Agent Skill。MIT。
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - DSH 设置内的 Skills 管理器：从 Git 仓库导入 Agent Skills，按仓库分组管理，逐项启用或停用，并可展开查看 SKILL.md 正文；停用的技能不会注册进模型。
