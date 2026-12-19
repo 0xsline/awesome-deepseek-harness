@@ -722,6 +722,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - 对比 New API 中转服务的定价和可用率，将供应商和模型同步到 DSH。
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - 根据请求类型选择推理强度，并在浮层中显示每次选择。
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - 测量大模型网关的首个词元延迟，检查流式输出开始前遇到 HTTP 429 或 529 时的故障切换，附 DSH 供应商配置示例。
+- [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - 免 API Key 只读 stdio MCP 服务：实时对比 DeepSeek V4.1 与 240+ 模型词元单价、缓存折扣和实测吞吐（tok/s），可生成 DSH 供应商配置示例。
 
 ## Git & Engineering
 
