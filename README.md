@@ -220,6 +220,7 @@ Management panel: Settings → Plugins.
 - [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - Adds Google search results from SearchApi to the DSH web search tool.
 - [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) - Searches text in session logs the caller can access and jumps from a matching excerpt to the conversation.
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - Combines multiple search engines with page retrieval, image search and WeChat article search through MCP and a DSH plugin.
+- [tubeagentkit/dsh-getyoutubetranscript](https://github.com/tubeagentkit/dsh-getyoutubetranscript) - Mounts the hosted GetYouTubeTranscript MCP server: YouTube transcripts in any caption language, YouTube search, channels and playlists (API key required).
 
 ## Memory & Knowledge
 

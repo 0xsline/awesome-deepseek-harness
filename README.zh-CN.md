@@ -219,6 +219,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - 通过 SearchApi 为 DSH 网页搜索工具接入 Google 搜索结果。
 - [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) - 在当前身份有权访问的会话日志中搜索正文，从匹配片段跳转到原会话。
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - 通过 MCP 和配套 DSH 插件整合多引擎搜索、网页抓取、图片与微信公众号文章搜索。
+- [tubeagentkit/dsh-getyoutubetranscript](https://github.com/tubeagentkit/dsh-getyoutubetranscript) - 挂载托管的 GetYouTubeTranscript MCP 服务器：获取任意字幕语言的 YouTube 字幕文本，支持 YouTube 搜索、频道和播放列表（需要 API key）。
 
 ## Memory & Knowledge
 
