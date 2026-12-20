@@ -729,6 +729,7 @@ Management panel: Settings → Plugins.
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - Compares New API relay pricing and availability and synchronizes providers and models with DSH.
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - Selects reasoning effort by request type and displays each decision in an overlay.
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - Measures time to first token and checks gateway failover on HTTP 429 or 529 before streaming starts, with DSH provider configuration examples.
+- [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - Adds HaryAI as a model provider and gives the agent tools to make videos, images and audio on the same HaryAI key (npm `dsh-haryai`).
 
 ## Git & Engineering
 
