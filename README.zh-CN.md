@@ -432,6 +432,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - 自定义网页端主题、侧栏样式和字体，提供带编辑器的文件预览标签页。
 - [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - 在输入框上方按操作类型展示最近的工具调用或上下文更新。
 
+- [dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) - 注册 `show_widget` 工具：把模型写的内联 HTML/SVG 小组件渲染成消息流里的卡片，内置 Mermaid 与 KaTeX，沙箱 iframe 渲染，不落盘、不外链。
+- [dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) - 把代码围栏升级为富组件：内联 SVG/HTML、离线渲染的 Mermaid 与 KaTeX、Artifact 卡片、可折叠推理/工具块、复制按钮与主题美化。
+
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - 面向 Windows 桌面版 DSH 0.2.2-rc.1，永久删除会话及其子智能体会话，支持确认和中断重试。
@@ -596,6 +599,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DSH for Android](https://github.com/bekov001/dsh-android) - 原生 Android 客户端，支持与 DSH 配对、置顶会话和流式接收消息。
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
+
+- [agent-session-center](https://github.com/fatedawn/agent-session-center) - 面向八个 Coding Agent 加 DeepSeek Harness 的桌面会话中心：浏览、搜索、恢复会话，按 Agent 统计 token 用量，并用飞书推送审批待处理请求。
 
 ## Browser & Remote
 

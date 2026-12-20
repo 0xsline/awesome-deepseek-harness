@@ -431,6 +431,9 @@ Management panel: Settings → Plugins.
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - Customizes web themes, sidebar styles and fonts and adds a file preview tab with an editor.
 - [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - Shows the latest tool call or context update above the composer in a view tailored to the action.
 
+- [dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) - Registers a `show_widget` tool that renders model-written inline HTML/SVG widgets as cards in the message stream, with bundled Mermaid and KaTeX inside a sandboxed iframe: no files written, no external requests.
+- [dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) - Upgrades fenced code blocks into rich components: inline SVG/HTML, offline Mermaid and KaTeX rendering, artifact cards, collapsible reasoning/tool blocks, copy buttons and theme polish.
+
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.
 - [dsh-delete-session](https://github.com/qiaozheng9/dsh-delete-session) - Permanently deletes conversations and nested subagent sessions with confirmation and retry support on Windows desktop DSH 0.2.2-rc.1.
@@ -599,6 +602,8 @@ Management panel: Settings → Plugins.
 - [DSH for Android](https://github.com/bekov001/dsh-android) - Native Android client for pairing with DSH, pinning conversations and streaming messages.
 - [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
+
+- [agent-session-center](https://github.com/fatedawn/agent-session-center) - Desktop session center for eight coding agents plus DeepSeek Harness: browse, search and resume sessions, per-agent token usage stats, and Feishu push approval for pending prompts.
 
 ## Browser & Remote
 
