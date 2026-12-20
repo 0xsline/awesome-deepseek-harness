@@ -282,6 +282,7 @@ Management panel: Settings → Plugins.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - Keeps separate Markdown memories for each persona and retrieves earlier conversations across sessions.
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - Consolidates past sessions into versioned workspace memories while DSH is idle.
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - Turns session history into draft memory cards and adds approved cards to a searchable library with source references.
+- [pu-han/recallnest](https://github.com/pu-han/recallnest) - Local long-term memory for DSH: 16 memory tools, four recall channels, automatic recall injection, decay and consolidation, conflict arbitration, and an audit chain; JSONL data stays local, with optional static encryption and a web panel (npm: `@pu-han/recallnest`).
 
 ## Input & Editing
 
