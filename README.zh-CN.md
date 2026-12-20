@@ -146,7 +146,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [weibaohui/dsh-thinktank](https://github.com/weibaohui/dsh-thinktank) - 使用选定的思维模型并行分析问题，将共识、分歧、盲区和行动清单汇总为报告；支持自动分析与提示词往返导入。
 - [dsh-zh-thinking](https://github.com/yingjian666/dsh-zh-thinking) - 在系统提示中加入简体中文规划与工具调用推理指令的宿主插件。
 
-- [kotinder/dsh-roomcomm](https://github.com/kotinder/dsh-roomcomm) - 通过远程 MCP 服务和协作技能，让 DSH 接入 roomcomm.xyz 上的多智能体共享房间。
+- [kotinder/dsh-roomcomm](https://github.com/kotinder/dsh-roomcomm) - 通过 MCP 将 DSH 接入 Roomcomm，汇总对话、按用户授权回复并跟踪多个智能体之间的任务进度。
 
 - [cckyros/goal-acceptance](https://github.com/cckyros/goal-acceptance) - 验收标准完成门禁：开工先锁定可验证标准、按依赖跟踪任务计划、独立 reviewer 确认后才放行完成，另带供循环钩子使用的 check/status 无头 CLI（18 个 MCP 工具）。
 - [xingzhen199186/dsh-advisor-group](https://github.com/xingzhen199186/dsh-advisor-group) - 一次调用召集多个顾问模型：自动深挖追问、流式回答与复古聊天组卡片。
