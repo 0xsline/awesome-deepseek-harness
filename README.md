@@ -867,6 +867,7 @@ Management panel: Settings → Plugins.
 - [liyupi/memecub](https://github.com/liyupi/memecub) - Searches for memes and inserts them into articles through the MemeCub MCP server and skill.
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Creates motion videos with style presets, local Chrome and FFmpeg rendering, and export to MP4 or Jianying projects.
 - [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - Manages Tencent Meetings, reads transcripts and generates follow-up documents with the configured model.
+- [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) - Sidebar gallery of the files a session produces: images, documents, spreadsheets, CAD drawings and audio/video appear as they are written to disk and open in a preview panel, with region annotations and frame capture sent back to the agent.
 
 ## Office & Documents
 
