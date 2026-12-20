@@ -722,6 +722,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - 对比 New API 中转服务的定价和可用率，将供应商和模型同步到 DSH。
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - 根据请求类型选择推理强度，并在浮层中显示每次选择。
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - 测量大模型网关的首个词元延迟，检查流式输出开始前遇到 HTTP 429 或 529 时的故障切换，附 DSH 供应商配置示例。
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - BullModel OpenAI 兼容多模型提供商插件（`llm-pi-ai`、`BULLMODEL_API_KEY`），提供免 Key 实时比价、`$1` 预算估算与配置工具（MIT）。
 
 ## Git & Engineering
 
