@@ -279,6 +279,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - 为每个人格单独保存 Markdown 记忆，支持跨会话检索历史对话。
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - 在 DSH 空闲时将历史会话整理成按工作区管理、带版本记录的记忆。
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - 将会话历史整理为记忆卡片草稿，经人工审核后存入可检索、可追溯来源的记忆库。
+- [pu-han/recallnest](https://github.com/pu-han/recallnest) - DSH 的本地长期记忆：16 个模型工具、4 路召回、自动召回注入、衰减与巩固、冲突裁决与审计链；JSONL 数据留在本机，可选静态加密，带管理面板（npm：`@pu-han/recallnest`）。
 
 ## Input & Editing
 
