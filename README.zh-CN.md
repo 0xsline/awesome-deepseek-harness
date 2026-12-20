@@ -862,6 +862,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - BrewReel（精酿）的 DSH 插件：把分镜 JSON 渲染成 1080×1920 竖版宣传片（Remotion），含 doctor、setup、catalog、guide、validate、render、verify 共 7 个工具。
 - [tianacloud/dsh-tiana](https://github.com/tianacloud/dsh-tiana) - 通过 DSH 侧栏的 Tiana 面板发布网页应用、SQLite 数据库和后端 API。
 - [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) - 调用已配置供应商的图像模型生成图片，并将结果整理到图库中。
+- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) - 查找交互式 AI 项目，在浏览器中预览，并在 DeepSeek Harness 中开始 Remix。
 - [khglobal/dsh-nocco](https://github.com/khglobal/dsh-nocco) - 根据工作区内的需求描述构建带登录、角色管理和 SQLite 存储的本地网页应用。
 - [liyupi/memecub](https://github.com/liyupi/memecub) - 通过 MemeCub MCP 服务与配套技能搜索表情包并插入文章。
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - 用风格预设制作动态视频，支持 Chrome 和 FFmpeg 本地渲染，导出 MP4 或剪映工程。
