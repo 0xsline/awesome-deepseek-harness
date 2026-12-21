@@ -728,6 +728,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - 测量大模型网关的首个词元延迟，检查流式输出开始前遇到 HTTP 429 或 529 时的故障切换，附 DSH 供应商配置示例。
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - 只读 MCP 服务，可比较模型价格、缓存费率和吞吐量，并生成 DSH 供应商配置。
 - [klingai-dev/deepseek-plugin](https://github.com/klingai-dev/deepseek-plugin) - 通过远程 MCP 服务将 DSH 接入国内版可灵 AI，使用国内站账号生成图片和视频。
+- [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - 将 HaryAI 添加为模型供应商，使用同一 API 密钥生成视频、图片和音频。
 
 ## Git & Engineering
 
