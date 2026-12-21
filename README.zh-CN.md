@@ -168,6 +168,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-workflow](https://github.com/DDNdles/dsh-workflow) - 用 SQLite 保存多智能体工作流，支持任务依赖、审批检查点与断点续跑。
 - [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - 由两个模型分担规划和执行，支持只读规划并限制重新规划次数。
 - [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - 在编程前通过结构化选择题访谈澄清设计需求。
+- [Xiao He (dsh-execution-bus)](https://github.com/f-e-n-g-0531/dsh-execution-bus) - 按依赖关系调度 DSH 工具调用，支持限制并行数量、逐步保存检查点、取消和恢复。
 
 ## Context & Search
 

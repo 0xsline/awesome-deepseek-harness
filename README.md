@@ -169,6 +169,7 @@ Management panel: Settings → Plugins.
 - [dsh-workflow](https://github.com/DDNdles/dsh-workflow) - Runs multi-agent workflows with SQLite persistence, task dependencies, approval checkpoints and resumable execution.
 - [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - Splits planning and execution between two models with read-only planning and bounded replanning.
 - [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - Uses a structured multiple-choice interview to clarify design requirements before coding.
+- [Xiao He (dsh-execution-bus)](https://github.com/f-e-n-g-0531/dsh-execution-bus) - Schedules dependent DSH tool calls with bounded parallelism, step checkpoints, cancellation and recovery.
 
 ## Context & Search
 
