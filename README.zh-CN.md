@@ -731,6 +731,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-turn-doctor](https://github.com/d3vmeh/dsh-turn-doctor) - 解释失败的 turn 究竟死在哪一层：为每个模型请求计时（首字节、最长静默、总时长），结合错误信息判断元凶（dsh 空闲看门狗、Node undici 计时器、SDK 超时、服务器断开、上下文溢出、并发门队列、工具超时、压缩失败）并指出该改的配置项；诊断输出在 DSH 终端，聊天中可用 /why 查看，含子代理。
 - [dsh-logbook](https://github.com/d3vmeh/dsh-logbook) - 让 ctx.logger 输出可见：聊天里的 /logs 命令（支持 level、name、grep、since 过滤）加上默认开启的 stderr 导出器（默认只输出警告和错误，可按插件配置），无需 Web UI；同时记录了 dsh 默认日志缓冲区会静默丢弃 warn 和 debug 记录这一发现。
 - [dsh-model-pin](https://github.com/d3vmeh/dsh-model-pin) - 把所有模型请求限制在按 provider 配置的允许列表内（在 agent/request 层强制执行）：不在列表内的模型被重定向到 fallback 或直接拒绝；子代理不再继承过期的创建时路由；当连续请求会让 --models-max 1 的 llama.cpp 路由器重载模型时发出警告。单条目列表即全局单模型模式。
+- [dsh-output-room](https://github.com/d3vmeh/dsh-output-room) - 解决本地模型在上下文窗口还有大量空间时就提示「已达到输出 token 上限」的问题。dsh 按字符数估算提示长度（包括聊天模板会丢弃的推理内容），把 max_tokens 压低，有时压到 1。插件记录服务器报告的真实用量，把上限提高到窗口实际剩余的空间，不超过路由的 maxTokens。默认只作用于本地路由。
 - [dsh-think-ultra](https://github.com/YUEYUEXYS/dsh-think-ultra) - 把每个请求钉回原生 `max` 推理强度（而非 `ultra` 选项），Flash / Pro / Vision 三套深度预设相互隔离。仅以构建产物分发：核心闭源，许可证禁止逆向、反混淆与二次打包。
 - [Zn-Dk/dsh-zhipu-toolkit](https://github.com/Zn-Dk/dsh-zhipu-toolkit) - 智谱 BigModel GLM 双端点模型目录（Coding Plan 与普通 API），实时模型发现、实测思考档位映射，可视化设置卡片管理 Key/端点/默认推理档，本地 API Key 支持存入 DSH 凭证库。
 - [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) - 把已登录的 Claude Code CLI 作为 DSH 的模型提供商：通过 stream-json 驱动、按订阅计费，支持实时模型列表、按会话恢复、权限询问转入访问盾、图片、连接 dsh 工具的 MCP 桥接，以及远程 SSH 主机上的工作区。
