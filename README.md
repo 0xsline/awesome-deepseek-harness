@@ -1187,6 +1187,7 @@ Management panel: Settings → Plugins.
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - Guides novel writing from planning through revision and continuity checks and exports an interactive HTML archive.
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - Runs a roundtable on education and career decisions and summarizes disagreements, facts to check and next steps.
 - [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) - Connects DSH to Siemens TIA Portal V17–V21 for project inspection and block editing, with read-only access for unlicensed users.
+- [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) - Generates Ziwei Doushu charts and looks up Yangzhai hexagrams through a DSH plugin, CLI or MCP server.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
