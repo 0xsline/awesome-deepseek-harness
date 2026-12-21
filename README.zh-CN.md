@@ -869,6 +869,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [liyupi/memecub](https://github.com/liyupi/memecub) - 通过 MemeCub MCP 服务与配套技能搜索表情包并插入文章。
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - 用风格预设制作动态视频，支持 Chrome 和 FFmpeg 本地渲染，导出 MP4 或剪映工程。
 - [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - 管理腾讯会议、读取逐字稿，并使用已配置的模型生成会后文档。
+- [WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout) - 将 Markdown 和 Word 稿件排成微信公众号文章，支持侧栏预览。插件闭源，可免费排版 5 篇，之后需开通 Pro。
 
 ## Office & Documents
 
