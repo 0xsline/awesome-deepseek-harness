@@ -6,12 +6,10 @@
 <br>
 
 <div align="center">
- <img width="640" src="assets/banner.jpg" alt="Awesome DeepSeek Harness">
+ <img src="assets/banner.png" alt="Awesome DeepSeek Harness">
 </div>
 
 # Awesome DeepSeek Harness [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
-<!-- BANNER: luminous DeepSeek whale with agent-orchestration harness (1280×480) -->
 
 <p align="center">
  <a href="#install">Install</a>&nbsp;&nbsp;&nbsp;

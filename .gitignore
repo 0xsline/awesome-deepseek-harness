@@ -5,5 +5,5 @@ __pycache__/
 .playwright-cli/
 .wrangler/
 
-# superseded banner kept locally (assets/banner.jpg is the current one)
+# superseded banner kept locally
 assets/banner-old.jpg

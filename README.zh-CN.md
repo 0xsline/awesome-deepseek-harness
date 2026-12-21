@@ -6,12 +6,10 @@
 <br>
 
 <div align="center">
-	<img width="640" src="assets/banner.jpg" alt="Awesome DeepSeek Harness">
+	<img src="assets/banner.png" alt="Awesome DeepSeek Harness">
 </div>
 
 # Awesome DeepSeek Harness [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
-<!-- BANNER：发光 DeepSeek 鲸与智能体编排环（1280×480） -->
 
 <p align="center">
 	<a href="#install">安装</a>&nbsp;&nbsp;&nbsp;
