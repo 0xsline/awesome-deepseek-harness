@@ -791,6 +791,7 @@ Management panel: Settings → Plugins.
 - [planrun](https://github.com/wangqiqi/planrun) - Tracks development plans, execution, verification and retrospectives in the project repository.
 - [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - Uses a second model to review code, documents or plans against a rubric and cite supporting lines.
 - [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - Adds a Git panel to each DSH session for staging individual hunks, reviewing commit history and resolving merge conflicts.
+- [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - Maps dependencies in local repositories and shows which callers, routes and tests a change affects. Closed source, with five free codebase analyses.
 
 ## Security & Governance
 

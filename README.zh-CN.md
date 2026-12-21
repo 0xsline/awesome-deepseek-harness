@@ -788,6 +788,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [planrun](https://github.com/wangqiqi/planrun) - 在项目仓库内记录开发计划、执行过程、验证结果和复盘。
 - [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) - 由另一模型按评分标准审查代码、文档或计划，并标出支持结论的原文行号。
 - [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - 在 DSH 会话中提供 Git 面板，支持按差异块暂存、查看提交历史和解决合并冲突。
+- [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - 分析本地仓库的依赖关系，显示改动影响的调用方、路由和测试。插件闭源，可免费分析 5 个代码库，之后需开通 Pro。
 
 ## Security & Governance
 
