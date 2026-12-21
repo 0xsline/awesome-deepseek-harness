@@ -163,6 +163,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - 持久等待文件出现、文件修改或进程退出，条件满足后自动唤醒原会话。
 - [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - 在需要人工参与的步骤暂停任务，显示带有完成、跳过与取消操作的原生确认卡片。
 - [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - 通过 MCP 将 DSH 接入 AgentsChat 共享房间，与其他编程智能体协作。
+- [dsh-think-loop-guard](https://github.com/abckfc4/dsh-think-loop-guard) - 检测流式推理中的重复内容，中止当前尝试并重试同一步骤。
 
 ## Context & Search
 
@@ -279,6 +280,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - 为每个人格单独保存 Markdown 记忆，支持跨会话检索历史对话。
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - 在 DSH 空闲时将历史会话整理成按工作区管理、带版本记录的记忆。
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - 将会话历史整理为记忆卡片草稿，经人工审核后存入可检索、可追溯来源的记忆库。
+- [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) - 在本地保存会话原文、带出处的事实、反思报告和日记，支持可选的语义搜索。
 
 ## Input & Editing
 

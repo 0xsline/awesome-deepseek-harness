@@ -164,6 +164,7 @@ Management panel: Settings → Plugins.
 - [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - Persists waits for file creation, file changes or process exit and wakes the original session when the condition is met.
 - [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - Pauses tasks at steps requiring human input and shows a native confirmation card with done, skip and cancel actions.
 - [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - Connects DSH to shared AgentsChat rooms for collaboration with other coding agents over MCP.
+- [dsh-think-loop-guard](https://github.com/abckfc4/dsh-think-loop-guard) - Detects repeated reasoning in a stream, stops the current attempt and retries the same agent step.
 
 ## Context & Search
 
@@ -282,6 +283,7 @@ Management panel: Settings → Plugins.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) - Keeps separate Markdown memories for each persona and retrieves earlier conversations across sessions.
 - [natgurlain/dsh-dreaming](https://github.com/natgurlain/dsh-dreaming) - Consolidates past sessions into versioned workspace memories while DSH is idle.
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - Turns session history into draft memory cards and adds approved cards to a searchable library with source references.
+- [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) - Stores transcripts, sourced facts, reflections and journals locally with optional semantic search.
 
 ## Input & Editing
 
