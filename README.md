@@ -1290,6 +1290,7 @@ Management panel: Settings → Plugins.
 - [AgentPlugins](https://agentplugins-2v1.pages.dev/) - Indexes DeepSeek Harness and Codex plugins by GitHub stars and recent updates.
 - [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - Teaches DSH architecture through a ten-chapter TypeScript tutorial, browser terminal simulator and interactive lab.
 - [Hopscotch](https://docs.hopscotchlabs.ai/integrations/deepseek-harness) - OpenAI-compatible model router with a guide to configuring it in the DSH Models page or settings file.
+- [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) - Unofficial, task-oriented documentation with searchable guides to DSH models, plugins and runtime settings.
 
 ### Friendly links
 
