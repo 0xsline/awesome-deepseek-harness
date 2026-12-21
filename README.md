@@ -96,6 +96,7 @@ Management panel: Settings → Plugins.
 - [dsh-gsd-bundle](https://github.com/jaaty/dsh-gsd-bundle) - Git Ship Done (opengsd-core) reimplemented as host-plane Cordis plugins: replaces the default agent loop with a spec/discuss/plan/execute/verify/ship phase loop.
 - [1420079678-ctrl/agent-body](https://github.com/1420079678-ctrl/agent-body) - Plugin coordination layer: plugins declare their capabilities, commands route to the owning plugin without a model call, tool schemas load on demand to cut prompt tokens, run history consolidates into long-term memory while idle, and failures are classified before any retry.
 - [dsh-yawn](https://github.com/zhming0/dsh-yawn) - Always-on DSH distribution for the web: deploy once on a VM or Kubernetes, and every session runs in its own sandbox (Docker, Kubernetes, or Buildkite).
+- [Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) - All-in-one plugin suite combining 21 dsh-* plugins with Cordis sub-fiber fault isolation, per-module hot toggles, unified GitHub feedback modal, and in-Plugins-page auto-updates.
 
 ## Agents & Orchestration
 
@@ -164,6 +165,9 @@ Management panel: Settings → Plugins.
 - [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - Persists waits for file creation, file changes or process exit and wakes the original session when the condition is met.
 - [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - Pauses tasks at steps requiring human input and shows a native confirmation card with done, skip and cancel actions.
 - [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - Connects DSH to shared AgentsChat rooms for collaboration with other coding agents over MCP.
+- [dsh-workflow](https://github.com/DDNdles/dsh-workflow) - Typed, durable multi-agent dynamic workflows backed by SQLite with dependency graphs, approval checkpoints, and resumable runs.
+- [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - Dual-model planner and executor orchestration with read-only planning, same-turn hand-offs, and bounded replanning from a native composer control.
+- [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - Interactive /grill-me design-interview workflow with structured multi-choice questions to align requirements before coding.
 
 ## Context & Search
 
@@ -220,6 +224,9 @@ Management panel: Settings → Plugins.
 - [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - Adds Google search results from SearchApi to the DSH web search tool.
 - [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) - Searches text in session logs the caller can access and jumps from a matching excerpt to the conversation.
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - Combines multiple search engines with page retrieval, image search and WeChat article search through MCP and a DSH plugin.
+- [dsh-autocompact](https://github.com/DDNdles/dsh-autocompact) - Minimal context compaction with tool-output pruning, a model-callable compact_context tool, and task-switch compaction.
+- [dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) - On-demand deferred tool search and lazy JSON schema loading to reduce prompt overhead across large toolsets.
+- [dsh-session-import](https://github.com/DDNdles/dsh-session-import) - Multi-harness local session and project importer supporting Codex, Claude Code, Cursor, Antigravity, OpenCode, Kiro, Kimi Code, and more.
 
 ## Memory & Knowledge
 
@@ -328,6 +335,8 @@ Management panel: Settings → Plugins.
 - [ackniuw/dsh-image-drag-fix](https://github.com/ackniuw/dsh-image-drag-fix) - Fixes image format errors when dragging pictures from QQ or WeChat into DSH on Windows.
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) - Organizes prompt templates in the sidebar and fills variables before inserting a draft into the conversation.
 - [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) - Rewrites a typed or dictated prompt in the composer using the current conversation and relevant project files.
+- [dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) - Native General Settings editor for managing injected AGENTS.md and CLAUDE.md workspace instruction files.
+- [dsh-output-style](https://github.com/DDNdles/dsh-output-style) - Six output styles (Default, Concise, Explanatory, Learning, Proactive, and Suggest) injected into the system prompt with structured callout blocks.
 
 ## UI, Themes & Interaction
 
@@ -430,6 +439,9 @@ Management panel: Settings → Plugins.
 - [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - Displays multiple sessions in resizable split panes, grids or floating windows.
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - Customizes web themes, sidebar styles and fonts and adds a file preview tab with an editor.
 - [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - Shows the latest tool call or context update above the composer in a view tailored to the action.
+- [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - Native right-sidebar chat viewer for opening any conversation or subagent alongside the main thread.
+- [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - Selection-driven right-sidebar side-question drawer that answers quick questions with bounded local context.
+- [dsh-followups](https://github.com/DDNdles/dsh-followups) - Contextual follow-up prompt suggestions rendered below completed assistant replies.
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.
@@ -539,6 +551,10 @@ Management panel: Settings → Plugins.
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) - Maps the main goals and branches of long conversations as a horizontal or vertical tree.
 - [zuoyunlai/dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) - Tracks active windows locally on Windows and generates daily usage statistics, optional AI reports and reminders.
 - [xiaonerner0821/dsh-multi-session](https://github.com/xiaonerner0821/dsh-multi-session) - Groups session tabs by workspace on the web and desktop with drag reordering and a history of closed tabs.
+- [dsh-usage](https://github.com/DDNdles/dsh-usage) - Local-first token usage, live upstream pricing, and TPS/TTFT latency analytics sidebar.
+- [dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) - Native-styled day-grouped turn navigator rail for jumping quickly through long conversations.
+- [dsh-active-top](https://github.com/DDNdles/dsh-active-top) - Automatically floats running conversations and their projects to the top of the sidebar list.
+- [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - Project-based conversation archive browser with full-text search and one-click restoration.
 
 ## IDE & Clients
 
@@ -729,6 +745,7 @@ Management panel: Settings → Plugins.
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - Compares New API relay pricing and availability and synchronizes providers and models with DSH.
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - Selects reasoning effort by request type and displays each decision in an overlay.
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - Measures time to first token and checks gateway failover on HTTP 429 or 529 before streaming starts, with DSH provider configuration examples.
+- [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - Redesigned Models settings hub with automatic thinking and multimodal config detection plus 11 Magpie reverse-proxy adapters.
 
 ## Git & Engineering
 
@@ -867,6 +884,7 @@ Management panel: Settings → Plugins.
 - [liyupi/memecub](https://github.com/liyupi/memecub) - Searches for memes and inserts them into articles through the MemeCub MCP server and skill.
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Creates motion videos with style presets, local Chrome and FFmpeg rendering, and export to MP4 or Jianying projects.
 - [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - Manages Tencent Meetings, reads transcripts and generates follow-up documents with the configured model.
+- [dsh-share](https://github.com/DDNdles/dsh-share) - Selective session log export by turn range with custom titles plus native session import.
 
 ## Office & Documents
 
@@ -877,6 +895,7 @@ Management panel: Settings → Plugins.
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - Checks an invoice ledger for duplicates keyed on code + number, arithmetic consistency, payer mismatch, date anomalies and template placeholders, and emits an anomaly list plus a workbook.
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - Converts tables in .docx, .xlsx, .xlsm, .csv and .tsv files into the table JSON consumed by the rule checkers, and reports when it could not rather than guessing.
 - [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) - Combines academic search, bilingual PDF reading, translation and paper organization in a DSH workspace.
+- [dsh-office-annotate](https://github.com/DDNdles/dsh-office-annotate) - Visual region selection and inline change-request annotations directly on Office and PDF document previews.
 
 ## Notifications & Channels
 
@@ -925,6 +944,7 @@ Management panel: Settings → Plugins.
 - [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - Connects business systems to chat via Bridge v1 for targeted notifications, approval cards and permission-aware queries.
 - [psympsym/dsh-notify](https://github.com/psympsym/dsh-notify) - Routes notifications to desktop alerts, messaging apps or webhooks with per-channel rules and focus-aware muting.
 - [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - Generates background music and configurable notification sounds for agent activity with Web Audio.
+- [dsh-notify](https://github.com/DDNdles/dsh-notify) - Lightweight desktop notification alerts when agent turns finish or need user attention.
 
 ## Fun & Lifestyle
 
@@ -1058,6 +1078,7 @@ Management panel: Settings → Plugins.
 - [qianmokillstar/dsh-plugins](https://github.com/qianmokillstar/dsh-plugins) - Indexes community plugin installation tests with version, risk and privacy notes and troubleshooting guidance.
 - [taxueseek/plugin-fast-adapt](https://github.com/taxueseek/plugin-fast-adapt) - Scans plugins for breaking changes, runs Cordis smoke tests and scaffolds new plugins.
 - [SimpleAI2026/SimpleDSHPlugins#Star500Plugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin) - Lists DSH plugins with more than 500 GitHub stars in a dedicated panel.
+- [dsh-skill-manager](https://github.com/DDNdles/dsh-skill-manager) - Skills and MCP server manager with per-workspace toggles, community discovery, and live connectivity probing.
 
 ## Runtime & Operations
 
@@ -1117,6 +1138,7 @@ Management panel: Settings → Plugins.
 - [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - Runs read-only installation checks and compares results over time to identify new problems.
 - [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - Scans DSH session replay sizes and shrinks historical system-prompt snapshots with backups to reduce oversized requests.
 - [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - Snapshots and diffs allowlisted Windows system settings and restores registry keys, hosts and user environment variables.
+- [dsh-clean](https://github.com/DDNdles/dsh-clean) - Local storage usage analyzer and safe disk cleaner for DeepSeek Harness profiles, caches, and logs.
 
 ## Domain & Specialist Skills
 
@@ -1184,6 +1206,7 @@ Management panel: Settings → Plugins.
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - Guides novel writing from planning through revision and continuity checks and exports an interactive HTML archive.
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - Runs a roundtable on education and career decisions and summarizes disagreements, facts to check and next steps.
 - [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) - Connects DSH to Siemens TIA Portal V17–V21 for project inspection and block editing, with read-only access for unlicensed users.
+- [dsh-study](https://github.com/DDNdles/dsh-study) - Dual-channel question-bank practice, mistake-review workspace, and zero-LLM exam paper PDF/PPTX generator.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.

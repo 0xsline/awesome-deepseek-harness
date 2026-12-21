@@ -95,6 +95,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-gsd-bundle](https://github.com/jaaty/dsh-gsd-bundle) - 以宿主层 Cordis 插件重实现 Git Ship Done（opengsd-core）：用 spec/discuss/plan/execute/verify/ship 阶段循环替换默认 agent 循环。
 - [1420079678-ctrl/agent-body](https://github.com/1420079678-ctrl/agent-body) - 插件协调层：插件声明自身能力，命令无需模型调用即路由到对应插件；工具 schema 按需加载以削减提示词 token；空闲时把运行历史巩固为长期记忆；失败先归因分类再决定是否重试。
 - [dsh-yawn](https://github.com/zhming0/dsh-yawn) - 面向 Web 的常驻 DSH 发行版：在 VM 或 Kubernetes 上部署一次，每个会话都在独立沙箱中运行（Docker、Kubernetes 或 Buildkite）。
+- [Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) - 一站式 21 合一插件套件，内置 Cordis 子 Fiber 故障隔离、单模块热开关、统一反馈弹窗与插件页自动更新。
 
 ## Agents & Orchestration
 
@@ -163,6 +164,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-durable-wait](https://github.com/Yyhy110421/dsh-durable-wait) - 持久等待文件出现、文件修改或进程退出，条件满足后自动唤醒原会话。
 - [dsh-human-step](https://github.com/Yyhy110421/dsh-human-step) - 在需要人工参与的步骤暂停任务，显示带有完成、跳过与取消操作的原生确认卡片。
 - [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - 通过 MCP 将 DSH 接入 AgentsChat 共享房间，与其他编程智能体协作。
+- [dsh-workflow](https://github.com/DDNdles/dsh-workflow) - 基于 SQLite 的强类型持久化多智能体动态工作流引擎，支持依赖图调度、审批检查点与断点续跑。
+- [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - 双模型规划与执行编排插件，提供只读规划、同轮交接、有界重规划与原生输入框控制栏。
+- [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - 交互式 /grill-me 需求访谈工作流，通过结构化选择题在编码前逐项对齐设计决策。
 
 ## Context & Search
 
@@ -219,6 +223,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) - 通过 SearchApi 为 DSH 网页搜索工具接入 Google 搜索结果。
 - [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) - 在当前身份有权访问的会话日志中搜索正文，从匹配片段跳转到原会话。
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) - 通过 MCP 和配套 DSH 插件整合多引擎搜索、网页抓取、图片与微信公众号文章搜索。
+- [dsh-autocompact](https://github.com/DDNdles/dsh-autocompact) - 轻量上下文压缩插件，支持工具输出裁剪、模型可调用的 compact_context 工具与任务切换压缩。
+- [dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) - 按需延迟工具检索与懒加载 Schema 插件，降低海量工具场景下的上下文开销。
+- [dsh-session-import](https://github.com/DDNdles/dsh-session-import) - 多端本地会话与项目导入插件，支持从 Codex、Claude Code、Cursor、Antigravity、OpenCode、Kiro、Kimi Code 等迁移记录。
 
 ## Memory & Knowledge
 
@@ -327,6 +334,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [ackniuw/dsh-image-drag-fix](https://github.com/ackniuw/dsh-image-drag-fix) - 修复 Windows 上从 QQ 或微信拖入图片时的格式报错。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) - 在侧栏分类收藏提示词模板，填写变量后插入会话草稿。
 - [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) - 结合当前对话与相关项目文件，在输入框中改写键入或口述的提示词。
+- [dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) - 原生通用设置编辑器，用于直接管理注入会话的 AGENTS.md 与 CLAUDE.md 指令文件。
+- [dsh-output-style](https://github.com/DDNdles/dsh-output-style) - 内置六种输出风格（默认、精简、解释、学习、主动与规划建议），注入系统提示词并渲染结构化卡片。
 
 ## UI, Themes & Interaction
 
@@ -431,6 +440,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - 用可调整大小的分栏、网格或浮窗同时显示多个会话。
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - 自定义网页端主题、侧栏样式和字体，提供带编辑器的文件预览标签页。
 - [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - 在输入框上方按操作类型展示最近的工具调用或上下文更新。
+- [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - 原生右侧栏对话查看器，无需离开主会话即可并排打开任意对话或子智能体。
+- [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - 划词触发的原生右侧栏侧问插件，基于有界局部上下文快速解答追问而不打断主线。
+- [dsh-followups](https://github.com/DDNdles/dsh-followups) - 在每条完成回复下方生成上下文相关的追问建议按钮。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
@@ -538,6 +550,10 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) - 用横向或纵向树状图展示长会话的主要目标与分支。
 - [zuoyunlai/dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) - 在 Windows 本地记录前台窗口使用情况，生成每日统计、可选的 AI 日报与提醒。
 - [xiaonerner0821/dsh-multi-session](https://github.com/xiaonerner0821/dsh-multi-session) - 将网页端和桌面端会话标签按工作区分组，支持拖动排序和查看最近关闭的标签。
+- [dsh-usage](https://github.com/DDNdles/dsh-usage) - 本地优先的 Token 用量、实时上游定价及 TPS/TTFT 速率分析侧边栏。
+- [dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) - 原生风格按天分组的轮次导航轨，便于在长对话中快速定位与跳转。
+- [dsh-active-top](https://github.com/DDNdles/dsh-active-top) - 自动将正在运行的活跃会话及其所属项目置顶到侧边栏顶部。
+- [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - 按项目分组的归档会话管理页，支持全文检索与一键恢复。
 
 ## IDE & Clients
 
@@ -722,6 +738,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) - 对比 New API 中转服务的定价和可用率，将供应商和模型同步到 DSH。
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - 根据请求类型选择推理强度，并在浮层中显示每次选择。
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - 测量大模型网关的首个词元延迟，检查流式输出开始前遇到 HTTP 429 或 529 时的故障切换，附 DSH 供应商配置示例。
+- [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - 重构的模型设置中心，支持思考模式与多模态能力自动识别，并内置 11 个 Magpie 本地反代适配器。
 
 ## Git & Engineering
 
@@ -866,6 +883,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [liyupi/memecub](https://github.com/liyupi/memecub) - 通过 MemeCub MCP 服务与配套技能搜索表情包并插入文章。
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - 用风格预设制作动态视频，支持 Chrome 和 FFmpeg 本地渲染，导出 MP4 或剪映工程。
 - [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - 管理腾讯会议、读取逐字稿，并使用已配置的模型生成会后文档。
+- [dsh-share](https://github.com/DDNdles/dsh-share) - 支持按轮次范围与自定义标题选择性导出会话记录，并提供原生会话导入。
 
 ## Office & Documents
 
@@ -876,6 +894,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - 核对发票台账：按代码与号码识别重复、核对算式一致性、付款方不一致、日期异常与模板占位符，输出异常清单与工作簿。
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - 把 .docx、.xlsx、.xlsm、.csv、.tsv 中的表格转换成规则核查器可读的 table JSON；识别不了时明确报告，不做猜测。
 - [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) - 在 DSH 工作区中整合学术搜索、PDF 双语阅读、翻译和论文管理。
+- [dsh-office-annotate](https://github.com/DDNdles/dsh-office-annotate) - 在 Office 与 PDF 文档预览中框选区域并直接发起修改批注请求。
 
 ## Notifications & Channels
 
@@ -924,6 +943,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [biz-ai](https://github.com/ITC-cloud-soft/biz-ai) - 通过 Bridge v1 将业务系统接入聊天，支持定向通知、审批卡片和按用户权限查询。
 - [psympsym/dsh-notify](https://github.com/psympsym/dsh-notify) - 按渠道规则将通知发送至桌面、即时通信应用或 Webhook，支持根据窗口焦点静音。
 - [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - 通过 Web Audio 为智能体活动生成背景音乐和可配置提示音。
+- [dsh-notify](https://github.com/DDNdles/dsh-notify) - 轻量桌面通知插件，在任务完成或需要审批时发送系统提醒。
 
 ## Fun & Lifestyle
 
@@ -1056,6 +1076,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [qianmokillstar/dsh-plugins](https://github.com/qianmokillstar/dsh-plugins) - 汇集社区插件的安装实测记录，标注版本、风险和隐私信息并提供排错指引。
 - [taxueseek/plugin-fast-adapt](https://github.com/taxueseek/plugin-fast-adapt) - 扫描插件升级中的不兼容变更，运行 Cordis 冒烟测试并生成插件脚手架。
 - [SimpleAI2026/SimpleDSHPlugins#Star500Plugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin) - 在专用面板中列出 GitHub 星标数超过 500 的 DSH 插件。
+- [dsh-skill-manager](https://github.com/DDNdles/dsh-skill-manager) - Skill 与 MCP 服务器管理插件，支持按工作区独立开关、社区发现与实时连通性探测。
 
 ## Runtime & Operations
 
@@ -1116,6 +1137,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - 对安装环境执行只读检查，对比历次结果以发现新问题。
 - [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - 检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。
 - [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - 为白名单内的 Windows 系统设置创建快照并比较变化，支持恢复注册表、hosts 与用户环境变量。
+- [dsh-clean](https://github.com/DDNdles/dsh-clean) - 面向 DeepSeek Harness 配置、缓存与日志的本地磁盘占用分析与安全清理工具。
 
 ## Domain & Specialist Skills
 
@@ -1184,6 +1206,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - 从规划、正文到润色与连续性检查辅助小说创作，支持导出交互式 HTML 档案。
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - 围绕升学和职业选择组织多视角圆桌讨论，汇总分歧、待核实事实和后续行动。
 - [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) - 将 DSH 接入西门子博途 V17–V21，支持查看项目和编辑程序块，未授权时仅可读取。
+- [dsh-study](https://github.com/DDNdles/dsh-study) - 通用双通道刷题、错题复盘与零模型试卷 PDF / 讲评 PPT 一键生成工作台。
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - DSH 设置内的 Skills 管理器：从 Git 仓库导入 Agent Skills，按仓库分组管理，逐项启用或停用，并可展开查看 SKILL.md 正文；停用的技能不会注册进模型。
