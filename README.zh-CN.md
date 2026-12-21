@@ -1248,6 +1248,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-plugin-registry](https://github.com/vbarter/dsh-plugin-registry) - 非官方社区 DeepSeek Harness 插件目录 / 注册表（[dsplugin.app](https://dsplugin.app/)）：浏览与发布，含 Manifest / `dsh.bundle` 校验。
 - [DeepSeek](https://deepseek.com) - 官方入口
 - [DeepSeekDSH](https://deepseekdsh.com/) - 免费独立的 DeepSeek Harness 指南站——安装、配置、插件、MCP 与排错，中英文。
+- [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) - [非官方 DeepSeek Harness 文档站](https://www.deepseek-harness-docs.com/start)，按任务组织模型配置、插件开发与运行时文档，支持 13 种语言检索。
 - [AgentPlugins](https://agentplugins-2v1.pages.dev/) - 按 GitHub 星标数和近期更新整理 DeepSeek Harness 与 Codex 插件。
 - [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - 通过十章 TypeScript 教程、浏览器终端模拟器和交互实验讲解 DSH 架构。
 
