@@ -734,6 +734,7 @@ Management panel: Settings → Plugins.
 - [dsh-think-effort](https://github.com/mhlywxl/dsh-think-effort) - Selects reasoning effort by request type and displays each decision in an overlay.
 - [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) - Measures time to first token and checks gateway failover on HTTP 429 or 529 before streaming starts, with DSH provider configuration examples.
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - Read-only MCP server for comparing model prices, cache rates and throughput and generating DSH provider settings.
+- [klingai-dev/deepseek-plugin](https://github.com/klingai-dev/deepseek-plugin) - Connects DSH to Kling AI through a remote MCP service for image and video generation with a mainland China account.
 
 ## Git & Engineering
 
