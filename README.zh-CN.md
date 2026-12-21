@@ -618,6 +618,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - 跨 DSH 和其他编程智能体搜索与恢复会话，统计用量并将审批请求转发到飞书。
+- [MyAgents](https://github.com/hAcKlyc/MyAgents) - Apache-2.0 开源本地优先桌面工作台（Tauri 2 + Rust，支持 macOS 与 Windows），内置 DeepSeek Harness，并可与 Claude Agent SDK、托管 Codex 及本地 CLI 一键切换接续上下文，支持历史会话检索、零 Token 条件触发自动化任务与桌面/IM 统一对话。
 
 ## Browser & Remote
 
