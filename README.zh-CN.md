@@ -435,6 +435,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - 用可调整大小的分栏、网格或浮窗同时显示多个会话。
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - 自定义网页端主题、侧栏样式和字体，提供带编辑器的文件预览标签页。
 - [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - 在输入框上方按操作类型展示最近的工具调用或上下文更新。
+- [dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) - 通过 `show_widget` 工具在对话卡片里渲染 HTML 和 SVG 组件，支持 Mermaid 与 KaTeX。
+- [dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) - 将代码块渲染为图表、公式和预览，支持折叠推理过程与工具输出。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
@@ -600,6 +602,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DSH for Android](https://github.com/bekov001/dsh-android) - 原生 Android 客户端，支持与 DSH 配对、置顶会话和流式接收消息。
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
+- [agent-session-center](https://github.com/fatedawn/agent-session-center) - 跨 DSH 和其他编程智能体搜索与恢复会话，统计用量并将审批请求转发到飞书。
 
 ## Browser & Remote
 

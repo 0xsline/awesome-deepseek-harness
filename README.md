@@ -434,6 +434,8 @@ Management panel: Settings → Plugins.
 - [dsh-split-workspace](https://github.com/mhlywxl/dsh-split-workspace) - Displays multiple sessions in resizable split panes, grids or floating windows.
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) - Customizes web themes, sidebar styles and fonts and adds a file preview tab with an editor.
 - [xiaonerner0821/dsh-toolcast](https://github.com/xiaonerner0821/dsh-toolcast) - Shows the latest tool call or context update above the composer in a view tailored to the action.
+- [dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) - Renders HTML and SVG widgets in chat cards with Mermaid and KaTeX support through the `show_widget` tool.
+- [dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) - Renders code blocks as diagrams, formulas and previews and adds collapsible reasoning and tool output.
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.
@@ -603,6 +605,7 @@ Management panel: Settings → Plugins.
 - [DSH for Android](https://github.com/bekov001/dsh-android) - Native Android client for pairing with DSH, pinning conversations and streaming messages.
 - [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
+- [agent-session-center](https://github.com/fatedawn/agent-session-center) - Searches and resumes sessions across DSH and other coding agents, tracks usage and forwards approval requests to Feishu.
 
 ## Browser & Remote
 
