@@ -885,6 +885,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - 核对发票台账：按代码与号码识别重复、核对算式一致性、付款方不一致、日期异常与模板占位符，输出异常清单与工作簿。
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - 把 .docx、.xlsx、.xlsm、.csv、.tsv 中的表格转换成规则核查器可读的 table JSON；识别不了时明确报告，不做猜测。
 - [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) - 在 DSH 工作区中整合学术搜索、PDF 双语阅读、翻译和论文管理。
+- [NoTimur/dsh-pdf-studio](https://github.com/NoTimur/dsh-pdf-studio) - 在本地用覆盖层修改 PDF 文字，支持批注、签名、页面重排和文件合并。
 
 ## Notifications & Channels
 
