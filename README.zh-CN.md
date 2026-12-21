@@ -1118,6 +1118,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - 对安装环境执行只读检查，对比历次结果以发现新问题。
 - [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - 检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。
 - [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - 为白名单内的 Windows 系统设置创建快照并比较变化，支持恢复注册表、hosts 与用户环境变量。
+- [Antipas/undohaven](https://github.com/Antipas/undohaven) - 为 DSH 配置和会话创建加密快照，用于回滚与迁移。异地备份需开通 Pro。
 
 ## Domain & Specialist Skills
 

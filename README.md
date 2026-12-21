@@ -1119,6 +1119,7 @@ Management panel: Settings → Plugins.
 - [dsh-healthkit](https://github.com/zuoyunlai/dsh-healthkit) - Runs read-only installation checks and compares results over time to identify new problems.
 - [dsh-session-doctor](https://github.com/Yyhy110421/dsh-session-doctor) - Scans DSH session replay sizes and shrinks historical system-prompt snapshots with backups to reduce oversized requests.
 - [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - Snapshots and diffs allowlisted Windows system settings and restores registry keys, hosts and user environment variables.
+- [Antipas/undohaven](https://github.com/Antipas/undohaven) - Backs up DSH profiles with encrypted snapshots for rollback and migration. Off-device backups require Pro.
 
 ## Domain & Specialist Skills
 
