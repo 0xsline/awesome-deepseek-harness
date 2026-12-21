@@ -1234,6 +1234,7 @@ Management panel: Settings → Plugins.
 - [dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) - Downloads files over parallel HTTP connections with range requests, resume support and rate limits.
 - [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - Minimizes or closes windows opened during an agent task using a baseline snapshot. Windows only.
 - [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) - Provides a creative workspace for images, video, brainstorming, games and novels.
+- [dsh-ab](https://github.com/znnnnc/dsh-ab) - Runs the same tasks with two sets of skills, prompts or settings and compares pass rates, runtime, token usage and cost.
 
 ## Related
 

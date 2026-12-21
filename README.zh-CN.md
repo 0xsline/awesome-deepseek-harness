@@ -1236,6 +1236,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) - 通过并行 HTTP 连接分片下载文件，支持断点续传和限速。
 - [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - 通过基线快照识别并最小化或关闭任务期间新开的窗口，仅支持 Windows。
 - [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) - 为图片、视频、灵感整理、游戏与小说创作提供工作台。
+- [dsh-ab](https://github.com/znnnnc/dsh-ab) - 用两套技能、提示词或配置运行相同任务，比较通过率、耗时、词元用量和成本。
 
 ## Related
 
