@@ -739,6 +739,7 @@ Management panel: Settings → Plugins.
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - Read-only MCP server for comparing model prices, cache rates and throughput and generating DSH provider settings.
 - [klingai-dev/deepseek-plugin](https://github.com/klingai-dev/deepseek-plugin) - Connects DSH to Kling AI through a remote MCP service for image and video generation with a mainland China account.
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - Adds HaryAI as a model provider and uses the same API key for video, image and audio generation.
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - Registers BullModel as a DSH model provider and adds tools for comparing prices, estimating budgets and generating configurations.
 
 ## Git & Engineering
 
