@@ -879,6 +879,7 @@ Management panel: Settings → Plugins.
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Creates motion videos with style presets, local Chrome and FFmpeg rendering, and export to MP4 or Jianying projects.
 - [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - Manages Tencent Meetings, reads transcripts and generates follow-up documents with the configured model.
 - [WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout) - Formats Markdown and Word drafts for WeChat Official Accounts with a sidebar preview. Closed source, with five free articles before Pro is required.
+- [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) - Previews files produced during a session in a sidebar gallery and sends annotated regions or video frames back to chat.
 
 ## Office & Documents
 

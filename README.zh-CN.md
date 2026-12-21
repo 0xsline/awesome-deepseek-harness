@@ -878,6 +878,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - 用风格预设制作动态视频，支持 Chrome 和 FFmpeg 本地渲染，导出 MP4 或剪映工程。
 - [ikevss/dsh-tencent-meeting](https://github.com/ikevss/dsh-tencent-meeting) - 管理腾讯会议、读取逐字稿，并使用已配置的模型生成会后文档。
 - [WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout) - 将 Markdown 和 Word 稿件排成微信公众号文章，支持侧栏预览。插件闭源，可免费排版 5 篇，之后需开通 Pro。
+- [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) - 在侧栏画廊预览会话生成的文件，将框选批注或视频截帧发回对话。
 
 ## Office & Documents
 
