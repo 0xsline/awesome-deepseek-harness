@@ -289,6 +289,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - 将会话历史整理为记忆卡片草稿，经人工审核后存入可检索、可追溯来源的记忆库。
 - [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) - 在本地保存会话原文、带出处的事实、反思报告和日记，支持可选的语义搜索。
 - [pu-han/recallnest](https://github.com/pu-han/recallnest) - 在本地保存长期记忆，支持跨会话自动召回、合并和冲突跟踪。
+- [mirabase/mirabase](https://github.com/mirabase/mirabase/tree/main/integrations/mcp/hosts/deepseek-harness) - 通过 MCP 将 DSH 接入与其他 Agent 共用的上下文系统，包含带版本的文件、可检索的知识库和长期记忆；一条命令即可写入 Cordis patch，支持 Mirabase Cloud 与自托管服务（需 API Key）。
 
 ## Input & Editing
 
