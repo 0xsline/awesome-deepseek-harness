@@ -1291,6 +1291,7 @@ Management panel: Settings → Plugins.
 - [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - Teaches DSH architecture through a ten-chapter TypeScript tutorial, browser terminal simulator and interactive lab.
 - [Hopscotch](https://docs.hopscotchlabs.ai/integrations/deepseek-harness) - OpenAI-compatible model router with a guide to configuring it in the DSH Models page or settings file.
 - [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) - Unofficial, task-oriented documentation with searchable guides to DSH models, plugins and runtime settings.
+- [Freedive for Windows](https://github.com/wawo-123/freedive) - Native Windows full-duplex voice & real-time desktop AI agent with built-in voice-to-DeepSeek Harness task handoff, 2–9 ms local fast paths, offline Whisper/Qwen3-ASR, UIA + OCR grounding, and standalone x64 MSI installer.
 
 ### Friendly links
 
