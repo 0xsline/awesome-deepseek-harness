@@ -913,6 +913,7 @@ Management panel: Settings → Plugins.
 - [dsh-office-annotate](https://github.com/DDNdles/dsh-office-annotate) - Attaches change requests to selected regions in Office and PDF previews.
 
 ## Notifications & Channels
+- [dsh-skydive](https://github.com/bandageok1223/dsh-skydive) - Open-source Windows/macOS voice and Computer Use desktop companion for DSH: floating voice/text bar, Alt screen-circle attachments, native window discovery, optional local RapidOCR and adaptive GUI action receipts. Direct GitHub Release tarball; Windows has the deepest real-machine coverage.
 
 - [dsh-dingtalk-channel](https://github.com/ttmouse/dsh-dingtalk-channel) - DingTalk IM channel via Stream-mode WebSocket: each chat drives its own tooled agent; replies stream back as messages, no public callback URL needed.
 - [dsh-feishu](https://github.com/PGZXB/dsh-feishu) - Feishu (Lark) UI for DeepSeek Harness: panel-driven control console, in-card approvals and questions, live streaming cards, one-QR setup.
