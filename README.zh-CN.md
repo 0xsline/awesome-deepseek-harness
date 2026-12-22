@@ -912,6 +912,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-office-annotate](https://github.com/DDNdles/dsh-office-annotate) - 在 Office 和 PDF 预览中框选区域并添加修改意见。
 
 ## Notifications & Channels
+- [dsh-skydive](https://github.com/bandageok1223/dsh-skydive) - 开源的 Windows/macOS 语音与 Computer Use 桌面搭档：悬浮语音/文字栏、Alt 圈选截图附件、原生窗口发现、可选本地 RapidOCR 与自适应 GUI 动作回执。提供 GitHub Release 预构建 tarball，Windows 实机覆盖最深入。
 
 - [dsh-dingtalk-channel](https://github.com/ttmouse/dsh-dingtalk-channel) - 钉钉 IM 双向 channel（Stream 模式）：每条单聊/群聊驱动一个带工具的 agent，消息即入口，回复流式回到对话，免公网回调。
 - [dsh-feishu](https://github.com/PGZXB/dsh-feishu) - DeepSeek Harness 的飞书 UI：面板驱动控制台，卡内审批与提问，流式卡片，扫码一键配置。
