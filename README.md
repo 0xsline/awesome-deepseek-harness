@@ -95,6 +95,7 @@ Management panel: Settings → Plugins.
 - [1420079678-ctrl/agent-body](https://github.com/1420079678-ctrl/agent-body) - Plugin coordination layer: plugins declare their capabilities, commands route to the owning plugin without a model call, tool schemas load on demand to cut prompt tokens, run history consolidates into long-term memory while idle, and failures are classified before any retry.
 - [dsh-yawn](https://github.com/zhming0/dsh-yawn) - Always-on DSH distribution for the web: deploy once on a VM or Kubernetes, and every session runs in its own sandbox (Docker, Kubernetes, or Buildkite).
 - [Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) - Bundles 21 DSH plugins with individual module controls, fault isolation and updates from the Plugins page.
+- [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) - Adaptive hybrid PTC presets (lean v3.5 and v3.5 balance) for DeepSeek V4.1 Flash with configurable compaction, prompt-cache stabilization, assess plan mode, zero-token efficiency/acceptance panel, and bundled Windows x64 Bash tool fl_bash (flash-sh.exe).
 
 ## Agents & Orchestration
 

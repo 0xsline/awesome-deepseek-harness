@@ -94,6 +94,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [1420079678-ctrl/agent-body](https://github.com/1420079678-ctrl/agent-body) - 插件协调层：插件声明自身能力，命令无需模型调用即路由到对应插件；工具 schema 按需加载以削减提示词 token；空闲时把运行历史巩固为长期记忆；失败先归因分类再决定是否重试。
 - [dsh-yawn](https://github.com/zhming0/dsh-yawn) - 面向 Web 的常驻 DSH 发行版：在 VM 或 Kubernetes 上部署一次，每个会话都在独立沙箱中运行（Docker、Kubernetes 或 Buildkite）。
 - [Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) - 将 21 个 DSH 插件整合为一个套件，支持单独启停模块、隔离故障和在插件页更新。
+- [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) - 面向 DeepSeek V4.1 Flash 的效率套件：自适应混合双预设（lean v3.5 与 v3.5 balance）、可配压缩与前缀缓存稳定、研判计划模式与零 Token 效率/验收面板，并在 Windows x64 内置单文件 Bash 工具 fl_bash（flash-sh.exe）。
 
 ## Agents & Orchestration
 
