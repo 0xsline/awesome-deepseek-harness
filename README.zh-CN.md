@@ -618,6 +618,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - 跨 DSH 和其他编程智能体搜索与恢复会话，统计用量并将审批请求转发到飞书。
+- [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) - DeepSeek Harness 原生 SwiftUI iOS/iPadOS 客户端（并通过 ACP 支持 Claude Code、Codex、Gemini CLI 和 Antigravity），支持局域网、Tailscale、EasyTier 或 Cloudflare Tunnel 直连，无第三方云端中转。
 
 ## Browser & Remote
 
