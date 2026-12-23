@@ -607,6 +607,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [DSH_Mobile](https://github.com/jayantTang/DSH_Mobile) - 原生 iOS 客户端加电脑侧连接器与可自建的公网中转：iPhone 在 4G/5G 下连自己电脑上的 DSH 会话，不需要公网 IP 或 VPN。
 - [AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) - 本地优先的桌面、命令行与 Docker 应用，以 DeepSeek Harness 作为智能体运行时，支持微信与飞书渠道、按机器人独立的记忆、文件读写和电脑操作
 - [deepseek-harness-linux](https://github.com/butterpurse-dot/deepseek-harness-linux) - 官方 Electron 桌面端的社区 Linux 打包：x64 与 arm64 的 AppImage、deb 和 tar.gz，提供校验和、AppImage 自动更新，并每小时同步上游。
+- [dsh-linux](https://github.com/gengwg/dsh-linux) - 非官方 Ubuntu 桌面客户端，运行官方 DSH Web UI：`.deb` 内置 Node.js 与 DSH，填入一个 API 密钥即可开始，密钥存入系统密钥环，连接器写操作需审批。源码可用（MITNC-1.0 许可证）。
 - [westtrade/deepseek-desktop](https://github.com/westtrade/deepseek-harness-plugins/tree/main/deepseek-desktop) - DSH 桌面窗口（Neuralino 无关，基于 Neutralinojs）：启动 dsh --profile web，关闭时收进托盘，保持单实例而不再开第二个窗口。
 - [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) - 把 DSH 会话中的授权请求和提问转到手机，并将回复传回桌面端。
 - [stlin256/DSH-Harmony](https://github.com/stlin256/DSH-Harmony) - 原生鸿蒙客户端，配套 DSH 插件提供登录、会话更新与通知。
