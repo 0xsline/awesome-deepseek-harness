@@ -756,6 +756,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - Adds HaryAI as a model provider and uses the same API key for video, image and audio generation.
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - Registers BullModel as a DSH model provider and adds tools for comparing prices, estimating budgets and generating configurations.
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - Detects reasoning and multimodal capabilities in model settings and provides Magpie proxy adapters.
+- [dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) - NodeHelix model provider for DeepSeek Harness: DeepSeek, GLM and Seed chat models through one OpenAI-compatible API key (paid service, prepaid).
 
 ## Git & Engineering
 

@@ -749,6 +749,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - 将 HaryAI 添加为模型供应商，使用同一 API 密钥生成视频、图片和音频。
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 将 BullModel 注册为 DSH 模型供应商，提供价格比较、预算估算和配置生成工具。
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - 在模型设置中识别推理和多模态能力，提供 Magpie 代理适配器。
+- [dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) - DeepSeek Harness 的 NodeHelix 模型提供方插件：用一个 OpenAI 兼容的 API 密钥使用 DeepSeek、GLM 与 Seed 对话模型（付费服务，预充值）。
 
 ## Git & Engineering
 
