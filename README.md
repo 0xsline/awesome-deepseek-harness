@@ -621,6 +621,7 @@ Management panel: Settings → Plugins.
 - [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - Searches and resumes sessions across DSH and other coding agents, tracks usage and forwards approval requests to Feishu.
+- [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) - Native SwiftUI iOS/iPadOS client for DeepSeek Harness (plus Claude Code, Codex, Gemini CLI, and Antigravity via ACP) over LAN, Tailscale, EasyTier, or Cloudflare Tunnel with no third-party cloud relay.
 
 ## Browser & Remote
 
