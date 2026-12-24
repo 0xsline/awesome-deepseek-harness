@@ -817,6 +817,7 @@ Management panel: Settings → Plugins.
 - [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - Adds a Git panel to each DSH session for staging individual hunks, reviewing commit history and resolving merge conflicts.
 - [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - Maps dependencies in local repositories and shows which callers, routes and tests a change affects. Closed source, with five free codebase analyses.
 - [DSH Code Report](https://github.com/f-e-n-g-0531/dsh-code-report) - Compares Git and SVN revisions across projects and exports Chinese Markdown release reports.
+- [Chenqiaofou/dsh-crossover](https://github.com/Chenqiaofou/dsh-crossover) - Adds an Undo button to the changed-files card: takes back what one answer did to your files, can put it back, and leaves later edits alone. Also auto-compact at a length you set, a notification when a long task ends, a /cost estimate, and the commands, rules and skills written for Claude Code, Codex, Cursor and other tools.
 
 ## Security & Governance
 

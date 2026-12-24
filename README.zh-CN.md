@@ -814,6 +814,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - 在 DSH 会话中提供 Git 面板，支持按差异块暂存、查看提交历史和解决合并冲突。
 - [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - 分析本地仓库的依赖关系，显示改动影响的调用方、路由和测试。插件闭源，可免费分析 5 个代码库，之后需开通 Pro。
 - [DSH Code Report](https://github.com/f-e-n-g-0531/dsh-code-report) - 跨项目比较 Git 和 SVN 版本差异，导出中文 Markdown 发布报告。
+- [Chenqiaofou/dsh-crossover](https://github.com/Chenqiaofou/dsh-crossover) - 在改动文件的卡片上加撤销按钮：只退回这条回答改的文件，可以再恢复，之后又改过的不动。另有自定长度的自动压缩、长任务做完发通知、/cost 估算花费，并能读取为 Claude Code、Codex、Cursor 等工具写的命令、规则和技能。
 
 ## Security & Governance
 
