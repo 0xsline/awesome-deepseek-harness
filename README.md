@@ -447,7 +447,7 @@ Management panel: Settings → Plugins.
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - Opens a second conversation or subagent thread beside the main chat.
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - Opens a sidebar for questions about selected text without interrupting the main conversation.
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - Suggests follow-up questions based on the conversation after each response.
-- [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) - Decision cards and reminders for hidden AI defaults: verbatim evidence, alternatives with justification, one-follow-up revision, and next-turn verification.
+- [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) - Make AI's implicit choices visible: evidence-backed decision cards after each answer, alternatives, one-follow-up revision and next-turn verification. Quiet on pure Q&A.
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.

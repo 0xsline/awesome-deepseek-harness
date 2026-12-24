@@ -448,7 +448,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - 在主会话旁打开另一段对话或子智能体会话。
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - 在侧栏针对选中文字提问，保留主会话的进度。
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - 每次回复后根据对话内容推荐后续问题。
-- [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) - 把 AI 的隐含决策做成决策卡片和提醒：原文证据、带理由的替代方案、通过一次 follow-up 送回修改，并在下一轮输出核验落实。
+- [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) - 把 AI 悄悄替你做掉的隐性决策摆到面前：回答后给出带原文依据的选择卡、替代方案，发送一次修改并在下一轮核验。纯问答保持安静。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
