@@ -168,6 +168,7 @@ Management panel: Settings → Plugins.
 - [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - Splits planning and execution between two models with read-only planning and bounded replanning.
 - [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - Uses a structured multiple-choice interview to clarify design requirements before coding.
 - [Xiao He (dsh-execution-bus)](https://github.com/f-e-n-g-0531/dsh-execution-bus) - Schedules dependent DSH tool calls with bounded parallelism, step checkpoints, cancellation and recovery.
+- [CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/deepseek-harness) - Agent Team definition and task execution bundle (`dsh.bundle.patch`) running reusable multi-agent topologies in parallel isolated contexts across build, research, and independent review.
 
 ## Context & Search
 
