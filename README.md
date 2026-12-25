@@ -756,6 +756,7 @@ Management panel: Settings → Plugins.
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - Adds HaryAI as a model provider and uses the same API key for video, image and audio generation.
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - Registers BullModel as a DSH model provider and adds tools for comparing prices, estimating budgets and generating configurations.
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - Detects reasoning and multimodal capabilities in model settings and provides Magpie proxy adapters.
+- [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) - MartLLM: image, video, music and speech models next to chat on one key, as a remote MCP server (`https://api.martllm.com/mcp`, Bearer key) or an OpenAI-compatible provider (`https://api.martllm.com/v1`); the `quote` tool prices a request before it runs and `max_cost` caps what one can bill.
 
 ## Git & Engineering
 
