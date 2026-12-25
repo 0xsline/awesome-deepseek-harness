@@ -749,6 +749,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - 将 HaryAI 添加为模型供应商，使用同一 API 密钥生成视频、图片和音频。
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 将 BullModel 注册为 DSH 模型供应商，提供价格比较、预算估算和配置生成工具。
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - 在模型设置中识别推理和多模态能力，提供 Magpie 代理适配器。
+- [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) - MartLLM：一个 key 同时提供图像、视频、音乐、语音和对话模型，可作为远程 MCP server（`https://api.martllm.com/mcp`，Bearer key）或 OpenAI 兼容供应商（`https://api.martllm.com/v1`）使用；`quote` 工具在调用前报价，`max_cost` 限定单次最高扣费。
 
 ## Git & Engineering
 
