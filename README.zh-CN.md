@@ -448,6 +448,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - 在主会话旁打开另一段对话或子智能体会话。
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - 在侧栏针对选中文字提问，保留主会话的进度。
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - 每次回复后根据对话内容推荐后续问题。
+- [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) - 全画布动态视频与图片壁纸主题，集成 SVG 液态玻璃折射、左下角上下文/速率/余额状态卡与 4 视图 Token 费用监控台（建议深色模式使用）。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
