@@ -1218,6 +1218,7 @@ Management panel: Settings → Plugins.
 - [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) - Builds a syllabus and Markdown lessons in the workspace and guides learners through follow-up questions.
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - Organizes novel outlines and characters, tracks chapter revisions and exports finished books as EPUB files.
 - [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) - Connects to the BulkPublish MCP server to draft, schedule, publish and analyze social media posts.
+- [zhangxun-ai/hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) - Compare creator posts and audience questions on Xiaohongshu, Douyin and Bilibili through a local DSH MCP connector. Live reads require the Hongyan Pro extension and helper.
 - [liyupi/vibefather](https://github.com/liyupi/vibefather) - Searches web design templates through the VibeFather MCP server and a bundled agent skill.
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - Guides novel writing from planning through revision and continuity checks and exports an interactive HTML archive.
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - Runs a roundtable on education and career decisions and summarizes disagreements, facts to check and next steps.

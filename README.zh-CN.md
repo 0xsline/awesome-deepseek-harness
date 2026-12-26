@@ -1218,6 +1218,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) - 在工作区生成学习大纲与 Markdown 课程，通过追问引导学习。
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - 管理小说大纲和角色设定，跟踪章节修订并导出 EPUB 电子书。
 - [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) - 接入 BulkPublish MCP 服务，起草、定时发布和分析社交媒体帖子。
+- [zhangxun-ai/hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) - 在 DSH 中通过本机 MCP 比较小红书、抖音和 B 站博主的作品与评论样本。实时读取需红研专业版扩展和助手。
 - [liyupi/vibefather](https://github.com/liyupi/vibefather) - 通过 VibeFather MCP 服务和配套技能搜索网页设计模板。
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - 从规划、正文到润色与连续性检查辅助小说创作，支持导出交互式 HTML 档案。
 - [zengjin666/tongfengqi](https://github.com/zengjin666/tongfengqi) - 围绕升学和职业选择组织多视角圆桌讨论，汇总分歧、待核实事实和后续行动。
