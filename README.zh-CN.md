@@ -548,7 +548,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-iTab](https://github.com/super-new13/dsh-iTab) - 为网页客户端添加浏览器式会话标签，支持拖动排序和恢复已关闭的标签。
 - [SSHOOTING/dsh-event-fix](https://github.com/SSHOOTING/dsh-event-fix) - 按会话步骤统计失败调用、重试与重复操作。
 - [benz-ai-x/dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) - 在画布上展示工作区会话关系，支持从已完成的回合创建对话分支。
-- [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - 多项目总控台与跨工具 .memory/ 记忆协议（支持 DSH 0.3.0）：支持一句话路由、模型档案选型、4 层活记忆个人助理、只读跨项目调研委托与 @Bot 按需调用。
+- [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - 给 DeepSeek Harness 装上个人助理、智能调度和跨工具记忆——一个入口管完所有 AI 工作（支持 DSH 0.3.0：4 层可遗忘纯 Markdown 记忆、0-Token 桌面提醒、只读跨项目委托、一句话路由选模型）。
 - [dsh-session-delete-lite](https://github.com/GTilor/dsh-session-delete) - 在侧栏提供永久删除功能，清除本地会话及其关联缓存与工具输出。
 - [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - 在指定工作区创建会话，可同时提交首条消息。
 - [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - 按工作区、时间、体积和标题规则定时归档会话，支持预览和排除列表。
