@@ -549,7 +549,7 @@ Management panel: Settings → Plugins.
 - [dsh-iTab](https://github.com/super-new13/dsh-iTab) - Adds browser-style session tabs to the web client with drag reordering and closed-tab recovery.
 - [SSHOOTING/dsh-event-fix](https://github.com/SSHOOTING/dsh-event-fix) - Reports failed calls, retries and repeated actions by step in a DSH session.
 - [benz-ai-x/dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) - Maps workspace sessions on a canvas and branches conversations from completed turns.
-- [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - Organizes sessions across projects, routes prompts to workspaces and calls other projects or bots by mention.
+- [dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) - Add a personal assistant, smart workspace routing, and cross-tool plain-Markdown .memory/ to DSH with 0-token desktop/Webhook alerts, per-task model profiles, and readonly cross-project delegation (DSH 0.3.0 ready).
 - [dsh-session-delete-lite](https://github.com/GTilor/dsh-session-delete) - Adds a sidebar action that permanently removes a local session and its associated cache and tool output.
 - [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) - Creates a session in a selected workspace and optionally queues its first message.
 - [a903067276-rgb/dsh-auto-archive](https://github.com/a903067276-rgb/dsh-auto-archive) - Archives sessions on a schedule using workspace, age, size and title rules, with previews and exclusions.
