@@ -869,6 +869,7 @@ Management panel: Settings → Plugins.
 - [dsh-policy-linter](https://github.com/Yyhy110421/dsh-policy-linter) - Read-only linter for AGENTS.md, SKILL.md and plugin prompt files that reports conflicting rules with file and line suggestions.
 - [layer-guard](https://github.com/ztxtech/layer-guard) - Checks new file paths against project rules, suggests directories and includes a DSH `runnerCommand` sandbox adapter.
 - [finogeeks/finsafe](https://github.com/finogeeks/finsafe/tree/main/integrations/dsh) - Runs DSH Desktop tools in a Windows AppContainer or macOS Seatbelt sandbox with configurable file access and permissions.
+- [uniteonline/llm-pii-mask-proxy](https://github.com/uniteonline/llm-pii-mask-proxy) - Local zero-dependency PII and secrets masking proxy (152-FZ compliant) for DeepSeek V4.1, Claude, and OpenAI-compatible APIs: redacts keys, tokens, card numbers, and personal data before outbound requests and restores placeholders on response (MIT).
 
 ## Output & Deliverables
 
