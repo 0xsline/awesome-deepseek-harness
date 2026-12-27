@@ -448,6 +448,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - 在主会话旁打开另一段对话或子智能体会话。
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - 在侧栏针对选中文字提问，保留主会话的进度。
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - 每次回复后根据对话内容推荐后续问题。
+- [no-Lord/dsh-update-changelog](https://github.com/no-Lord/dsh-update-changelog) - 在 DeepSeek Harness 桌面版更新按钮上添加可滚动的更新日志悬浮面板，按需从 GitHub Release 拉取并支持中英文切换。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。

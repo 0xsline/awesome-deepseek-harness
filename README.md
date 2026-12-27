@@ -447,6 +447,7 @@ Management panel: Settings → Plugins.
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - Opens a second conversation or subagent thread beside the main chat.
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - Opens a sidebar for questions about selected text without interrupting the main conversation.
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - Suggests follow-up questions based on the conversation after each response.
+- [no-Lord/dsh-update-changelog](https://github.com/no-Lord/dsh-update-changelog) - Adds a scrollable release-notes popover to the DeepSeek Harness Desktop update button, loaded on demand from GitHub Releases with a Chinese/English switch.
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.
