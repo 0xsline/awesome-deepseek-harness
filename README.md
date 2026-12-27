@@ -228,6 +228,7 @@ Management panel: Settings → Plugins.
 - [dsh-autocompact](https://github.com/DDNdles/dsh-autocompact) - Compacts context when tasks change and trims tool output on demand.
 - [dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) - Searches tools on demand and loads their schemas only when needed.
 - [dsh-session-import](https://github.com/DDNdles/dsh-session-import) - Imports local sessions and projects from Codex, Claude Code, Cursor and other coding tools.
+- [hsr0719/dsh-plugin-memory-bridge](https://github.com/hsr0719/dsh-plugin-memory-bridge) - Zero-dependency, zero-LLM-cost virtual-memory compaction plugin subclassing BasicCompactionEngine: 6-kind engineering event reduction (~15ms), persistent multi-round carry_state, local Swap exact recall (memory_bridge_swap_recall), and an interactive visual dashboard.
 
 ## Memory & Knowledge
 
