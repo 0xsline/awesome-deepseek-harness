@@ -670,6 +670,7 @@ Management panel: Settings → Plugins.
 - [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - Keeps the built-in browser window from taking foreground focus or covering other windows while browser operations remain available. Windows only.
 - [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - Pairs computers for session sharing and provides a mobile web app for remote control and approvals.
 - [Flyvhidbwo/LocalRDP-MCP](https://github.com/Flyvhidbwo/LocalRDP-MCP) - Runs desktop actions in a Windows RDP child session with separate input focus, screenshots and text-based UI Automation trees.
+- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - Zero-install browser-local DSH runtime: Web Worker shell, OPFS workspace, offline Pyodide Python, and a separate IndexedDB key vault that keeps BYOK keys out of the agent's filesystem.
 
 ## Models & Inference
 

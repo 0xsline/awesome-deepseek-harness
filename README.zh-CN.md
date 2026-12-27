@@ -667,6 +667,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - 让内置浏览器窗口不抢前台焦点、不遮挡其他窗口，同时保留浏览器操作能力，仅支持 Windows。
 - [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - 在配对电脑之间共享会话，通过移动网页应用远程控制和审批。
 - [Flyvhidbwo/LocalRDP-MCP](https://github.com/Flyvhidbwo/LocalRDP-MCP) - 在 Windows 本机 RDP 子会话中操作桌面，使用独立的输入焦点，支持截图和文本形式的界面控件树。
+- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - 零安装浏览器本地 DSH 运行时：Web Worker 终端、OPFS 工作区、离线 Pyodide Python，以及独立的 IndexedDB 密钥保险库（Agent 看不到 BYOK 明文）。
 
 ## Models & Inference
 
