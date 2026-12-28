@@ -448,6 +448,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - 在主会话旁打开另一段对话或子智能体会话。
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - 在侧栏针对选中文字提问，保留主会话的进度。
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - 每次回复后根据对话内容推荐后续问题。
+- [DanMo661/dsh-visor](https://github.com/DanMo661/dsh-visor) - DSH 极光驾驶舱与 ZCode 风格工作流工作台：极光 TPS/多厂商花费/缓存/上下文实时状态条与 Visor 设置、已保存工作流中心与运行卡（`/workflow` 与 SSE 时间线抽屉）、双栏模型与思考滑杆、GLM 额度双环、子智能体胶囊及权限配色。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。

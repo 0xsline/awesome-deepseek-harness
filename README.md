@@ -447,6 +447,7 @@ Management panel: Settings → Plugins.
 - [dsh-sidebar-chat](https://github.com/DDNdles/dsh-sidebar-chat) - Opens a second conversation or subagent thread beside the main chat.
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - Opens a sidebar for questions about selected text without interrupting the main conversation.
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - Suggests follow-up questions based on the conversation after each response.
+- [DanMo661/dsh-visor](https://github.com/DanMo661/dsh-visor) - Cockpit HUD & ZCode-style workflow workbench for DSH: Aurora TPS/cost/cache/context strip with detail popovers and Visor Settings, saved `/workflow` hub & horizontal run cards, two-pane model picker with effort slider, GLM quota rings, subagent capsules, and colored permission modes.
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.
