@@ -621,6 +621,7 @@ Management panel: Settings → Plugins.
 - [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - Searches and resumes sessions across DSH and other coding agents, tracks usage and forwards approval requests to Feishu.
+- [Ping4U](https://github.com/l0vest0rm/ping4u) - Cross-device Rust/GPUI desktop and mobile workspace integrating DeepSeek Harness (alongside Claude Code, Codex, OpenCode, Pi, and WorkBuddy) over encrypted WebRTC DTLS with Ed25519-signed signaling, reusing local CLI/app config without uploading credentials.
 
 ## Browser & Remote
 

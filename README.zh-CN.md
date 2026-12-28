@@ -618,6 +618,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - 跨 DSH 和其他编程智能体搜索与恢复会话，统计用量并将审批请求转发到飞书。
+- [Ping4U](https://github.com/l0vest0rm/ping4u) - 跨端 Rust/GPUI 桌面与移动端工作区，原生集成 DeepSeek Harness（并支持 Claude Code、Codex、OpenCode、Pi 与 WorkBuddy），基于 WebRTC DTLS 加密与 Ed25519 签名信令远程直连，复用本地 CLI/应用配置且不上传凭据。
 
 ## Browser & Remote
 
