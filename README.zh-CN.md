@@ -466,6 +466,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-office](https://github.com/dsh-external/dsh-office) - Office 文件读写 bundle：模型读写 Office 文件，docx/pdf 预览
 - [dsh-token-pet](https://github.com/pk7j7sqryy-ops/dsh-token-pet) - 会话头部卡通用量小部件：实时上下文占用、会话累计与构成，附日期周几、天气、3 天预报与极端天气预警，跟随主题色。
 - [dsh-token-usage](https://github.com/jiamuAi/dsh-token-usage) - Codex 风格 Token 用量面板：全实例累计/单会话峰值 Token、最长聊天时长与连续天数、每日/每周/累计活动热力图，以及插件/Skill Top5。
+- [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - DSH Web 的 Token 用量面板：从 Session 日志并叠加实时辅助模型调用重建小时 Token 账本并保存到本地 SQLite，支持今天按小时、7 天、30 天、12 周、12 个月与自定义范围、按模型堆叠走势、缓存命中率、输出 Token、调用次数、模型排行及模型/会话下钻（占比环图、Token 类型拆分、用途列表与年度活跃热力图）；中英文界面，安装命令 `dsh plugin --profile web add ds-bot-token-usage`（DSH `^0.3.0-rc.4 || ^0.4.0-rc.1`）。
 - [dsh-office](https://github.com/Fayelin12/dsh-office) - DeepSeek Harness（DSH）办公室工作区/会话仪表盘：悬浮 6 列精灵面板可视化工作区、会话、token 用量与子代理——另含 Agent Mail、飞书消息流、会议日程、会议纪要与办公日志页签。
 - [dsh-deepseek-quota](https://github.com/yingjunnan/dsh-deepseek-quota) - DSH Web 页面右下角悬浮卡片展示 DeepSeek API 余额（自动刷新 + 手动刷新）。
 - [dsh-pin-recall](https://github.com/kerwin2046/dsh-pin-recall) - 在 Web 助手消息操作条钉住回复，再通过 `/pin` `/recall` 召回进下一轮模型上下文（可一键唤醒）。
