@@ -621,6 +621,7 @@ Management panel: Settings → Plugins.
 - [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - Searches and resumes sessions across DSH and other coding agents, tracks usage and forwards approval requests to Feishu.
+- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - Browser-local DSH runtime: OPFS workspace, Bash shell and terminal, sandboxed offline Python (Pyodide), PDF rendering, and a BYOK key vault.
 
 ## Browser & Remote
 
@@ -670,7 +671,6 @@ Management panel: Settings → Plugins.
 - [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - Keeps the built-in browser window from taking foreground focus or covering other windows while browser operations remain available. Windows only.
 - [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - Pairs computers for session sharing and provides a mobile web app for remote control and approvals.
 - [Flyvhidbwo/LocalRDP-MCP](https://github.com/Flyvhidbwo/LocalRDP-MCP) - Runs desktop actions in a Windows RDP child session with separate input focus, screenshots and text-based UI Automation trees.
-- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - Zero-install browser-local DSH runtime: Web Worker shell, OPFS workspace, offline Pyodide Python, and a separate IndexedDB key vault that keeps BYOK keys out of the agent's filesystem.
 
 ## Models & Inference
 

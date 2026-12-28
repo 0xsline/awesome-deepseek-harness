@@ -618,6 +618,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Verre](https://github.com/EveningStudy/verre) - 通过 ACP 在桌面或网页客户端中使用 DSH 和其他编程智能体。
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - 在 Windows x64 和 Intel Mac 上安装、切换和回滚 DSH 版本，并在沙箱中测试插件。
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - 跨 DSH 和其他编程智能体搜索与恢复会话，统计用量并将审批请求转发到飞书。
+- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - 浏览器本地 DSH 运行时：OPFS 工作区、Bash 终端、离线 Python（Pyodide）沙盒、PDF 渲染，以及 BYOK 密钥保险库。
 
 ## Browser & Remote
 
@@ -667,7 +668,6 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-quiet-browser](https://github.com/Yyhy110421/dsh-quiet-browser) - 让内置浏览器窗口不抢前台焦点、不遮挡其他窗口，同时保留浏览器操作能力，仅支持 Windows。
 - [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - 在配对电脑之间共享会话，通过移动网页应用远程控制和审批。
 - [Flyvhidbwo/LocalRDP-MCP](https://github.com/Flyvhidbwo/LocalRDP-MCP) - 在 Windows 本机 RDP 子会话中操作桌面，使用独立的输入焦点，支持截图和文本形式的界面控件树。
-- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - 零安装浏览器本地 DSH 运行时：Web Worker 终端、OPFS 工作区、离线 Pyodide Python，以及独立的 IndexedDB 密钥保险库（Agent 看不到 BYOK 明文）。
 
 ## Models & Inference
 
