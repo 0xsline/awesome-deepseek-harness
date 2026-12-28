@@ -101,6 +101,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin) - 可按需启用的 Jev/Luna 判断层，为 DeepSeek Harness 提供技能与文件筛选、任务监督、工具输出过滤、审批辅助及历史阶段导航；各项功能默认关闭。
 - [dsh-jev-preset](https://github.com/Yum-wu/dsh-jev-preset) - JEV 智能体预设包，通过提示词引导任务分流、交叉验证与量化检查。
 - [dsh-task-supervisor](https://github.com/gosomea/dsh-task-supervisor) - 持久任务督导：计划覆盖审查、DAG 进度、侧栏督导对话与阶段／完成验收；npm 开发预览版。
+- [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) - 宿主侧运行时监工：主模型在连续工具调用中保持静默、用敷衍短句应付、陷入死循环，或在未解决的工具报错后收尾时，由独立监工模型注入上下文相关的中英双语 notice（v0.3.1；engines.dsh >=0.3.0-rc.2 <0.5.0-0）。
 - [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) - 多智能体团队编排：舰长式会话搭配可持久化的子代理团队，支持角色分配与任务协同执行。
 - [MoA+](https://github.com/Burns1028/moa-plus) - 通过直接通信和共享的项目上下文索引协调多个持久化智能体。
 - [dsh-todo-guard](https://github.com/a903067276-rgb/dsh-todo-guard) - 重启后仍可恢复的 Todo 面板：通过 projection 预热恢复显示，并以「已验证 / 已拦截 / 未验证」三态核验完成证据，可在设置中切回官方行为。
