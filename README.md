@@ -754,6 +754,8 @@ Management panel: Settings → Plugins.
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - Read-only MCP server for comparing model prices, cache rates and throughput and generating DSH provider settings.
 - [klingai-dev/deepseek-plugin](https://github.com/klingai-dev/deepseek-plugin) - Connects DSH to Kling AI through a remote MCP service for image and video generation with a mainland China account.
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - Adds HaryAI as a model provider and uses the same API key for video, image and audio generation.
+- [flatkey-ai/dsh-flatkey-media](https://github.com/flatkey-ai/dsh-flatkey-media) - Generates images (Nano Banana 3, GPT Image) and videos (Seedance, Kling, Wan) through Flatkey's hosted MCP server, with browser sign-in and no API key to copy.
+- [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) - Adds Flatkey, an AI infrastructure platform with one API key for image, video and text models, as a model provider for its text models.
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - Registers BullModel as a DSH model provider and adds tools for comparing prices, estimating budgets and generating configurations.
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - Detects reasoning and multimodal capabilities in model settings and provides Magpie proxy adapters.
 

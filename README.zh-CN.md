@@ -747,6 +747,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) - 只读 MCP 服务，可比较模型价格、缓存费率和吞吐量，并生成 DSH 供应商配置。
 - [klingai-dev/deepseek-plugin](https://github.com/klingai-dev/deepseek-plugin) - 通过远程 MCP 服务将 DSH 接入国内版可灵 AI，使用国内站账号生成图片和视频。
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - 将 HaryAI 添加为模型供应商，使用同一 API 密钥生成视频、图片和音频。
+- [flatkey-ai/dsh-flatkey-media](https://github.com/flatkey-ai/dsh-flatkey-media) - 通过 Flatkey 托管的 MCP 服务生成图片（Nano Banana 3、GPT Image）和视频（Seedance、Kling、Wan），在浏览器中登录授权，无需复制 API Key。
+- [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) - 将 AI 基础设施平台 Flatkey 添加为模型供应商，接入其文本模型；同一 API Key 也可用于图片和视频模型。
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 将 BullModel 注册为 DSH 模型供应商，提供价格比较、预算估算和配置生成工具。
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - 在模型设置中识别推理和多模态能力，提供 Magpie 代理适配器。
 
