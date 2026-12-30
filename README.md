@@ -1272,6 +1272,7 @@ Management panel: Settings → Plugins.
 - [dsh-window-sweeper](https://github.com/Yyhy110421/dsh-window-sweeper) - Minimizes or closes windows opened during an agent task using a baseline snapshot. Windows only.
 - [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) - Provides a creative workspace for images, video, brainstorming, games and novels.
 - [dsh-ab](https://github.com/znnnnc/dsh-ab) - Runs the same tasks with two sets of skills, prompts or settings and compares pass rates, runtime, token usage and cost.
+- [chinese-llm-coding-kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit) - Zero-dependency MIT CLI, config templates, and live TTFT benchmark for running 16 Chinese LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4/5.3, Kimi K3.1) across DeepSeek Harness, Claude Code, Codex CLI, OpenCode, Oh My Pi, and Cline.
 
 ## Related
 
