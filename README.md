@@ -1243,6 +1243,7 @@ Management panel: Settings → Plugins.
 - [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) - Connects DSH to Siemens TIA Portal V17–V21 for project inspection and block editing, with read-only access for unlicensed users.
 - [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) - Generates Ziwei Doushu charts and looks up Yangzhai hexagrams through a DSH plugin, CLI or MCP server.
 - [dsh-study](https://github.com/DDNdles/dsh-study) - Organizes practice questions and mistake reviews and exports PDF exams and PowerPoint explanations.
+- [ccoalm/ccl-skills](https://github.com/ccoalm/ccl-skills) - Loads engineering skills on demand in DSH for planning, debugging, testing, code review and releases.
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
