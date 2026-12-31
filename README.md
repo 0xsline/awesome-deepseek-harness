@@ -341,6 +341,7 @@ Management panel: Settings → Plugins.
 - [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) - Rewrites a typed or dictated prompt in the composer using the current conversation and relevant project files.
 - [dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) - Edits workspace instructions in `AGENTS.md` and `CLAUDE.md` from DSH settings.
 - [dsh-output-style](https://github.com/DDNdles/dsh-output-style) - Applies selectable response styles through system instructions and structured cards.
+- [ADgirmy/dsh-chatlike](https://github.com/ADgirmy/dsh-chatlike) - Edits messages, regenerates replies and switches between conversation branches in a DSH session.
 
 ## UI, Themes & Interaction
 

@@ -340,6 +340,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) - 结合当前对话与相关项目文件，在输入框中改写键入或口述的提示词。
 - [dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) - 在 DSH 设置中编辑工作区的 `AGENTS.md` 和 `CLAUDE.md` 指令文件。
 - [dsh-output-style](https://github.com/DDNdles/dsh-output-style) - 通过系统指令和结构化卡片切换回答风格。
+- [ADgirmy/dsh-chatlike](https://github.com/ADgirmy/dsh-chatlike) - 在同一 DSH 会话中编辑消息、重新生成回复并切换对话分支。
 
 ## UI, Themes & Interaction
 
