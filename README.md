@@ -170,6 +170,7 @@ Management panel: Settings → Plugins.
 - [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - Uses a structured multiple-choice interview to clarify design requirements before coding.
 - [Xiao He (dsh-execution-bus)](https://github.com/f-e-n-g-0531/dsh-execution-bus) - Schedules dependent DSH tool calls with bounded parallelism, step checkpoints, cancellation and recovery.
 - [CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/deepseek-harness) - Bundles team presets for delegating research, execution and independent review in DSH Web.
+- [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) - Uses local rules or a supervisor model to flag repeated tool calls, prolonged silence and unresolved errors.
 
 ## Context & Search
 
