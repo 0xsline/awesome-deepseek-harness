@@ -564,6 +564,7 @@ Management panel: Settings → Plugins.
 - [dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) - Groups turns by day in a navigation rail for long conversations.
 - [dsh-active-top](https://github.com/DDNdles/dsh-active-top) - Moves running sessions and their projects to the top of the sidebar.
 - [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - Searches archived conversations by project and restores selected sessions.
+- [dsh-title-checkpoint](https://github.com/CyclicRedundancyCHK/dsh-reliability) - Saves the session list cache after a title change in DSH Web 0.3.0-rc.4.
 
 ## IDE & Clients
 

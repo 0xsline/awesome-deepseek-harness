@@ -563,6 +563,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) - 在导航栏按天分组显示对话回合，便于在长会话中跳转。
 - [dsh-active-top](https://github.com/DDNdles/dsh-active-top) - 将运行中的会话及其所属项目置于侧栏顶部。
 - [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - 按项目检索归档对话并恢复选定的会话。
+- [dsh-title-checkpoint](https://github.com/CyclicRedundancyCHK/dsh-reliability) - 在 DSH Web 0.3.0-rc.4 中修改会话标题后保存会话列表缓存。
 
 ## IDE & Clients
 
