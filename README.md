@@ -621,6 +621,7 @@ Management panel: Settings → Plugins.
 - [Verre](https://github.com/EveningStudy/verre) - Runs DSH alongside other coding agents in a native desktop or web client via ACP.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - Searches and resumes sessions across DSH and other coding agents, tracks usage and forwards approval requests to Feishu.
+- [MyAgents](https://github.com/hAcKlyc/MyAgents) - Desktop client with a built-in DSH runtime, session search and context handoff between coding agents.
 
 ## Browser & Remote
 
