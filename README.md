@@ -630,6 +630,7 @@ Management panel: Settings → Plugins.
 - [CyberSlots](https://github.com/seeyaSisyphus/cyberslots) - Desktop and mobile workspace for switching between DSH and other local coding agents or delegating tasks across them.
 - [dsh-linux](https://github.com/gengwg/dsh-linux) - Unofficial Ubuntu desktop client that packages the DSH Web interface and stores API keys in the system keyring (MITNC-1.0).
 - [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) - iPhone and iPad client for remote DSH sessions with one free host and a paid upgrade for multiple hosts and ACP.
+- [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) - Connects Zotero to DSH to search a library, ask questions about PDFs and cite source passages.
 
 ## Browser & Remote
 
