@@ -456,6 +456,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) - 把回复中的隐含假设整理成决策卡片，列出原文依据和备选方案。
 - [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) - 为 DSH Desktop 添加图片和视频壁纸，并显示上下文占用、Token 用量和费用。
 - [no-Lord/dsh-update-changelog](https://github.com/no-Lord/dsh-update-changelog) - 在 DSH Desktop 更新按钮处查看 GitHub 发布说明，可切换中英文。
+- [DanMo661/dsh-visor](https://github.com/DanMo661/dsh-visor) - 实时显示生成速度、费用和上下文占用，支持保存和运行多智能体工作流。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
