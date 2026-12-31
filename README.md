@@ -819,6 +819,7 @@ Management panel: Settings → Plugins.
 - [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - Adds a Git panel to each DSH session for staging individual hunks, reviewing commit history and resolving merge conflicts.
 - [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - Maps dependencies in local repositories and shows which callers, routes and tests a change affects. Closed source, with five free codebase analyses.
 - [DSH Code Report](https://github.com/f-e-n-g-0531/dsh-code-report) - Compares Git and SVN revisions across projects and exports Chinese Markdown release reports.
+- [Silbao AI Quality Assistant](https://github.com/Monet-87/dsh-quality-loop) - Tests SQL and JavaScript examples, isolates failures and reruns checks after a fix.
 
 ## Security & Governance
 

@@ -816,6 +816,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [duyanta123/dsh-git-plugin](https://github.com/duyanta123/dsh-git-plugin) - 在 DSH 会话中提供 Git 面板，支持按差异块暂存、查看提交历史和解决合并冲突。
 - [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - 分析本地仓库的依赖关系，显示改动影响的调用方、路由和测试。插件闭源，可免费分析 5 个代码库，之后需开通 Pro。
 - [DSH Code Report](https://github.com/f-e-n-g-0531/dsh-code-report) - 跨项目比较 Git 和 SVN 版本差异，导出中文 Markdown 发布报告。
+- [Silbao AI Quality Assistant](https://github.com/Monet-87/dsh-quality-loop) - 运行 SQL 和 JavaScript 示例，定位失败用例并在修复后复测。
 
 ## Security & Governance
 
