@@ -348,6 +348,7 @@ Management panel: Settings → Plugins.
 - [dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) - Edits workspace instructions in `AGENTS.md` and `CLAUDE.md` from DSH settings.
 - [dsh-output-style](https://github.com/DDNdles/dsh-output-style) - Applies selectable response styles through system instructions and structured cards.
 - [ADgirmy/dsh-chatlike](https://github.com/ADgirmy/dsh-chatlike) - Edits messages, regenerates replies and switches between conversation branches in a DSH session.
+- [zexuanl070-del/dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) - Prompt optimizer in the DSH composer (five modes, streamed, undoable, never auto-sent) plus a structured advisory intent brief appended after each human message without changing the original.
 
 ## UI, Themes & Interaction
 
