@@ -629,6 +629,7 @@ Management panel: Settings → Plugins.
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - Desktop client with a built-in DSH runtime, session search and context handoff between coding agents.
 - [CyberSlots](https://github.com/seeyaSisyphus/cyberslots) - Desktop and mobile workspace for switching between DSH and other local coding agents or delegating tasks across them.
 - [dsh-linux](https://github.com/gengwg/dsh-linux) - Unofficial Ubuntu desktop client that packages the DSH Web interface and stores API keys in the system keyring (MITNC-1.0).
+- [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) - iPhone and iPad client for remote DSH sessions with one free host and a paid upgrade for multiple hosts and ACP.
 
 ## Browser & Remote
 

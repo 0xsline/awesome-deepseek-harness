@@ -626,6 +626,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - 内置 DSH 的桌面客户端，支持搜索会话并在编程助手之间传递上下文。
 - [CyberSlots](https://github.com/seeyaSisyphus/cyberslots) - 在桌面和移动端切换 DSH 与其他本地编程助手，支持跨助手分派任务。
 - [dsh-linux](https://github.com/gengwg/dsh-linux) - 非官方 Ubuntu 桌面客户端，封装 DSH Web 界面并用系统密钥环保存 API 密钥（MITNC-1.0）。
+- [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) - 在 iPhone 和 iPad 上远程使用 DSH，单主机免费，多主机和 ACP 功能需付费解锁。
 
 ## Browser & Remote
 
