@@ -963,6 +963,7 @@ Management panel: Settings → Plugins.
 - [psympsym/dsh-notify](https://github.com/psympsym/dsh-notify) - Routes notifications to desktop alerts, messaging apps or webhooks with per-channel rules and focus-aware muting.
 - [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - Generates background music and configurable notification sounds for agent activity with Web Audio.
 - [dsh-notify](https://github.com/DDNdles/dsh-notify) - Sends desktop notifications when a turn finishes or requires approval.
+- [dsh-skydive](https://github.com/bandageok1223/dsh-skydive) - Floating desktop input bar for voice, text and screen selections, with DSH Computer Use integration.
 
 ## Fun & Lifestyle
 

@@ -962,6 +962,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [psympsym/dsh-notify](https://github.com/psympsym/dsh-notify) - 按渠道规则将通知发送至桌面、即时通信应用或 Webhook，支持根据窗口焦点静音。
 - [dsh-coding-sound](https://github.com/mhlywxl/dsh-coding-sound) - 通过 Web Audio 为智能体活动生成背景音乐和可配置提示音。
 - [dsh-notify](https://github.com/DDNdles/dsh-notify) - 回合结束或需要审批时发送桌面通知。
+- [dsh-skydive](https://github.com/bandageok1223/dsh-skydive) - 桌面悬浮输入栏，支持语音、文字和屏幕圈选，可调用 DSH 的电脑操作功能。
 
 ## Fun & Lifestyle
 
