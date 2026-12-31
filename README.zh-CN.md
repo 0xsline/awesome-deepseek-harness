@@ -453,6 +453,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-side-question](https://github.com/DDNdles/dsh-side-question) - 在侧栏针对选中文字提问，保留主会话的进度。
 - [dsh-followups](https://github.com/DDNdles/dsh-followups) - 每次回复后根据对话内容推荐后续问题。
 - [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) - 把回复中的隐含假设整理成决策卡片，列出原文依据和备选方案。
+- [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) - 为 DSH Desktop 添加图片和视频壁纸，并显示上下文占用、Token 用量和费用。
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - 按主题将新会话和未分组的历史会话归入 dsh-session-grove 分组，保留手动调整。
