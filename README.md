@@ -1253,6 +1253,7 @@ Management panel: Settings → Plugins.
 - [dsh-study](https://github.com/DDNdles/dsh-study) - Organizes practice questions and mistake reviews and exports PDF exams and PowerPoint explanations.
 - [ccoalm/ccl-skills](https://github.com/ccoalm/ccl-skills) - Loads engineering skills on demand in DSH for planning, debugging, testing, code review and releases.
 - [zhangxun-ai/hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) - Analyzes posts and comments from Xiaohongshu, Douyin and Bilibili in DSH. Live access requires the Hongyan Pro extension and local helper.
+- [ctsien-neuro/lab-ops](https://github.com/ctsien-neuro/lab-ops) - Plain-Markdown lab record kit for PIs across five books (people, projects, ideas, equipment, versioned group Protocols) with zero-dependency Python checks, write guards, bilingual EN/ZH support, and an offline Web UI sidebar dashboard plugin (dsh-plugin branch, MIT).
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for DSH settings: import Agent Skills from Git repositories, group them by repository, toggle each skill, and expand SKILL.md content. Disabled skills stay out of the model context.
