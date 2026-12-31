@@ -1331,7 +1331,9 @@ dsh plugin --profile web add "github:owner/repo#ref"
 
 ## Contributing
 
-Please have a look at [contributing.md](contributing.md). 条目标准：仓库 + 一句话描述 + 链接；精选人工维护，全量索引以 hub 为准。
+请按[收录标准](contributing.md)提交仓库链接和一句话介绍。本清单由人工精选，完整索引以 hub 为准。
+
+明显以商业推广为目的的投稿不予收录。如需咨询[赞助合作](contributing.md#commercial-promotion-and-sponsorship)，请通过[维护者 GitHub 主页](https://github.com/0xsline)上的邮箱联系。赞助不影响收录决定。
 
 ## 致谢
 

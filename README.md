@@ -1329,7 +1329,9 @@ Management panel: Settings → Plugins.
 
 ## Contributing
 
-Please have a look at [contributing.md](contributing.md). Entry standard: repository + one-line description + link; the curated list is maintained by hand, the full index lives in hub.
+Submit a repository link and a one-line description following the [contribution guide](contributing.md). We curate this list by hand. The full index lives in the hub.
+
+We decline submissions that clearly aim to promote a commercial product or service. For [sponsorship inquiries](contributing.md#commercial-promotion-and-sponsorship), use the email on [the maintainer's GitHub profile](https://github.com/0xsline). Sponsorship does not influence selection.
 
 ## Thanks
 

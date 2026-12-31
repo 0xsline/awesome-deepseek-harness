@@ -14,6 +14,12 @@ Every entry must be:
 
 No fluff: no badges per entry, no screenshots inside entries, no long blurbs.
 
+### Commercial promotion and sponsorship
+
+We decline submissions that clearly aim to drive sign-ups, purchases or paid API usage, even if the project includes a working DeepSeek Harness integration. We consider the proposed entry and its linked documentation together. A paid feature alone does not disqualify a project.
+
+For sponsorship inquiries, use the email listed on [the maintainer's GitHub profile](https://github.com/0xsline). Sponsorship has no bearing on inclusion in the curated list.
+
 ## Where to add
 
 Open the matching category list in the README (English) and `README.zh-CN.md` (Chinese):
