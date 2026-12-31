@@ -911,6 +911,7 @@ Management panel: Settings → Plugins.
 - [WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout) - Formats Markdown and Word drafts for WeChat Official Accounts with a sidebar preview. Closed source, with five free articles before Pro is required.
 - [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) - Previews files produced during a session in a sidebar gallery and sends annotated regions or video frames back to chat.
 - [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) - Exports selected turns under a custom title and imports session logs into DSH.
+- [archify](https://github.com/tt-a1i/archify/tree/main/integrations/deepseek-harness) - DSH integration for generating and editing architecture diagrams from code or text, with SVG and HTML output.
 
 ## Office & Documents
 

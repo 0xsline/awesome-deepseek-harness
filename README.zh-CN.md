@@ -910,6 +910,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout) - 将 Markdown 和 Word 稿件排成微信公众号文章，支持侧栏预览。插件闭源，可免费排版 5 篇，之后需开通 Pro。
 - [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) - 在侧栏画廊预览会话生成的文件，将框选批注或视频截帧发回对话。
 - [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) - 按回合范围选择要导出的对话，支持自定义标题和导入会话记录。
+- [archify](https://github.com/tt-a1i/archify/tree/main/integrations/deepseek-harness) - 在 DSH 中根据代码或文字生成和编辑架构图，支持输出 SVG 和 HTML。
 
 ## Office & Documents
 
