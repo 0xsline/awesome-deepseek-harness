@@ -569,6 +569,7 @@ Management panel: Settings → Plugins.
 - [dsh-active-top](https://github.com/DDNdles/dsh-active-top) - Moves running sessions and their projects to the top of the sidebar.
 - [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - Searches archived conversations by project and restores selected sessions.
 - [dsh-title-checkpoint](https://github.com/CyclicRedundancyCHK/dsh-reliability) - Saves the session list cache after a title change in DSH Web 0.3.0-rc.4.
+- [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - Builds a local token usage ledger for DSH Web with breakdowns by model, session and time range.
 
 ## IDE & Clients
 

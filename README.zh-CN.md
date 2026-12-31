@@ -568,6 +568,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-active-top](https://github.com/DDNdles/dsh-active-top) - 将运行中的会话及其所属项目置于侧栏顶部。
 - [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - 按项目检索归档对话并恢复选定的会话。
 - [dsh-title-checkpoint](https://github.com/CyclicRedundancyCHK/dsh-reliability) - 在 DSH Web 0.3.0-rc.4 中修改会话标题后保存会话列表缓存。
+- [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - 为 DSH Web 建立本地 Token 用量账本，可按模型、会话和时间段查看明细。
 
 ## IDE & Clients
 
