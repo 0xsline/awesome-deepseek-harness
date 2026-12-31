@@ -632,6 +632,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-linux](https://github.com/gengwg/dsh-linux) - 非官方 Ubuntu 桌面客户端，封装 DSH Web 界面并用系统密钥环保存 API 密钥（MITNC-1.0）。
 - [DSH Pocket](https://github.com/jqlong17/dsh-pocket-ios) - 在 iPhone 和 iPad 上远程使用 DSH，单主机免费，多主机和 ACP 功能需付费解锁。
 - [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) - 将 Zotero 接入 DSH，支持检索文献库、针对 PDF 提问并引用原文。
+- [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) - 在浏览器的 Web Worker 中运行 DSH，提供本地工作区、终端和 Python 环境。
 
 ## Browser & Remote
 
