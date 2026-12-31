@@ -295,6 +295,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [pu-han/recallnest](https://github.com/pu-han/recallnest) - 在本地保存长期记忆，支持跨会话自动召回、合并和冲突跟踪。
 - [mirabase/mirabase](https://github.com/mirabase/mirabase/tree/main/integrations/mcp/hosts/deepseek-harness) - 通过 MCP 连接自托管或云端 Mirabase，在 DSH 中检索文件版本和共享记忆。
 - [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem/tree/main/integrations/dsh) - 跨 DSH 会话找回历史决策，附带原文引述和先前版本。
+- [miaoyuanxyz/dsh-myxyz](https://github.com/miaoyuanxyz/dsh-myxyz) - 在工作区之间共享记忆规则，保存会话经验并在任务结束时发送提醒。
 
 ## Input & Editing
 

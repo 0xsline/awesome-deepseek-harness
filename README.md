@@ -298,6 +298,7 @@ Management panel: Settings → Plugins.
 - [pu-han/recallnest](https://github.com/pu-han/recallnest) - Stores long-term memories locally and supports automatic recall, consolidation and conflict tracking across sessions.
 - [mirabase/mirabase](https://github.com/mirabase/mirabase/tree/main/integrations/mcp/hosts/deepseek-harness) - Connects DSH via MCP to versioned files, search and shared memory on a self-hosted or cloud Mirabase instance.
 - [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem/tree/main/integrations/dsh) - Recalls decisions across DSH sessions with original quotes and earlier versions.
+- [miaoyuanxyz/dsh-myxyz](https://github.com/miaoyuanxyz/dsh-myxyz) - Shares memory rules across workspaces, saves lessons from sessions and sends task completion alerts.
 
 ## Input & Editing
 
