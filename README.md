@@ -762,6 +762,7 @@ Management panel: Settings → Plugins.
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - Registers BullModel as a DSH model provider and adds tools for comparing prices, estimating budgets and generating configurations.
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - Detects reasoning and multimodal capabilities in model settings and provides Magpie proxy adapters.
 - [dsh-output-room](https://github.com/d3vmeh/dsh-output-room) - Adjusts the output token limit for local models using the server's reported usage and the route's configured limits.
+- [dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) - Analyzes local model session logs for repeated compaction, timeouts and truncated replies.
 
 ## Git & Engineering
 

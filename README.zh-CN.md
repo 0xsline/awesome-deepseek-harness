@@ -755,6 +755,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 将 BullModel 注册为 DSH 模型供应商，提供价格比较、预算估算和配置生成工具。
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - 在模型设置中识别推理和多模态能力，提供 Magpie 代理适配器。
 - [dsh-output-room](https://github.com/d3vmeh/dsh-output-room) - 根据服务端报告的用量和模型路由的配置上限，调整本地模型的输出 Token 预算。
+- [dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) - 分析本地模型会话日志，排查反复压缩、请求超时和回复截断。
 
 ## Git & Engineering
 
