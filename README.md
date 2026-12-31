@@ -830,6 +830,7 @@ Management panel: Settings → Plugins.
 - [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens/tree/main/packages/harness) - Maps dependencies in local repositories and shows which callers, routes and tests a change affects. Closed source, with five free codebase analyses.
 - [DSH Code Report](https://github.com/f-e-n-g-0531/dsh-code-report) - Compares Git and SVN revisions across projects and exports Chinese Markdown release reports.
 - [Silbao AI Quality Assistant](https://github.com/Monet-87/dsh-quality-loop) - Tests SQL and JavaScript examples, isolates failures and reruns checks after a fix.
+- [Chenqiaofou/dsh-crossover](https://github.com/Chenqiaofou/dsh-crossover) - Adds undo and redo controls for file changes made by a single reply and configurable context compaction.
 
 ## Security & Governance
 
