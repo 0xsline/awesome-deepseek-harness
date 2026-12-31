@@ -459,6 +459,7 @@ Management panel: Settings → Plugins.
 - [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) - Adds image and video wallpapers to DSH Desktop with context, token usage and cost displays.
 - [no-Lord/dsh-update-changelog](https://github.com/no-Lord/dsh-update-changelog) - Shows English and Chinese GitHub release notes from the DSH Desktop update button.
 - [DanMo661/dsh-visor](https://github.com/DanMo661/dsh-visor) - Shows live token speed, cost and context usage alongside controls for saving and running multi-agent workflows.
+- [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) - Four anime characters that follow the model of the session, with animated portraits, chat busts and bubbles in dark and light. Unofficial fan work; code MIT, artwork non-commercial with credit.
 
 ## Dashboards & Session UX
 - [dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) - Sorts new and ungrouped DSH conversations into dsh-session-grove groups by topic while preserving manual assignments.
