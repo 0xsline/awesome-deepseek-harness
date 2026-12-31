@@ -229,6 +229,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-autocompact](https://github.com/DDNdles/dsh-autocompact) - 切换任务时压缩上下文，并按需精简工具输出。
 - [dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) - 按需检索工具并加载对应的参数定义。
 - [dsh-session-import](https://github.com/DDNdles/dsh-session-import) - 从 Codex、Claude Code、Cursor 等编程工具导入本地会话和项目。
+- [hsr0719/dsh-plugin-memory-bridge](https://github.com/hsr0719/dsh-plugin-memory-bridge) - 在本地压缩会话历史，按需从保存的工程事件中找回原始细节。
 
 ## Memory & Knowledge
 

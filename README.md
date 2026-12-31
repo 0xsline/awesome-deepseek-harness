@@ -230,6 +230,7 @@ Management panel: Settings → Plugins.
 - [dsh-autocompact](https://github.com/DDNdles/dsh-autocompact) - Compacts context when tasks change and trims tool output on demand.
 - [dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) - Searches tools on demand and loads their schemas only when needed.
 - [dsh-session-import](https://github.com/DDNdles/dsh-session-import) - Imports local sessions and projects from Codex, Claude Code, Cursor and other coding tools.
+- [hsr0719/dsh-plugin-memory-bridge](https://github.com/hsr0719/dsh-plugin-memory-bridge) - Compacts session history locally and retrieves original details from saved engineering events on demand.
 
 ## Memory & Knowledge
 
