@@ -626,6 +626,7 @@ Management panel: Settings → Plugins.
 - [dsh-xlink](https://github.com/July-X/dsh-xlink) - Installs, switches and rolls back DSH versions and tests plugins in a sandbox on Windows x64 and Intel Macs.
 - [agent-session-center](https://github.com/fatedawn/agent-session-center) - Searches and resumes sessions across DSH and other coding agents, tracks usage and forwards approval requests to Feishu.
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - Desktop client with a built-in DSH runtime, session search and context handoff between coding agents.
+- [CyberSlots](https://github.com/seeyaSisyphus/cyberslots) - Desktop and mobile workspace for switching between DSH and other local coding agents or delegating tasks across them.
 
 ## Browser & Remote
 
