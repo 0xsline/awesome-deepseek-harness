@@ -168,6 +168,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) - 由两个模型分担规划和执行，支持只读规划并限制重新规划次数。
 - [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) - 在编程前通过结构化选择题访谈澄清设计需求。
 - [Xiao He (dsh-execution-bus)](https://github.com/f-e-n-g-0531/dsh-execution-bus) - 按依赖关系调度 DSH 工具调用，支持限制并行数量、逐步保存检查点、取消和恢复。
+- [CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/deepseek-harness) - 为 DSH Web 提供团队预设，支持分派调研、执行和独立复核任务。
 
 ## Context & Search
 
