@@ -1244,6 +1244,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) - 通过 DSH 插件、命令行或 MCP 服务生成紫微斗数命盘并查询阳宅卦象。
 - [dsh-study](https://github.com/DDNdles/dsh-study) - 管理刷题和错题复习，导出 PDF 试卷和 PowerPoint 讲评课件。
 - [ccoalm/ccl-skills](https://github.com/ccoalm/ccl-skills) - 在 DSH 中按需加载工程技能，覆盖规划、调试、测试、代码审查和发布。
+- [zhangxun-ai/hongyan-mcp](https://github.com/zhangxun-ai/hongyan-mcp) - 在 DSH 中分析小红书、抖音和哔哩哔哩的作品与评论，在线读取需安装红研专业版扩展和本机助手。
 
 ## Tools & Utilities
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - DSH 设置内的 Skills 管理器：从 Git 仓库导入 Agent Skills，按仓库分组管理，逐项启用或停用，并可展开查看 SKILL.md 正文；停用的技能不会注册进模型。
