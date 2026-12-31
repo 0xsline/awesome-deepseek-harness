@@ -293,6 +293,7 @@ Management panel: Settings → Plugins.
 - [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) - Turns session history into draft memory cards and adds approved cards to a searchable library with source references.
 - [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) - Stores transcripts, sourced facts, reflections and journals locally with optional semantic search.
 - [pu-han/recallnest](https://github.com/pu-han/recallnest) - Stores long-term memories locally and supports automatic recall, consolidation and conflict tracking across sessions.
+- [mirabase/mirabase](https://github.com/mirabase/mirabase/tree/main/integrations/mcp/hosts/deepseek-harness) - Connects DSH via MCP to versioned files, search and shared memory on a self-hosted or cloud Mirabase instance.
 
 ## Input & Editing
 
