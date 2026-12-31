@@ -1295,6 +1295,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - 通过十章 TypeScript 教程、浏览器终端模拟器和交互实验讲解 DSH 架构。
 - [Hopscotch](https://docs.hopscotchlabs.ai/integrations/deepseek-harness) - 兼容 OpenAI 接口的模型路由服务，附通过 DSH 模型页面或配置文件接入的指南。
 - [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) - 按任务组织的非官方文档，支持检索 DSH 模型、插件与运行时配置指南。
+- [Freedive for Windows](https://github.com/wawo-123/freedive) - Windows 语音助手，可打开 DSH 并将口述指令发送到新任务。
 
 ### 友情链接
 

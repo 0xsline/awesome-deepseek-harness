@@ -1293,6 +1293,7 @@ Management panel: Settings → Plugins.
 - [Learn DeepSeek Harness](https://github.com/jklhlil01/learn-deepseek-harness) - Teaches DSH architecture through a ten-chapter TypeScript tutorial, browser terminal simulator and interactive lab.
 - [Hopscotch](https://docs.hopscotchlabs.ai/integrations/deepseek-harness) - OpenAI-compatible model router with a guide to configuring it in the DSH Models page or settings file.
 - [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) - Unofficial, task-oriented documentation with searchable guides to DSH models, plugins and runtime settings.
+- [Freedive for Windows](https://github.com/wawo-123/freedive) - Windows voice assistant that opens DSH and sends spoken instructions to a new task.
 
 ### Friendly links
 
