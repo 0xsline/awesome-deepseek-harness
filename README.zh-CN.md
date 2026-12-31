@@ -750,6 +750,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) - 将 HaryAI 添加为模型供应商，使用同一 API 密钥生成视频、图片和音频。
 - [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 将 BullModel 注册为 DSH 模型供应商，提供价格比较、预算估算和配置生成工具。
 - [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) - 在模型设置中识别推理和多模态能力，提供 Magpie 代理适配器。
+- [dsh-output-room](https://github.com/d3vmeh/dsh-output-room) - 根据服务端报告的用量和模型路由的配置上限，调整本地模型的输出 Token 预算。
 
 ## Git & Engineering
 
