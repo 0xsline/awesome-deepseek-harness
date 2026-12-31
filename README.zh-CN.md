@@ -1171,6 +1171,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-system-snapshot](https://github.com/Yyhy110421/dsh-system-snapshot) - 为白名单内的 Windows 系统设置创建快照并比较变化，支持恢复注册表、hosts 与用户环境变量。
 - [Antipas/undohaven](https://github.com/Antipas/undohaven) - 为 DSH 配置和会话创建加密快照，用于回滚与迁移。异地备份需开通 Pro。
 - [dsh-clean](https://github.com/DDNdles/dsh-clean) - 分析 DSH 配置、缓存和日志的磁盘占用并提供清理选项。
+- [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) - 配对查看 DSH Desktop 插件的启停事件，对比不同启动过程的日志。
 
 ## Domain & Specialist Skills
 
