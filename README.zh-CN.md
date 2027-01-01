@@ -772,6 +772,8 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-output-room](https://github.com/d3vmeh/dsh-output-room) - 根据服务端报告的用量和模型路由的配置上限，调整本地模型的输出 Token 预算。
 - [dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) - 分析本地模型会话日志，排查反复压缩、请求超时和回复截断。
 
+- [ModelRoute](https://github.com/ochprince/model-route) - 面向 DeepSeek Harness 的按轮模型路由与右栏成本看板，对比实际花费与全 Opus 基准。
+
 ## Git & Engineering
 
 - [dsh-llm-verifier](https://github.com/Web0926/dsh-llm-verifier) - 在独立 Git worktree 中运行 3 或 5 个编码智能体候选，用项目命令验证补丁，只对通过者排序，并在应用获胜补丁前要求再次批准。
