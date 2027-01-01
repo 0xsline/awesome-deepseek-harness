@@ -1182,6 +1182,7 @@ Management panel: Settings → Plugins.
 - [Antipas/undohaven](https://github.com/Antipas/undohaven) - Backs up DSH profiles with encrypted snapshots for rollback and migration. Off-device backups require Pro.
 - [dsh-clean](https://github.com/DDNdles/dsh-clean) - Analyzes disk use by DSH profiles, caches and logs and provides cleanup options.
 - [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) - Pairs plugin activation and deactivation events in DSH Desktop and compares startup logs across runs.
+- [forrestsweet/dsh-profile-medic](https://github.com/forrestsweet/dsh-profile-medic) - Offline DSH profile diagnostic CLI that cross-checks bundle selections, dependencies, pnpm lockfile, package manifests, bundle patches and operation locks, then restores only explicitly named healthy local bundles using backups and atomic writes.
 
 ## Domain & Specialist Skills
 

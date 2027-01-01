@@ -1181,6 +1181,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [Antipas/undohaven](https://github.com/Antipas/undohaven) - 为 DSH 配置和会话创建加密快照，用于回滚与迁移。异地备份需开通 Pro。
 - [dsh-clean](https://github.com/DDNdles/dsh-clean) - 分析 DSH 配置、缓存和日志的磁盘占用并提供清理选项。
 - [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) - 配对查看 DSH Desktop 插件的启停事件，对比不同启动过程的日志。
+- [forrestsweet/dsh-profile-medic](https://github.com/forrestsweet/dsh-profile-medic) - 离线 DSH profile 诊断 CLI：交叉检查 bundle 选择、依赖、pnpm lockfile、包 manifest、bundle patch 与插件操作锁，并仅对显式指定的健康本地 bundle 执行带备份的原子写入恢复。
 
 ## Domain & Specialist Skills
 
