@@ -779,6 +779,8 @@ Management panel: Settings → Plugins.
 - [dsh-output-room](https://github.com/d3vmeh/dsh-output-room) - Adjusts the output token limit for local models using the server's reported usage and the route's configured limits.
 - [dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) - Analyzes local model session logs for repeated compaction, timeouts and truncated replies.
 
+- [ModelRoute](https://github.com/ochprince/model-route) - Per-turn model routing for DeepSeek Harness with a right-sidebar cost dashboard comparing actual spend against an all-Opus baseline.
+
 ## Git & Engineering
 
 - [dsh-llm-verifier](https://github.com/Web0926/dsh-llm-verifier) - Runs 3 or 5 coding-agent candidates in detached Git worktrees, validates their patches with project commands, ranks only passing candidates, and requires separate approval before applying the winner.
