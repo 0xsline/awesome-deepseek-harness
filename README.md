@@ -489,6 +489,7 @@ Management panel: Settings → Plugins.
 
 ## Models & Inference
 
+- [model-butler](https://github.com/ccch713/model-butler) - Two named model chains (standard daily-low-cost / deep deep-thinking) with automatic failover, per-model discount-window routing (multiple off-peak windows with percentage discounts, hit windows tried first), a vendor wizard with auto model-list discovery, and a settings page aimed at non-technical users.
 - [dsh-vertex-gemini](https://github.com/mn288/dsh-vertex-gemini) - Gemini provider for DeepSeek Harness on Google Cloud Vertex AI, with Application Default Credentials, streaming, and thought-signature replay across tool calls.
 - [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) - Google Antigravity (agy CLI) model provider for DSH: stream Gemini/Claude/GPT-OSS subscriptions, native tool cards, thinking turns, and in-GUI Google OAuth login.
 - [dsh-baseurl-probe](https://github.com/Semidia/baseurl-probe) - Provider baseURL auto-detection: when a provider's baseURL is a bare domain (e.g. `https://mzeapi.top`) and only `/v1` serves the OpenAI-compatible API, the plugin auto-fixes it — probes all providers with zero-cost path detection (no API key needed).
