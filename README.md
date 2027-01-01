@@ -574,6 +574,7 @@ Management panel: Settings → Plugins.
 - [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - Searches archived conversations by project and restores selected sessions.
 - [dsh-title-checkpoint](https://github.com/CyclicRedundancyCHK/dsh-reliability) - Saves the session list cache after a title change in DSH Web 0.3.0-rc.4.
 - [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - Builds a local token usage ledger for DSH Web with breakdowns by model, session and time range.
+- [forrestsweet/dsh-agent-replay](https://github.com/forrestsweet/dsh-agent-replay) - Native session replay view with recorded-time playback and search, plus standalone HTML export that excludes system events and hidden reasoning and redacts common paths, tokens, and credentials.
 
 ## IDE & Clients
 
