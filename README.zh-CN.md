@@ -573,6 +573,7 @@ dsh plugin --profile web add "github:owner/repo#ref"
 - [dsh-archive-manager](https://github.com/DDNdles/dsh-archive-manager) - 按项目检索归档对话并恢复选定的会话。
 - [dsh-title-checkpoint](https://github.com/CyclicRedundancyCHK/dsh-reliability) - 在 DSH Web 0.3.0-rc.4 中修改会话标题后保存会话列表缓存。
 - [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - 为 DSH Web 建立本地 Token 用量账本，可按模型、会话和时间段查看明细。
+- [forrestsweet/dsh-agent-replay](https://github.com/forrestsweet/dsh-agent-replay) - 原生会话回放视图，支持按记录时间播放与搜索，并可导出排除系统事件和隐藏推理、自动脱敏常见路径、Token 与凭据的独立 HTML。
 
 ## IDE & Clients
 
